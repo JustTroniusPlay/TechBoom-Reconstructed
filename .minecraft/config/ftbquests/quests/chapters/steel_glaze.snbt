@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "steel_glaze"
-	group: "2A52AF7C0A2DD052"
+	group: "67E30E93A58EC129"
 	icon: "thermal:steel_block"
 	id: "42130AB6A153F201"
-	order_index: 0
+	order_index: 2
 	quest_links: [
 		{
 			id: "0D37DA266658503C"
@@ -586,6 +586,238 @@
 			}]
 			x: 1.0470238095238145d
 			y: -4.388775510204077d
+		}
+		{
+			dependencies: ["7A0C939E0FE540EC"]
+			description: ["Every previous type of boiler or single block bronze machine can be made or upgraded with steel to High Pressure version."]
+			id: "4A33371DB94DFD62"
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "5AFF08EF595FA079"
+				item: "gtceu:hp_steam_solid_boiler"
+				type: "item"
+			}]
+			x: 9.65139708227043d
+			y: -1.4926007121598204d
+		}
+		{
+			dependencies: ["6AF4C17E9C8FF9DC"]
+			description: ["Uses creosote oil instead of solid fuel."]
+			id: "311D638942ACCDBD"
+			shape: "diamond"
+			size: 0.6d
+			tasks: [{
+				id: "35AF971D08CA0D94"
+				item: "railcraft:fluid_fueled_firebox"
+				type: "item"
+			}]
+			x: 10.21738347682826d
+			y: -2.0238095238095255d
+		}
+		{
+			dependencies: ["4A33371DB94DFD62"]
+			description: [
+				"This type of boilers have different variations depending on its size. Maximum amount fireboxes are 3x3. With each size level amount of minimum boilers grows. You can start with 1 firebox and boiler."
+				""
+				"They much more efficent than bronze and high pressure ones, but need fuel and &lconstant supply of WATER.&r If you will not provide it and boiler get too heated, trying adding more will make it EXPLODE. "
+			]
+			icon: "railcraft:solid_fueled_firebox"
+			id: "6AF4C17E9C8FF9DC"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5257950F383FFE22"
+					item: "railcraft:solid_fueled_firebox"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "215F0749F2FEB357"
+					item: "railcraft:low_pressure_steam_boiler_tank"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3026ABFD8257B6E0"
+					item: "railcraft:high_pressure_steam_boiler_tank"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Modular Boilers"
+			x: 9.645954905399684d
+			y: -2.5748299319727934d
+		}
+		{
+			dependencies: ["6AF4C17E9C8FF9DC"]
+			icon: "railcraft:steam_turbine"
+			id: "3C16D1C6847306F8"
+			shape: "diamond"
+			subtitle: "Work In Progress"
+			tasks: [
+				{
+					count: 12L
+					id: "73A0DCEEB3B5ACB8"
+					item: "railcraft:steam_turbine"
+					type: "item"
+				}
+				{
+					id: "359B30460ED1307D"
+					item: {
+						Count: 1
+						id: "railcraft:turbine_rotor"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Steam Turbine"
+			x: 9.625546742134375d
+			y: -3.4727891156462647d
+		}
+		{
+			dependencies: ["7A0C939E0FE540EC"]
+			description: ["Create air stream that push or pull things around. Can use different catalysts to proccess items."]
+			id: "621E6E9756E60D93"
+			subtitle: "Blown away!"
+			tasks: [{
+				id: "0C9519C78E083041"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			x: 7.7513970822704295d
+			y: -3.2244897959183874d
+		}
+		{
+			dependencies: ["621E6E9756E60D93"]
+			id: "121519A8BF334E14"
+			size: 0.5d
+			tasks: [{
+				id: "0E4B28AA52856E41"
+				item: "create:nozzle"
+				type: "item"
+			}]
+			x: 8.25139708227043d
+			y: -3.7244897959183874d
+		}
+		{
+			dependencies: ["621E6E9756E60D93"]
+			id: "04DAC545503E54B2"
+			shape: "diamond"
+			size: 0.65d
+			tasks: [{
+				id: "22EEB87EDF23F9E3"
+				item: "create_connected:empty_fan_catalyst"
+				type: "item"
+			}]
+			x: 7.772315449617366d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7A0C939E0FE540EC"]
+			description: ["With Tinker's Anvil at your disposal now you can make more different custom tools."]
+			id: "719A86D87C805DEB"
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "4C5D614C862D962E"
+				item: "tconstruct:tinkers_anvil"
+				type: "item"
+			}]
+			x: 5.645954905399684d
+			y: -2.472789115646261d
+		}
+		{
+			dependencies: ["7A0C939E0FE540EC"]
+			description: [
+				"With help of block mold you now can create proper glass blocks. No more small makeshift panels, now proper glass industry! "
+				""
+				"Put Glass Dust with Mold into Steam Alloy Smeltery to get your first actual glass."
+				""
+				"&lContinue in \"Ways of Glass\" tab.&r"
+			]
+			icon: "gtceu:glass_dust"
+			id: "5361A9865C6547F4"
+			rewards: [
+				{
+					count: 4
+					id: "4E97644868664113"
+					item: "gtceu:glass_dust"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "466FF922FBD36283"
+					item: "minecraft:glass"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2A1BA25DA1C88106"
+					item: "gtceu:glass_dust"
+					type: "item"
+				}
+				{
+					id: "7BEC1A813C6A3DA9"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "02A828D3BBC95E60"
+					item: "gtceu:block_casting_mold"
+					type: "item"
+				}
+			]
+			title: "Getting glassed"
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7A0C939E0FE540EC"]
+			description: [
+				"Will wash your dusts and different items automatically on grand scale."
+				""
+				"&oCan help get rubber pulps as alternative to Extractor.&r"
+			]
+			icon: "steamadditions:steam_separator"
+			id: "37EE9AB51014DCBA"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "505700760D3382BA"
+					item: "steamadditions:steam_separator"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "096F0F372F25D6F0"
+					item: { Count: 18, id: "gtceu:steam_machine_casing" }
+					type: "item"
+				}
+				{
+					id: "295D5313CA587714"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "3871FF62E82FC2ED"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "2E5CA82252505532"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 5.625698541135215d
+			y: -0.6721779336734599d
 		}
 	]
 	title: "Steel Glaze [WIP]"

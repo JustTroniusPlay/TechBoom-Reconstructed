@@ -46,26 +46,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2A300C72DC0C7533"]
-			id: "62120CC3258F035B"
-			shape: "hexagon"
-			size: 1.2d
-			tasks: [{
-				id: "72C1BF2B0B097C8F"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "techboom:forestry_circuits"
-					}
-				}
-				title: "Circuits"
-				type: "item"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
 			dependencies: [
 				"62120CC3258F035B"
 				"2CFFEF0941DDD68B"

@@ -11,8 +11,8 @@
 		id: "7A33371FDB0C7959"
 		linked_quest: "4879433BBEEF8352"
 		shape: "rsquare"
-		x: 6.243027210884364d
-		y: -8.735650510204053d
+		x: 5.800000000000007d
+		y: -8.72142857142857d
 	}]
 	quests: [
 		{
@@ -769,48 +769,6 @@
 			y: -10.962882653061179d
 		}
 		{
-			dependencies: ["5D86113FD3732735"]
-			description: [
-				"The most straightforwad way to generate energy by burning solid fuel. There two types of solid fuel generators you can make now."
-				""
-				"{@pagebreak}"
-				"&lCoal Generator&r is fuel efficient and will more slowly burn out fuel unlike it's relatives, but its energy output is rather slow. In theory it can generate more energy in the long run while your network is in congestion. Also don't generate much pollution at all! "
-				""
-				"It will stop burning fuel and even freeze burning timer if it can't output. "
-				""
-				"{@pagebreak}"
-				"&lStirling Dynamo&r optimal in generating a moderate amount of energy with average fuel consumption. It's output based on local demand: it will output less energy if network have abundance of it, but will still burn fuel. "
-				""
-				"If no fuel is provided and energy don't go anywhere, dynamo will loose stored amount very slowly overtime. "
-			]
-			id: "56766749439CD7E0"
-			rewards: [{
-				count: 4
-				id: "35ECB9EC0A470B06"
-				item: "minecraft:charcoal"
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 1.2d
-			tasks: [
-				{
-					id: "5476B07FF0EC880F"
-					item: "ad_astra:coal_generator"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "2D3F8FCBB88F979C"
-					item: "thermal:dynamo_stirling"
-					optional_task: true
-					type: "item"
-				}
-			]
-			title: "Primitive energy"
-			x: 4.424149659863962d
-			y: -7.449936224489761d
-		}
-		{
 			dependencies: ["10E87B6699909383"]
 			description: [
 				"Andesite Alloy being used in all early Create machines and kinetic components."
@@ -1160,25 +1118,6 @@
 			y: -17.0d
 		}
 		{
-			dependencies: ["56766749439CD7E0"]
-			description: ["Clockwork Engine is silly way to generate Forge Energy manually. It will change colors signaling how much it charged. "]
-			id: "65616A1695F0648D"
-			rewards: [{
-				count: 4
-				id: "1E4AE5D3AAD61883"
-				item: "minecraft:gold_ingot"
-				type: "item"
-			}]
-			size: 0.6d
-			tasks: [{
-				id: "59FFDAAEF4801924"
-				item: "forestry:engine_clockwork"
-				type: "item"
-			}]
-			x: 3.7430272108843567d
-			y: -6.735650510204039d
-		}
-		{
 			dependencies: ["10E87B6699909383"]
 			description: ["&oIron and Nickel&r alloy that needed in some machinery working with hot things."]
 			id: "4B31C89E0FA58CE0"
@@ -1500,39 +1439,6 @@
 			y: 5.0088860544217795d
 		}
 		{
-			dependencies: [
-				"56766749439CD7E0"
-				"4972940DA0DA30B4"
-				"1B421255FFACA12D"
-			]
-			dependency_requirement: "one_completed"
-			description: [
-				"Energy is your way to get any machine working. Now that you have generators its good idea to find how to distribute, direct and overal control it where you need."
-				""
-				"Most of generators use Forge Energy and produce energy in FE/t, where 't' means &ltick&r and counts as 1/20 of a second."
-				""
-				"&lSee 'Energy Management' tab for more info.&r"
-			]
-			icon: "thermal:rf_coil"
-			id: "69DB58E1CD20ED2B"
-			rewards: [{
-				id: "3792AF7CCF3B6972"
-				item: "minecraft:cookie"
-				type: "item"
-			}]
-			shape: "pentagon"
-			size: 1.5d
-			tasks: [{
-				dimension: "minecraft:overworld"
-				icon: "thermal:rf_coil"
-				id: "0400E52566859B34"
-				title: "Energy Management"
-				type: "dimension"
-			}]
-			x: 6.243027210884364d
-			y: -7.449936224489761d
-		}
-		{
 			dependencies: ["1836959FBE9CC719"]
 			dependency_requirement: "one_started"
 			description: ["If you plan use guide books from various mods then how about making a little library with chiseled bookshelves to store them?"]
@@ -1606,24 +1512,6 @@
 			title: "Ziplines"
 			x: 3.2500000000000004d
 			y: -9.100000000000001d
-		}
-		{
-			dependencies: ["56766749439CD7E0"]
-			description: [
-				"External Heater can make your normal furnaces work on energy instead of solid fuels. Additionally it can boost smelting speed if enough energy sustained in the procces. "
-				""
-				"Put it next to them and provide energy source for heater. You can disable it with redstone signal."
-			]
-			id: "1D2EA0B12A829837"
-			shape: "diamond"
-			tasks: [{
-				id: "70106F846BC5C2F0"
-				item: "immersiveengineering:furnace_heater"
-				type: "item"
-			}]
-			title: "Free furnaces"
-			x: 5.15034013605445d
-			y: -6.699936224489754d
 		}
 		{
 			dependencies: ["4EBBAB4B8A99D4A7"]
@@ -2000,45 +1888,6 @@
 			title: "Bane of Endermans"
 			x: -4.053794642857127d
 			y: -9.377508503401344d
-		}
-		{
-			dependencies: ["56766749439CD7E0"]
-			dependency_requirement: "one_started"
-			description: [
-				"You can find gems almost everywhere in the world, mostly mining ore veins. Some of them can look kinda useless for you without high quallity proccessing, but Lapidary dynamo here to help you! It can extract Forge Energy from different gems. "
-				""
-				"Gems have quiality that depends mostly on how hard to get them. Those that you can get mostly easy will give less energy."
-				""
-				"&lP.S.&r &oNot all gems in the list actually can be used in dynamo, but for convenience sake was used common tag for gems.&r "
-			]
-			icon: "thermal:dynamo_lapidary"
-			id: "04A0F70827AA6155"
-			shape: "diamond"
-			size: 0.7d
-			subtitle: "Gem eater"
-			tasks: [
-				{
-					id: "50C8EDD2D6B9BDEF"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:gems"
-						}
-					}
-					optional_task: true
-					title: "Gems"
-					type: "item"
-				}
-				{
-					id: "4CF35721AE3A75EE"
-					item: "thermal:dynamo_lapidary"
-					type: "item"
-				}
-			]
-			title: "Gems Application"
-			x: 5.043197278911589d
-			y: -8.128507653061185d
 		}
 		{
 			dependencies: ["5D86113FD3732735"]
@@ -3198,6 +3047,253 @@
 			y: -18.5d
 		}
 		{
+			dependencies: ["4EBBAB4B8A99D4A7"]
+			description: [
+				"In this modpack you not gonna loose most of items and things related to equipment:"
+				""
+				"- Any things related to Curios equipment."
+				""
+				"- Toolbelts and toolboxes."
+				""
+				"- Any backpacks."
+				""
+				"- Ammo Boxes."
+				""
+				"- Special armors like Jetpacks, Gliders and etc."
+				""
+				"{@pagebreak}"
+				"You will &lstill gonna loose&r things in your main inventory related to blocks, resources, common items and tools. At the same time you &lhotbar always stays the same&r even after death. So manage your inventory accordingly to not loose viable tools at your disposal. "
+				""
+				"And at last: your &larmor and tools will loose 25% of their durability&r after death. So still, try not to die much! "
+			]
+			icon: "createdeco:decal_skull"
+			id: "2DA0DB3EB74C60AF"
+			shape: "square"
+			tasks: [{
+				id: "25230F2B86428FDB"
+				title: "Death Savings"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7F1D22C969F965A6"]
+			description: ["Can be used to repair tools in normal crafting grid. Just keep in mind that main part of your tool define what material to use for repair kits."]
+			icon: {
+				Count: 1
+				id: "tconstruct:repair_kit"
+				tag: {
+					Material: "tconstruct:wood"
+				}
+			}
+			id: "217CB02CFE88C97E"
+			shape: "diamond"
+			size: 0.8d
+			tasks: [
+				{
+					id: "576F326299F8DED3"
+					title: "Repir Kits"
+					type: "checkmark"
+				}
+				{
+					id: "6765897405405D2B"
+					item: {
+						Count: 1
+						id: "tconstruct:repair_kit"
+						tag: {
+							Material: "tconstruct:wood"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -1.988275935374105d
+			y: -5.675127551020395d
+		}
+		{
+			dependencies: ["4B31C89E0FA58CE0"]
+			description: [
+				"&lHeat Generator&r is hybrid gen that can convert solid fuels or even lava into internal fuel capacity to generate some amount of energy in quick succession, but it's fuel efficiency left much to be desired."
+				""
+				"One of hiden talants of HG is to convert thermal heat of adjacent lava sources into small amount of energy per seconds. More sources are near, more energy it will gonna generate."
+			]
+			hide_dependent_lines: true
+			id: "1B421255FFACA12D"
+			shape: "diamond"
+			tasks: [{
+				id: "22C9C080107FFE0D"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["1A155790CD83B2A7"]
+			id: "05641858A233D910"
+			shape: "diamond"
+			tasks: [{
+				id: "3388CAAE5DE6EAB6"
+				item: "create:attribute_filter"
+				type: "item"
+			}]
+			x: -1.4963541666666345d
+			y: -17.706249999999965d
+		}
+		{
+			dependencies: ["56766749439CD7E0"]
+			description: ["Clockwork Engine is silly way to generate Forge Energy manually. It will change colors signaling how much it charged. "]
+			id: "65616A1695F0648D"
+			rewards: [{
+				count: 4
+				id: "1E4AE5D3AAD61883"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			size: 0.6d
+			tasks: [{
+				id: "59FFDAAEF4801924"
+				item: "forestry:engine_clockwork"
+				type: "item"
+			}]
+			x: 3.3d
+			y: -6.7214285714285555d
+		}
+		{
+			dependencies: ["5D86113FD3732735"]
+			description: [
+				"The most straightforwad way to generate energy by burning solid fuel. There two types of solid fuel generators you can make now."
+				""
+				"{@pagebreak}"
+				"&lCoal Generator&r is fuel efficient and will more slowly burn out fuel unlike it's relatives, but its energy output is rather slow. In theory it can generate more energy in the long run while your network is in congestion. Also don't generate much pollution at all! "
+				""
+				"It will stop burning fuel and even freeze burning timer if it can't output. "
+				""
+				"{@pagebreak}"
+				"&lStirling Dynamo&r optimal in generating a moderate amount of energy with average fuel consumption. It's output based on local demand: it will output less energy if network have abundance of it, but will still burn fuel. "
+				""
+				"If no fuel is provided and energy don't go anywhere, dynamo will loose stored amount very slowly overtime. "
+			]
+			id: "56766749439CD7E0"
+			rewards: [{
+				count: 4
+				id: "35ECB9EC0A470B06"
+				item: "minecraft:charcoal"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [
+				{
+					id: "5476B07FF0EC880F"
+					item: "ad_astra:coal_generator"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2D3F8FCBB88F979C"
+					item: "thermal:dynamo_stirling"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Primitive energy"
+			x: 3.9811224489796047d
+			y: -7.435714285714278d
+		}
+		{
+			dependencies: ["56766749439CD7E0"]
+			description: [
+				"External Heater can make your normal furnaces work on energy instead of solid fuels. Additionally it can boost smelting speed if enough energy sustained in the procces. "
+				""
+				"Put it next to them and provide energy source for heater. You can disable it with redstone signal."
+			]
+			id: "1D2EA0B12A829837"
+			shape: "diamond"
+			tasks: [{
+				id: "70106F846BC5C2F0"
+				item: "immersiveengineering:furnace_heater"
+				type: "item"
+			}]
+			title: "Free furnaces"
+			x: 4.707312925170094d
+			y: -6.685714285714271d
+		}
+		{
+			dependencies: [
+				"56766749439CD7E0"
+				"4972940DA0DA30B4"
+				"1B421255FFACA12D"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Energy is your way to get any machine working. Now that you have generators its good idea to find how to distribute, direct and overal control it where you need."
+				""
+				"Most of generators use Forge Energy and produce energy in FE/t, where 't' means &ltick&r and counts as 1/20 of a second."
+				""
+				"&lSee 'Energy Management' tab for more info.&r"
+			]
+			icon: "thermal:rf_coil"
+			id: "69DB58E1CD20ED2B"
+			rewards: [{
+				id: "3792AF7CCF3B6972"
+				item: "minecraft:cookie"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: "thermal:rf_coil"
+				id: "0400E52566859B34"
+				title: "Energy Management"
+				type: "dimension"
+			}]
+			x: 5.800000000000007d
+			y: -7.435714285714278d
+		}
+		{
+			dependencies: ["56766749439CD7E0"]
+			dependency_requirement: "one_started"
+			description: [
+				"You can find gems almost everywhere in the world, mostly mining ore veins. Some of them can look kinda useless for you without high quallity proccessing, but Lapidary dynamo here to help you! It can extract Forge Energy from different gems. "
+				""
+				"Gems have quiality that depends mostly on how hard to get them. Those that you can get mostly easy will give less energy."
+				""
+				"&lP.S.&r &oNot all gems in the list actually can be used in dynamo, but for convenience sake was used common tag for gems.&r "
+			]
+			icon: "thermal:dynamo_lapidary"
+			id: "04A0F70827AA6155"
+			shape: "diamond"
+			size: 0.7d
+			subtitle: "Gem eater"
+			tasks: [
+				{
+					id: "50C8EDD2D6B9BDEF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:gems"
+						}
+					}
+					optional_task: true
+					title: "Gems"
+					type: "item"
+				}
+				{
+					id: "4CF35721AE3A75EE"
+					item: "thermal:dynamo_lapidary"
+					type: "item"
+				}
+			]
+			title: "Gems Application"
+			x: 4.600170068027232d
+			y: -8.114285714285701d
+		}
+		{
 			dependencies: ["4879433BBEEF8352"]
 			description: [
 				"Powered by strange resonance of charged Certus quartz. "
@@ -3297,104 +3393,8 @@
 				}
 			]
 			title: "Applied Projectiles"
-			x: 6.243027210884371d
-			y: -9.914221938775484d
-		}
-		{
-			dependencies: ["4EBBAB4B8A99D4A7"]
-			description: [
-				"In this modpack you not gonna loose most of items and things related to equipment:"
-				""
-				"- Any things related to Curios equipment."
-				""
-				"- Toolbelts and toolboxes."
-				""
-				"- Any backpacks."
-				""
-				"- Ammo Boxes."
-				""
-				"- Special armors like Jetpacks, Gliders and etc."
-				""
-				"{@pagebreak}"
-				"You will &lstill gonna loose&r things in your main inventory related to blocks, resources, common items and tools. At the same time you &lhotbar always stays the same&r even after death. So manage your inventory accordingly to not loose viable tools at your disposal. "
-				""
-				"And at last: your &larmor and tools will loose 25% of their durability&r after death. So still, try not to die much! "
-			]
-			icon: "createdeco:decal_skull"
-			id: "2DA0DB3EB74C60AF"
-			shape: "square"
-			tasks: [{
-				id: "25230F2B86428FDB"
-				title: "Death Savings"
-				type: "checkmark"
-			}]
-			x: -4.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["7F1D22C969F965A6"]
-			description: ["Can be used to repair tools in normal crafting grid. Just keep in mind that main part of your tool define what material to use for repair kits."]
-			icon: {
-				Count: 1
-				id: "tconstruct:repair_kit"
-				tag: {
-					Material: "tconstruct:wood"
-				}
-			}
-			id: "217CB02CFE88C97E"
-			shape: "diamond"
-			size: 0.8d
-			tasks: [
-				{
-					id: "576F326299F8DED3"
-					title: "Repir Kits"
-					type: "checkmark"
-				}
-				{
-					id: "6765897405405D2B"
-					item: {
-						Count: 1
-						id: "tconstruct:repair_kit"
-						tag: {
-							Material: "tconstruct:wood"
-						}
-					}
-					optional_task: true
-					type: "item"
-				}
-			]
-			x: -1.988275935374105d
-			y: -5.675127551020395d
-		}
-		{
-			dependencies: ["4B31C89E0FA58CE0"]
-			description: [
-				"&lHeat Generator&r is hybrid gen that can convert solid fuels or even lava into internal fuel capacity to generate some amount of energy in quick succession, but it's fuel efficiency left much to be desired."
-				""
-				"One of hiden talants of HG is to convert thermal heat of adjacent lava sources into small amount of energy per seconds. More sources are near, more energy it will gonna generate."
-			]
-			hide_dependent_lines: true
-			id: "1B421255FFACA12D"
-			shape: "diamond"
-			tasks: [{
-				id: "22C9C080107FFE0D"
-				item: "mekanismgenerators:heat_generator"
-				type: "item"
-			}]
-			x: 4.5d
-			y: -18.0d
-		}
-		{
-			dependencies: ["1A155790CD83B2A7"]
-			id: "05641858A233D910"
-			shape: "diamond"
-			tasks: [{
-				id: "3388CAAE5DE6EAB6"
-				item: "create:attribute_filter"
-				type: "item"
-			}]
-			x: -1.4963541666666345d
-			y: -17.706249999999965d
+			x: 5.800000000000014d
+			y: -9.9d
 		}
 	]
 	title: "Age of Beginning"

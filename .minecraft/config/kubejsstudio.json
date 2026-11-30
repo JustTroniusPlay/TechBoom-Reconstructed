@@ -3,7 +3,7 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 5,
+  "tab": 0,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "tconstruct:smeltery/casting/scorched/brick_composite",
-  "recipesSearch": "tconstruct:smeltery/casting/scorched/brick_composite",
+  "recipesSelected": "forestry:fermenter/cactus_juice",
+  "recipesSearch": "forestry:fermenter/cactus_juice",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "",
@@ -61,21 +61,26 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\create\\compressing.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\railcraft\\rolling_machine.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\immersive_engineering\\crusher_customs.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\forestry\\bronze_woktable.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\changed_general_recipes\\remove_manual_metals.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\forestry\\carpenter_custom_recipes.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio\\recipes.js"
   ],
   "recentPicks": [
-    "item crusty_chunks:blast_clay",
-    "item minecraft:blaze_powder",
-    "item gtceu:netherrack_dust",
-    "item create:cinder_flour",
-    "item immersivegeology:raw_fire_clay",
-    "item gtceu:compressed_fireclay",
-    "item #forge:glass_panes/silica",
-    "item thermal:rubber",
-    "item gtceu:sticky_resin",
-    "item minecraft:water_bucket",
-    "item minecraft:leather",
-    "item minecraft:rotten_flesh"
+    "item railcraft:iron_electrode",
+    "item #forge:ingots/iron",
+    "item #forge:plates/steel",
+    "item railcraft:steel_electrode",
+    "item forestry:hardened_machine",
+    "item #forge:ingots/copper",
+    "item #forge:glass_panes",
+    "item railcraft:copper_electrode",
+    "item railcraft:tin_electrode",
+    "item #forge:plates/copper",
+    "item #forge:plates/bronze",
+    "item railcraft:bronze_electrode"
   ],
-  "filesActive": 0
+  "filesActive": 5
 }

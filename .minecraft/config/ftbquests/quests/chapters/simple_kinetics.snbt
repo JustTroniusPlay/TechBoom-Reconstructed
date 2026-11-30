@@ -24,21 +24,6 @@
 			x: 2.0207482993197416d
 			y: -10.273894557823109d
 		}
-		{
-			id: "7F316268B078E675"
-			linked_quest: "67C1B62B8C68F0F1"
-			shape: "diamond"
-			size: 1.2d
-			x: 2.4d
-			y: -0.6d
-		}
-		{
-			id: "36C29935BA17E4DE"
-			linked_quest: "5C9C2540BA21612F"
-			shape: "hexagon"
-			x: 1.7397959183673493d
-			y: -7.5714285714285765d
-		}
 	]
 	quests: [
 		{
@@ -240,13 +225,18 @@
 				""
 				"Instead of explaining things quests will say interesting facts. But if there no ponder then quest will still tell you what and how to use thing."
 			]
+			icon: "create:hand_crank"
 			id: "691DD9FDCE3E58DA"
+			rewards: [{
+				id: "2276CA8CA3EE5BBA"
+				item: "create:hand_crank"
+				type: "item"
+			}]
 			shape: "rsquare"
 			subtitle: "Please use Ponder!"
 			tasks: [{
-				id: "2F80DA5183FF4976"
-				item: "create:hand_crank"
-				type: "item"
+				id: "573734EE51F9621D"
+				type: "checkmark"
 			}]
 			x: 0.7302721088435433d
 			y: 0.06700680272108883d

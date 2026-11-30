@@ -5,14 +5,13 @@ ServerEvents.recipes(event => {
     Item.of('forestry:worktable', 1), 
     [
         'DAD',
-        'EBE', 
+        'DBD', 
         'DCD'
     ],
     {
         A: 'minecraft:writable_book',
         B: 'immersiveengineering:craftingtable', 
         C: 'create:crafting_blueprint',
-        D: '#forge:plates/bronze',
-        E: '#forge:gears/bronze'
+        D: '#forge:plates/bronze'
     })
 })

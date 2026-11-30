@@ -40,7 +40,7 @@ ServerEvents.recipes(event => {
             event.remove({id: "createdieselgenerators:compat/immersiveengineering/" + metal + "_sheet"});
             event.remove({id: "createdieselgenerators:hammering/" + metal + "_sheet"});
             event.remove({id: "createdieselgenerators:compat/createaddition/" + metal + "_sheet"});
-            event.remove({id: "railcraft:rolling/" + metal + "_plate"});
+            //event.remove({id: "railcraft:rolling/" + metal + "_plate"});
 
             //Rods
             event.remove({id: "ad_astra:" + metal + "_rod"});

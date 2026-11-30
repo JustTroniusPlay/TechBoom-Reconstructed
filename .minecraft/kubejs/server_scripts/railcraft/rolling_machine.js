@@ -4,6 +4,10 @@ ServerEvents.recipes(event => {
         "minecraft:crafting_table",
         "gtceu:bronze_gearbox"
     )
+    event.replaceInput({id:"railcraft:manual_rolling_machine"},
+        "thermal:bronze_gear",
+        "#forge:treated_wood"
+    )
 
     event.remove({id: "railcraft:powered_rolling_machine"});
     event.shaped(

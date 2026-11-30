@@ -1,4 +1,5 @@
 {
+	autofocus_id: "332E6B2C638AE656"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "fluid_management"
@@ -12,31 +13,31 @@
 			linked_quest: "37506D0DC482AAA8"
 			shape: "pentagon"
 			size: 1.5d
-			x: 6.45d
-			y: -4.3d
+			x: 6.5d
+			y: -5.0d
 		}
 		{
 			id: "453D25EC705F69D3"
 			linked_quest: "540D62BE372AE7D1"
 			shape: "gear"
 			size: 0.6d
-			x: 0.0d
-			y: -5.1d
+			x: 2.6999999999999997d
+			y: -12.299999999999999d
 		}
 		{
 			id: "0B8FFB12D799766E"
 			linked_quest: "2F69960DFCAC5C3C"
 			size: 0.7d
-			x: -4.4886904761904916d
-			y: -5.151020408163268d
+			x: -3.8886904761904915d
+			y: -9.351020408163267d
 		}
 		{
 			id: "3433388B42F2FE0C"
 			linked_quest: "480641273B63C681"
 			shape: "diamond"
 			size: 0.7d
-			x: 3.0d
-			y: -9.0d
+			x: 0.7d
+			y: -10.85d
 		}
 	]
 	quests: [
@@ -56,8 +57,8 @@
 				item: "create:mechanical_pump"
 				type: "item"
 			}]
-			x: -2.7499999999999996d
-			y: -6.04625850340136d
+			x: -2.1499999999999995d
+			y: -10.246258503401359d
 		}
 		{
 			dependencies: ["72304D7D63A87E7A"]
@@ -76,8 +77,8 @@
 				item: "create:smart_fluid_pipe"
 				type: "item"
 			}]
-			x: -2.1486394557823103d
-			y: -6.928571428571431d
+			x: -1.5486394557823102d
+			y: -11.12857142857143d
 		}
 		{
 			dependencies: ["72304D7D63A87E7A"]
@@ -95,8 +96,8 @@
 				item: "create:fluid_valve"
 				type: "item"
 			}]
-			x: -3.2710884353741547d
-			y: -6.928571428571427d
+			x: -2.6710884353741546d
+			y: -11.128571428571426d
 		}
 		{
 			dependencies: [
@@ -113,8 +114,8 @@
 				item: "create:portable_fluid_interface"
 				type: "item"
 			}]
-			x: 8.924999999999999d
-			y: -4.25d
+			x: 9.725d
+			y: -5.8d
 		}
 		{
 			dependencies: ["72304D7D63A87E7A"]
@@ -130,8 +131,8 @@
 				item: "create:hose_pulley"
 				type: "item"
 			}]
-			x: -2.7200680272108726d
-			y: -7.5d
+			x: -2.1200680272108725d
+			y: -11.7d
 		}
 		{
 			dependencies: ["332E6B2C638AE656"]
@@ -153,8 +154,8 @@
 				item: "immersiveengineering:fluid_pump"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -9.0d
+			x: 5.599999999999999d
+			y: -10.4d
 		}
 		{
 			dependencies: ["37506D0DC482AAA8"]
@@ -190,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 6.433333333333313d
-			y: -5.526020408163251d
+			x: 1.9999999999999998d
+			y: -4.949999999999999d
 		}
 		{
 			dependencies: [
@@ -220,8 +221,8 @@
 				type: "item"
 			}]
 			title: "Water Tank Siding"
-			x: 6.471428571428558d
-			y: -6.635544217687048d
+			x: 1.9999999999999998d
+			y: -5.949999999999999d
 		}
 		{
 			dependencies: ["11A8EA423A27F25F"]
@@ -256,8 +257,8 @@
 				}
 			]
 			title: "Modular Tank"
-			x: 8.927806122448985d
-			y: -5.271938775510186d
+			x: 9.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["37506D0DC482AAA8"]
@@ -285,8 +286,8 @@
 				}
 			]
 			title: "Modular Tanks"
-			x: 7.999234693877554d
-			y: -4.261734693877536d
+			x: 9.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5186990A391ADB8D"]
@@ -311,8 +312,8 @@
 				}
 			]
 			title: "Variations"
-			x: 7.5d
-			y: -3.75d
+			x: 9.0d
+			y: -5.75d
 		}
 		{
 			dependencies: [
@@ -396,11 +397,11 @@
 				}
 			]
 			title: "Pick Your Hydration"
-			x: 2.221428571428575d
-			y: -6.142857142857146d
+			x: 1.9214285714285753d
+			y: -9.381632653061235d
 		}
 		{
-			dependencies: ["332E6B2C638AE656"]
+			dependencies: ["480641273B63C681"]
 			description: ["Can be put on GregTech pipes sides to extract or insert fluids."]
 			id: "724160D9F6565F29"
 			shape: "diamond"
@@ -409,8 +410,8 @@
 				item: "ulvcovm:ulv_electric_pump"
 				type: "item"
 			}]
-			x: 2.198639455782299d
-			y: -10.1877551020408d
+			x: -2.1710884353741466d
+			y: -14.445578231292501d
 		}
 		{
 			dependencies: ["332E6B2C638AE656"]
@@ -427,8 +428,8 @@
 				item: "mekanism:basic_mechanical_pipe"
 				type: "item"
 			}]
-			x: -1.0d
-			y: -10.0d
+			x: 1.808163265306149d
+			y: -13.200340136054415d
 		}
 		{
 			dependencies: [
@@ -443,7 +444,6 @@
 			]
 			icon: "gtceu:treated_wood_normal_fluid_pipe"
 			id: "6C4F567410AA97A0"
-			shape: "diamond"
 			size: 0.7d
 			tasks: [
 				{
@@ -459,8 +459,8 @@
 				}
 			]
 			title: "Wooden Pipes"
-			x: 5.198086734693881d
-			y: -5.911734693877548d
+			x: 2.8d
+			y: -6.6499999999999995d
 		}
 		{
 			dependencies: [
@@ -474,8 +474,8 @@
 				item: "create_factory_logistics:jar_packager"
 				type: "item"
 			}]
-			x: -4.5d
-			y: -6.089115646258504d
+			x: -3.9d
+			y: -10.289115646258503d
 		}
 		{
 			dependencies: [
@@ -490,8 +490,8 @@
 				item: "create_factory_logistics:factory_fluid_gauge"
 				type: "item"
 			}]
-			x: -4.5d
-			y: -6.946258503401358d
+			x: -3.9d
+			y: -11.146258503401357d
 		}
 		{
 			dependencies: ["72304D7D63A87E7A"]
@@ -502,8 +502,8 @@
 				item: "create:spout"
 				type: "item"
 			}]
-			x: -2.720068027210887d
-			y: -5.071428571428573d
+			x: -2.1200680272108867d
+			y: -9.271428571428572d
 		}
 		{
 			dependencies: ["7B64D58280611794"]
@@ -514,8 +514,8 @@
 				item: "create_things_and_misc:spout_gun"
 				type: "item"
 			}]
-			x: -2.4499999999999997d
-			y: -4.3462585034013586d
+			x: -1.8499999999999996d
+			y: -8.546258503401358d
 		}
 		{
 			dependencies: ["7B64D58280611794"]
@@ -532,8 +532,8 @@
 				}
 				type: "item"
 			}]
-			x: -3.05d
-			y: -4.3462585034013586d
+			x: -2.4499999999999997d
+			y: -8.546258503401358d
 		}
 		{
 			dependencies: ["3129F95624CBEDD4"]
@@ -550,8 +550,15 @@
 			size: 1.5d
 			tasks: [
 				{
+					id: "7A6A586ECE79CD08"
+					item: "gtceu:wood_drum"
+					optional_task: true
+					type: "item"
+				}
+				{
 					id: "245EC16FFDD91042"
 					item: "gtceu:bronze_drum"
+					optional_task: true
 					type: "item"
 				}
 				{
@@ -575,8 +582,8 @@
 				}
 			]
 			title: "Better Buckets"
-			x: 2.25d
-			y: -4.5d
+			x: -1.4500000000000002d
+			y: -4.75d
 		}
 		{
 			dependencies: [
@@ -591,8 +598,8 @@
 				item: "immersiveengineering:metal_barrel"
 				type: "item"
 			}]
-			x: 3.25d
-			y: -4.0d
+			x: -2.85d
+			y: -5.386734693877544d
 		}
 		{
 			dependencies: ["37506D0DC482AAA8"]
@@ -632,8 +639,8 @@
 				}
 			]
 			title: "Simple Multiblock Tanks"
-			x: 5.5d
-			y: -3.0d
+			x: 8.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["62F294152390992E"]
@@ -645,8 +652,8 @@
 				item: "immersiveengineering:fluid_placer"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -9.799999999999999d
+			x: 5.599999999999999d
+			y: -11.2d
 		}
 		{
 			dependencies: ["332E6B2C638AE656"]
@@ -662,8 +669,8 @@
 				item: "immersiveengineering:fluid_sorter"
 				type: "item"
 			}]
-			x: 4.5d
-			y: -10.0d
+			x: 3.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["29271E54A7DBAF2E"]
@@ -674,8 +681,8 @@
 				item: "immersivetechnology:barrel_steel"
 				type: "item"
 			}]
-			x: 3.25d
-			y: -3.3714285714285666d
+			x: -3.45d
+			y: -5.736734693877544d
 		}
 		{
 			dependencies: ["7931B771167AFDFE"]
@@ -709,8 +716,8 @@
 				}
 			]
 			title: "Fancy Tank"
-			x: 5.5d
-			y: -2.0d
+			x: 7.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["724160D9F6565F29"]
@@ -721,8 +728,8 @@
 				item: "ulvcovm:ulv_fluid_regulator"
 				type: "item"
 			}]
-			x: 2.1734693877551052d
-			y: -11.16122448979591d
+			x: -2.1962585034013404d
+			y: -15.41904761904761d
 		}
 		{
 			dependencies: ["332E6B2C638AE656"]
@@ -754,8 +761,8 @@
 				}
 			]
 			title: "Potin Alloy"
-			x: 1.5d
-			y: -9.0d
+			x: -0.5d
+			y: -14.5d
 		}
 		{
 			dependencies: [
@@ -774,8 +781,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.8999999999999999d
-			y: -5.092857142857197d
+			x: 2.7d
+			y: -11.392857142857196d
 		}
 		{
 			dependencies: ["37506D0DC482AAA8"]
@@ -800,12 +807,11 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: -2.0d
+			x: 6.5d
+			y: -7.5d
 		}
 		{
 			dependencies: [
-				"724160D9F6565F29"
 				"1B95E7F9A5CBDBE8"
 				"480641273B63C681"
 			]
@@ -841,8 +847,8 @@
 				}
 			]
 			title: "Cover Control"
-			x: 3.15d
-			y: -10.15d
+			x: 0.0d
+			y: -10.85d
 		}
 		{
 			dependencies: ["0B9E46B8967F33B0"]
@@ -854,8 +860,8 @@
 				item: "forestry:raintank"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -5.95d
+			x: 1.4d
+			y: -6.6499999999999995d
 		}
 		{
 			dependencies: ["3E8CD30DEAF3BF95"]
@@ -884,8 +890,8 @@
 				}
 			]
 			title: "Steel Modularity"
-			x: 8.924999999999999d
-			y: -6.375d
+			x: 9.725d
+			y: -7.5d
 		}
 		{
 			dependencies: [
@@ -895,15 +901,15 @@
 			description: ["Cans can store fluids as a item and will stack to 64. One tin can = 1 bucket. But you can't place liquid back in the world."]
 			id: "784AEC9BF8755F95"
 			shape: "diamond"
-			size: 0.85d
+			size: 1.0d
 			tasks: [{
 				id: "5180B590AD80BFD9"
 				item: "forestry:can"
 				type: "item"
 			}]
 			title: "Stackable Liquids"
-			x: 1.275d
-			y: -3.4d
+			x: -0.9500000000000002d
+			y: -6.25d
 		}
 		{
 			dependencies: ["62F294152390992E"]
@@ -915,8 +921,8 @@
 				item: "immersivetechnology:trash_fluid"
 				type: "item"
 			}]
-			x: 7.7d
-			y: -9.45d
+			x: 6.299999999999998d
+			y: -10.85d
 		}
 		{
 			dependencies: ["62F294152390992E"]
@@ -932,8 +938,8 @@
 				item: "immersivetechnology:valve_fluid"
 				type: "item"
 			}]
-			x: 6.3d
-			y: -9.45d
+			x: 4.8999999999999995d
+			y: -10.85d
 		}
 		{
 			dependencies: ["724160D9F6565F29"]
@@ -945,8 +951,8 @@
 				item: "gtceu:fluid_filter"
 				type: "item"
 			}]
-			x: 1.4d
-			y: -10.15d
+			x: -2.9697278911564453d
+			y: -14.407823129251701d
 		}
 		{
 			dependencies: ["0B9E46B8967F33B0"]
@@ -956,19 +962,21 @@
 				"But you probably need some good luck to get it!"
 			]
 			id: "0FC22D30E0F736AF"
+			shape: "diamond"
 			size: 0.7d
 			tasks: [{
 				id: "41CE82DDF26BCB75"
 				item: "thermal:device_water_gen"
 				type: "item"
 			}]
-			x: 5.95d
-			y: -5.95d
+			x: 1.05d
+			y: -5.599999999999999d
 		}
 		{
 			dependencies: ["031595756B809ADC"]
 			id: "7067FCA367EB961F"
 			shape: "diamond"
+			size: 1.0d
 			tasks: [{
 				id: "07095F1ED998BA9C"
 				item: {
@@ -978,8 +986,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.8375425170067814d
-			y: -3.798129251700672d
+			x: -1.4500000000000002d
+			y: -6.75d
 		}
 		{
 			dependencies: ["08F0E06F30471E3E"]
@@ -990,8 +998,8 @@
 				item: "thermal:fluid_tank_augment"
 				type: "item"
 			}]
-			x: 1.4214285714285695d
-			y: -1.2786564625850212d
+			x: -3.75d
+			y: -4.7d
 		}
 		{
 			dependencies: [
@@ -1018,15 +1026,15 @@
 				}
 				type: "item"
 			}]
-			x: 1.4d
-			y: -2.1d
+			x: -3.0d
+			y: -4.35d
 		}
 		{
 			dependencies: ["031595756B809ADC"]
 			description: ["Can be used to empty different machines from liquids."]
 			id: "7C759EAE8A7994A1"
 			shape: "diamond"
-			size: 0.7d
+			size: 1.0d
 			tasks: [
 				{
 					id: "2B2BB43AE75236F3"
@@ -1042,13 +1050,13 @@
 				}
 			]
 			title: "Pipettes"
-			x: 3.2491071428571274d
-			y: -4.821938775510191d
+			x: -1.9500000000000002d
+			y: -6.25d
 		}
 		{
 			dependencies: [
-				"031595756B809ADC"
 				"5169668687940129"
+				"29271E54A7DBAF2E"
 			]
 			id: "39220EE8A1441C5D"
 			tasks: [{
@@ -1056,8 +1064,8 @@
 				item: "mekanism:basic_fluid_tank"
 				type: "item"
 			}]
-			x: 3.0d
-			y: -2.0d
+			x: -2.844217687074786d
+			y: -6.25d
 		}
 		{
 			dependencies: ["332E6B2C638AE656"]
@@ -1087,8 +1095,8 @@
 				}
 			]
 			title: "Fluiduct Attachments"
-			x: -1.0d
-			y: -8.0d
+			x: 5.530272108843555d
+			y: -12.526190476190472d
 		}
 		{
 			dependencies: ["7931B771167AFDFE"]
@@ -1127,12 +1135,13 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: -2.5d
+			x: 8.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["0B9E46B8967F33B0"]
 			description: ["Weird small cacty that contains water. Who needs pumps if you can farm your water supply?"]
+			icon: "pamhc2crops:barrelcactusitem"
 			id: "76728BEDEFADADDE"
 			shape: "diamond"
 			size: 0.7d
@@ -1148,8 +1157,8 @@
 					type: "item"
 				}
 			]
-			x: 7.071045918367346d
-			y: -7.219940476190466d
+			x: 2.8d
+			y: -5.599999999999999d
 		}
 		{
 			dependencies: ["72304D7D63A87E7A"]
@@ -1159,8 +1168,8 @@
 				item: "create:item_drain"
 				type: "item"
 			}]
-			x: -1.7146683673469383d
-			y: -5.077083333333313d
+			x: -1.1146683673469382d
+			y: -9.277083333333312d
 		}
 	]
 	title: "Fluid Management"

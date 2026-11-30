@@ -13,16 +13,29 @@
 		x: 2.5d
 		y: -0.5d
 	}]
-	quests: [{
-		dependencies: ["1C59476B07336B42"]
-		id: "624171A3B6CEFD0A"
-		tasks: [{
-			id: "4B844042B4DE19DF"
-			item: "gtceu:lv_steam_turbine"
-			type: "item"
-		}]
-		x: 2.5d
-		y: 1.5d
-	}]
+	quests: [
+		{
+			dependencies: ["1C59476B07336B42"]
+			id: "624171A3B6CEFD0A"
+			tasks: [{
+				id: "4B844042B4DE19DF"
+				item: "gtceu:lv_steam_turbine"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1C59476B07336B42"]
+			id: "61E7DD1A5DA14727"
+			tasks: [{
+				id: "42232CA1A00D0A28"
+				item: "gtceu:lv_distillery"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+	]
 	title: "Complex Electronics [WIP]"
 }

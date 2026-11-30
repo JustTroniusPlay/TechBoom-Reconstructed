@@ -95,6 +95,44 @@ ServerEvents.recipes(event => {
             },
             time: 60
         });
+        
+        event.custom({
+            type: "forestry:carpenter",
+            box: [],
+            liquid: {
+                Amount: 1000,
+                FluidName: creo
+            },
+            recipe: {
+                type: "minecraft:crafting_shaped",
+                category: "misc",
+                key: {
+                  "#": 
+                  {
+                      tag: "forge:plates/bronze"
+                  },
+                  "$":
+                  {
+                    item: "railcraft:rebar" 
+                  },
+                  "%":
+                  {
+                    item: "railcraft:charge_coil"
+                  }
+                },
+                pattern: [
+                "#$#",
+                "$%$",
+                "#$#"
+                ],
+                result: {
+                count: 1,
+                item: "forestry:sturdy_machine"
+                },
+                show_notification: true
+            },
+            time: 60
+        });
     })
     
     //Fluix Crystals

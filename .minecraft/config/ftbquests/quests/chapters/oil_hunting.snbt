@@ -1,4 +1,5 @@
 {
+	autofocus_id: "5B4C03560857B7FA"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "oil_hunting"
@@ -19,6 +20,69 @@
 			linked_quest: "0D95F54AC91C2DF0"
 			x: 6.530612244897959d
 			y: 7.551020408163257d
+		}
+		{
+			id: "3320091E39568756"
+			linked_quest: "209DE8284AADF311"
+			shape: "diamond"
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			id: "15AD720640AB23B7"
+			linked_quest: "3CD6BF0CF344C8A1"
+			shape: "diamond"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			id: "00621E4240444FD1"
+			linked_quest: "28AF57B15FD06843"
+			shape: "diamond"
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			id: "06E1067F0FF8485A"
+			linked_quest: "16FA4B48AB337396"
+			shape: "diamond"
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			id: "19C511B5136D63C3"
+			linked_quest: "61E7DD1A5DA14727"
+			shape: "diamond"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			id: "4693F95E442579E0"
+			linked_quest: "05BC74C712E41396"
+			shape: "diamond"
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			id: "1A7891A1B3D865F9"
+			linked_quest: "5771754309EAFB99"
+			shape: "diamond"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "3D03E19A6FDB5F51"
+			linked_quest: "1A3BA4BEFD861942"
+			shape: "diamond"
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			id: "602C6A0C15F8EB06"
+			linked_quest: "5FDD4C98C139F016"
+			shape: "diamond"
+			x: 3.5d
+			y: 1.0d
 		}
 	]
 	quests: [
@@ -144,10 +208,9 @@
 		}
 		{
 			dependencies: [
+				"73127758465F047B"
+				"0C85068F2A084E22"
 				"09349E61D7AF0C55"
-				"28AF57B15FD06843"
-				"209DE8284AADF311"
-				"2185592369B7D5FC"
 			]
 			dependency_requirement: "one_completed"
 			description: [
@@ -216,6 +279,102 @@
 			}]
 			x: 7.5d
 			y: 5.7d
+		}
+		{
+			dependencies: [
+				"05BC74C712E41396"
+				"5771754309EAFB99"
+				"5FDD4C98C139F016"
+			]
+			dependency_requirement: "one_completed"
+			icon: "gtceu:seed_oil_bucket"
+			id: "73127758465F047B"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3DD1BF8C5E3C8BBF"
+					type: "checkmark"
+				}
+				{
+					id: "1C7654A34395216C"
+					item: "forestry:bucket_seed_oil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6B5F155F470FD38A"
+					item: "gtceu:seed_oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "24B4A0ABB6E5F7C9"
+					item: "createaddition:seed_oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4C6CC39711B8F054"
+					item: "createdieselgenerators:plant_oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3C0D21EBE115BA1F"
+					item: "immersiveengineering:plantoil_bucket"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Seed Oil"
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"209DE8284AADF311"
+				"3CD6BF0CF344C8A1"
+				"28AF57B15FD06843"
+				"16FA4B48AB337396"
+				"61E7DD1A5DA14727"
+			]
+			dependency_requirement: "one_completed"
+			icon: "forestry:bucket_bio_ethanol"
+			id: "0C85068F2A084E22"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "161C883E9FB4E13B"
+					type: "checkmark"
+				}
+				{
+					id: "5E7690C6EB184ADB"
+					item: "createdieselgenerators:ethanol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "712D8E6A78949785"
+					item: "forestry:bucket_bio_ethanol"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "13889F29822E843E"
+					item: "immersiveengineering:ethanol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5DAACC341A0856AF"
+					item: "gtceu:ethanol_bucket"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Ethanol"
+			x: 7.5d
+			y: 1.5d
 		}
 	]
 	title: "Spinning Diesel"

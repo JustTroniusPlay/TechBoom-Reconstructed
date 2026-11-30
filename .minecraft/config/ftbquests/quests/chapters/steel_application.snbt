@@ -6,7 +6,7 @@
 	group: "67E30E93A58EC129"
 	icon: "tconstruct:clear_glass"
 	id: "472969E081960F79"
-	order_index: 2
+	order_index: 3
 	quest_links: [
 		{
 			id: "6980E7250D230491"
@@ -23,13 +23,6 @@
 			size: 0.7d
 			x: 2.5d
 			y: 0.0d
-		}
-		{
-			id: "28C2EDC2B52649C2"
-			linked_quest: "5C9C2540BA21612F"
-			shape: "hexagon"
-			x: 4.0d
-			y: -1.0d
 		}
 		{
 			id: "69298028232E244E"
@@ -849,27 +842,6 @@
 			}]
 			x: 1.75d
 			y: -0.35d
-		}
-		{
-			dependencies: ["5361A9865C6547F4"]
-			description: [
-				"Consumes FE energy to maintain heat and make various components for Forestry farms."
-				""
-				"&lContinue in \"Industrial Beekeeper\" tab next.&r"
-				""
-				"{@pagebreak}"
-				"You can use it to create glass blocks as alternative to alloy smelter. You can find this recipe in JEI, but &lyou still need block mold in right up slot&r. Resulted output don't stack, so prepare to get items by some means.  "
-			]
-			id: "4EC0457BBD8103AA"
-			shape: "gear"
-			size: 1.2d
-			tasks: [{
-				id: "2B68C930073C9943"
-				item: "forestry:fabricator"
-				type: "item"
-			}]
-			x: 3.2345238095238145d
-			y: -1.9047619047619122d
 		}
 		{
 			dependencies: ["76422C026A6749CA"]

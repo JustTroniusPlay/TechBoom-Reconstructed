@@ -5,7 +5,7 @@
 	group: "2A52AF7C0A2DD052"
 	icon: "immersiveengineering:heavy_engineering"
 	id: "323F0B0CF9AE49CB"
-	order_index: 1
+	order_index: 0
 	quest_links: [
 		{
 			id: "29EEF1CFBE826818"
@@ -539,7 +539,7 @@
 			dependencies: [
 				"5FDD4C98C139F016"
 				"60252A3A1D935245"
-				"745A282BA4A843D5"
+				"7B2C8205EC91FAA1"
 			]
 			description: [
 				"Arc Furnace is powerful multiblock machine &ocapable of processing multiple recipes&r at ones, but consumes a bunch of energy which indicated by its multiple energy inputs on the back."

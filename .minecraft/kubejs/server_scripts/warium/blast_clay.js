@@ -23,9 +23,12 @@ ServerEvents.recipes(event => {
             {"tag": "techboom:fire_clay"},
             {"tag": 'forge:dusts/netherrack'},
             {"item": 'minecraft:blaze_powder'},
+            {"item":"immersiveengineering:mold_packing_4"}
           ],
             "results": 
-              [{"item": "crusty_chunks:blast_clay", "count": 4}]
+              [
+                {"item": "crusty_chunks:blast_clay", "count": 4},
+                {"item":"immersiveengineering:mold_packing_4"}]
     
   }).id('techboom:blast_clay_ie')
 

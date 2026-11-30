@@ -1,5 +1,5 @@
 {
-	autofocus_id: "51D2A2A99A671311"
+	autofocus_id: "1FB9F832D1214239"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "bronze_age"
@@ -17,14 +17,6 @@
 			y: 0.0d
 		}
 		{
-			id: "1C88D3CDC422080B"
-			linked_quest: "4B31C89E0FA58CE0"
-			shape: "octagon"
-			size: 0.5d
-			x: 0.3992705676020236d
-			y: -3.861224489795923d
-		}
-		{
 			id: "0E64812A0919423B"
 			linked_quest: "031595756B809ADC"
 			shape: "pentagon"
@@ -37,36 +29,23 @@
 			linked_quest: "1A155790CD83B2A7"
 			shape: "octagon"
 			size: 0.85d
-			x: 4.299999999999983d
-			y: -8.337861394557812d
+			x: 2.440476190476197d
+			y: -6.0772108843537325d
+		}
+		{
+			id: "6EE58B46728A2D1F"
+			linked_quest: "7B2C8205EC91FAA1"
+			shape: "rsquare"
+			size: 1.2d
+			x: 3.797619047619058d
+			y: -7.661904761904765d
 		}
 	]
 	quests: [
 		{
 			dependencies: [
-				"4619627EEEE566A4"
-				"15B5CF1F309CA82A"
-			]
-			description: [
-				"You can use Carpenter to automate creation of wooden ties for your railroads."
-				""
-				"Supply machine with creosote of any kind and put wooden slabs. It even make 4 that way!"
-			]
-			id: "4C7E5BEF0E29D6F3"
-			shape: "hexagon"
-			size: 0.7d
-			tasks: [{
-				id: "4B49A1C5DB4AA5D3"
-				item: "railcraft:wooden_tie"
-				type: "item"
-			}]
-			x: 5.479366961628386d
-			y: -4.179320790816291d
-		}
-		{
-			dependencies: [
-				"3129F95624CBEDD4"
 				"330180412AC025EA"
+				"4DB042DAF83D7A0A"
 			]
 			description: ["Machine that can make some special crafts automaticaly. Most of the Forestry related machines made out of simple materials, so they can be made easily."]
 			id: "4619627EEEE566A4"
@@ -77,7 +56,7 @@
 				item: "forestry:carpenter"
 				type: "item"
 			}]
-			x: 6.5d
+			x: 8.0d
 			y: -3.0d
 		}
 		{
@@ -100,8 +79,8 @@
 				}
 			]
 			title: "Piece of paper"
-			x: 6.520484062765725d
-			y: -3.8439811862244753d
+			x: 7.0d
+			y: -3.85d
 		}
 		{
 			dependencies: ["031595756B809ADC"]
@@ -118,12 +97,12 @@
 						value: "gtceu:tools/crafting_wrenches"
 					}
 				}
-				title: "Any #gtceu:tools/crafting_wrenches"
+				title: "Crafting Wrenches"
 				type: "item"
 			}]
 			title: "Work Wrenches"
 			x: -2.0878281781462675d
-			y: -1.5554262329931845d
+			y: -1.2304262329931848d
 		}
 		{
 			dependencies: ["7D3FA2BBD1033FE9"]
@@ -147,7 +126,7 @@
 			}]
 			title: "Start of steam age!"
 			x: -2.0885576105442447d
-			y: -3.174999999999998d
+			y: -2.8499999999999983d
 		}
 		{
 			dependencies: ["3129F95624CBEDD4"]
@@ -182,31 +161,24 @@
 				}
 			]
 			title: "First Coke Oven"
-			x: 1.514285714285697d
-			y: -3.766432823129242d
+			x: 1.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["3129F95624CBEDD4"]
+			dependencies: ["15B5CF1F309CA82A"]
 			description: ["Manual way to make rails and create other simple components."]
 			icon: "railcraft:manual_rolling_machine"
 			id: "4DB042DAF83D7A0A"
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "19BA601086193C7D"
-					item: "railcraft:manual_rolling_machine"
-					type: "item"
-				}
-				{
-					id: "0573D216B9685656"
-					item: "railcraft:standard_rail"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "19BA601086193C7D"
+				item: "railcraft:manual_rolling_machine"
+				type: "item"
+			}]
 			title: "Rails Time!"
-			x: 3.50462837478743d
-			y: -2.8d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4DB042DAF83D7A0A"]
@@ -233,19 +205,19 @@
 				}
 			]
 			title: "Unreliable batteries"
-			x: 3.5052538398171507d
-			y: -1.9330622874149483d
+			x: 6.013945578231294d
+			y: -2.14176631590135d
 		}
 		{
-			dependencies: [
-				"4DB042DAF83D7A0A"
-				"4C7E5BEF0E29D6F3"
-			]
+			dependencies: ["4619627EEEE566A4"]
 			description: [
 				"Standart rails that opens a bunch of possibilities for you in minecart uses."
 				""
+				"You can use Carpenter to automate creation of wooden ties for your railroads. Supply machine with creosote of any kind and put wooden slabs. It even make 4 that way!"
+				""
 				"&lCheck \"Transportation\" tab to continue.&r"
 			]
+			icon: "minecraft:rail"
 			id: "7DD34728381D1555"
 			rewards: [{
 				count: 64
@@ -253,20 +225,35 @@
 				item: "minecraft:rail"
 				type: "item"
 			}]
-			shape: "gear"
-			size: 1.2d
-			tasks: [{
-				count: 16L
-				id: "0548D962A8BAE3F6"
-				item: "minecraft:rail"
-				type: "item"
-			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "19A9E4760B33CFD7"
+					item: "railcraft:standard_rail"
+					type: "item"
+				}
+				{
+					id: "141984B7A8ECBD76"
+					item: "railcraft:wooden_tie"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "0548D962A8BAE3F6"
+					item: "minecraft:rail"
+					type: "item"
+				}
+			]
 			title: "Railways"
-			x: 3.5052538398171578d
-			y: -4.1507493622448735d
+			x: 8.013945578231287d
+			y: -1.6179567920918316d
 		}
 		{
-			dependencies: ["51D2A2A99A671311"]
+			dependencies: [
+				"51D2A2A99A671311"
+				"49EAA9A6F41A7551"
+			]
 			description: ["Using charcoal and other resources you can craft gundpowder."]
 			id: "4565506C16FA5FC3"
 			shape: "hexagon"
@@ -276,8 +263,8 @@
 				item: "minecraft:gunpowder"
 				type: "item"
 			}]
-			x: 2.1d
-			y: -2.8d
+			x: 1.05d
+			y: -2.1d
 		}
 		{
 			can_repeat: true
@@ -301,8 +288,8 @@
 				title: "Manual for engineering"
 				type: "checkmark"
 			}]
-			x: 2.340968125531454d
-			y: -3.7987430909863846d
+			x: 1.05d
+			y: -3.85d
 		}
 		{
 			dependencies: ["15B5CF1F309CA82A"]
@@ -359,15 +346,19 @@
 				}
 			]
 			title: "Multiblock Tank"
-			x: 1.622302827380942d
-			y: -6.462213010204067d
+			x: 3.75d
+			y: -1.5d
 		}
 		{
-			dependencies: ["51D2A2A99A671311"]
+			dependencies: [
+				"51D2A2A99A671311"
+				"49EAA9A6F41A7551"
+			]
+			dependency_requirement: "one_completed"
 			description: [
 				"Creosot is essential to make treated planks that you can use in some components."
 				""
-				"And it can be used as fuel for some generators."
+				"And it can be used as fuel for some generators or boilers."
 			]
 			icon: "immersiveengineering:treated_wood_horizontal"
 			id: "15B5CF1F309CA82A"
@@ -382,18 +373,31 @@
 			tasks: [
 				{
 					id: "6B35BA0BBC89FCC8"
-					item: "immersiveengineering:creosote_bucket"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:creosot_bucket"
+						}
+					}
+					title: "Bucket of Creosote Oil"
 					type: "item"
 				}
 				{
-					count: 8L
 					id: "2722D0C47AD4802C"
-					item: { Count: 8, id: "immersiveengineering:treated_wood_horizontal" }
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:treated_wood"
+						}
+					}
+					title: "Treated Planks"
 					type: "item"
 				}
 			]
-			x: 3.483964445153056d
-			y: -6.405102040816338d
+			x: 3.75d
+			y: -3.0d
 		}
 		{
 			dependencies: ["15B5CF1F309CA82A"]
@@ -418,8 +422,8 @@
 				}
 			]
 			title: "Portable crates"
-			x: 5.511904761904773d
-			y: -6.43275403911565d
+			x: 4.8999999999999995d
+			y: -2.1d
 		}
 		{
 			dependencies: ["6099D2F4EEE9112A"]
@@ -445,20 +449,21 @@
 				}
 				type: "item"
 			}]
-			x: 5.518725752019556d
-			y: -7.175170068027214d
+			x: 4.90918367346941d
+			y: -1.355341198979568d
 		}
 		{
 			dependencies: ["15B5CF1F309CA82A"]
 			description: ["Have additional storage inside to keep some items and components."]
 			id: "69057739C5B7EB11"
+			shape: "rsquare"
 			tasks: [{
 				id: "50CBFA6876FEF895"
 				item: "immersiveengineering:craftingtable"
 				type: "item"
 			}]
-			x: 5.511904761904773d
-			y: -7.985950786564647d
+			x: 6.0d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -478,8 +483,8 @@
 				type: "item"
 			}]
 			title: "Personal Crafting Book"
-			x: 6.484845676551863d
-			y: -7.991462053571457d
+			x: 5.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["15B5CF1F309CA82A"]
@@ -500,24 +505,23 @@
 				type: "item"
 			}]
 			title: "Creosote to energy"
-			x: 2.0928571428571345d
-			y: -7.491943027210866d
+			x: 2.464285714285715d
+			y: -3.507142857142863d
 		}
 		{
 			dependencies: [
-				"51D2A2A99A671311"
 				"4B31C89E0FA58CE0"
+				"156FF337D16F88B3"
+				"61DA87FD5E45D2BC"
+				"7DC8D43AB8C12697"
+				"319CEF2BDD679CF5"
 			]
 			description: [
-				"Upgrade to your Rustic Coke Oven that makes it faster."
+				"Upgraded Coke Oven that faster then it Rustic brother. Using Invar as essential component to wishstand temperatures."
 				""
-				"It now will outomatically output items and fluids with its hatches. "
-				""
-				"{@pagebreak}"
-				"Multiple Advanced Coke Ovens will share walls with each other! Thats mean you can make multiblocks intersect using Coke Oven bricks."
-				""
-				"Just keep in mind that &oHatches&r &lDON'T&r share Input/Output between different ovens. Every Coke Oven in shared structure need its own."
+				"It now will outomatically output items and fluids with its hatches."
 			]
+			hide_dependent_lines: true
 			icon: "gtceu:coke_oven"
 			id: "49EAA9A6F41A7551"
 			rewards: [{
@@ -548,8 +552,8 @@
 					type: "item"
 				}
 			]
-			x: 0.37886240433671503d
-			y: -4.677551020408174d
+			x: -2.0918367346938567d
+			y: -6.586394557823098d
 		}
 		{
 			dependencies: [
@@ -565,21 +569,8 @@
 				item: "systeams:steam_dynamo"
 				type: "item"
 			}]
-			x: 0.4138725021258338d
-			y: -3.1686915391156205d
-		}
-		{
-			dependencies: ["521B2505E5C81E16"]
-			description: ["You can upgrade your windmills blades with some tough fabric. Just click on the windmill with sail. Each blade will need it own Sail upgrade!"]
-			id: "50BA9C41804AE9A2"
-			size: 0.7d
-			tasks: [{
-				id: "3E02F94201C301A0"
-				item: "immersiveengineering:windmill_sail"
-				type: "item"
-			}]
-			x: 2.107823129251699d
-			y: -9.128677721088437d
+			x: -0.425d
+			y: -2.55d
 		}
 		{
 			dependencies: ["15B5CF1F309CA82A"]
@@ -587,6 +578,8 @@
 				"Treated planks can be crafted into Windmills. They will generate energy passively."
 				""
 				"Different weather will reduce or decrease energy output of Windmill. Building another Windmill of any type in close proximity (up to 7 blocks in front of it) will reduce its speed."
+				""
+				"You can also upgrade your windmills blades with some tough fabric. Just click on the windmill with sail. Each blade will need it own Sail upgrade!"
 			]
 			icon: "immersiveengineering:windmill"
 			id: "521B2505E5C81E16"
@@ -602,10 +595,16 @@
 					item: "immersiveengineering:windmill"
 					type: "item"
 				}
+				{
+					id: "0E0D6200A01E1D48"
+					item: "immersiveengineering:windmill_sail"
+					optional_task: true
+					type: "item"
+				}
 			]
 			title: "Kinetic Clean Energy"
-			x: 2.0857142857142676d
-			y: -8.23241921768706d
+			x: 2.4499999999999997d
+			y: -4.2d
 		}
 		{
 			dependencies: ["031595756B809ADC"]
@@ -620,23 +619,6 @@
 			}]
 			x: -2.101749840561234d
 			y: 1.084215561224502d
-		}
-		{
-			dependencies: [
-				"22BE56C3CA087A04"
-				"15B5CF1F309CA82A"
-			]
-			description: ["Just bigger and better."]
-			id: "67C1B62B8C68F0F1"
-			shape: "diamond"
-			size: 0.7d
-			tasks: [{
-				id: "36F9C8C36842D28F"
-				item: "create:large_water_wheel"
-				type: "item"
-			}]
-			x: 3.5d
-			y: -5.25d
 		}
 		{
 			dependencies: [
@@ -685,7 +667,7 @@
 			hide_dependent_lines: true
 			icon: "gtceu:wrought_iron_ingot"
 			id: "5C4DA67C07C8E9B7"
-			shape: "diamond"
+			shape: "hexagon"
 			subtitle: "Proccesing veteran"
 			tasks: [
 				{
@@ -700,8 +682,8 @@
 				}
 			]
 			title: "Trained Iron"
-			x: -2.0738825999149952d
-			y: -6.000324192176855d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -714,13 +696,14 @@
 			icon: "gtceu:steam_machine_casing"
 			id: "319CEF2BDD679CF5"
 			shape: "square"
+			size: 0.7d
 			tasks: [{
 				id: "00B3AF4C6DEC8483"
 				title: "Wall Sharing!"
 				type: "checkmark"
 			}]
-			x: -2.074903008078259d
-			y: -4.942857142857143d
+			x: -1.5799319727890975d
+			y: -4.134013605442149d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -734,7 +717,7 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: -2.0d
+			y: -1.6750000000000003d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -754,8 +737,8 @@
 					type: "item"
 				}
 			]
-			x: -1.074903008078259d
-			y: -4.942857142857143d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -765,7 +748,7 @@
 			description: ["Can smelt 8 items at a time using steam. "]
 			icon: "gtceu:steam_oven"
 			id: "35DDCEC2CECEF4D6"
-			shape: "rsquare"
+			shape: "diamond"
 			tasks: [
 				{
 					id: "25EE2E50D1FC18AA"
@@ -800,8 +783,8 @@
 					type: "item"
 				}
 			]
-			x: -4.577283960459212d
-			y: -3.876174532312902d
+			x: -5.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -813,22 +796,22 @@
 				item: "gtceu:lp_steam_furnace"
 				type: "item"
 			}]
-			x: -3.3391887223639714d
-			y: -3.780936437074807d
+			x: -4.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
 			description: ["Can crush gem blocks into items and create plates cheaper."]
 			id: "793ABF03A8827044"
 			shape: "diamond"
-			size: 0.85d
+			size: 1.0d
 			tasks: [{
 				id: "6AF61FE6D49FBB10"
 				item: "gtceu:lp_steam_forge_hammer"
 				type: "item"
 			}]
-			x: -0.85d
-			y: -3.8249999999999997d
+			x: -0.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -848,7 +831,7 @@
 				title: "Soft Mallet"
 				type: "item"
 			}]
-			x: -4.2d
+			x: -3.5d
 			y: -2.8d
 		}
 		{
@@ -873,8 +856,8 @@
 					type: "item"
 				}
 			]
-			x: -3.074903008078259d
-			y: -4.942857142857143d
+			x: -4.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -888,7 +871,7 @@
 			]
 			icon: "gtceu:steam_grinder"
 			id: "6D95B9D2E5EB331E"
-			shape: "rsquare"
+			shape: "diamond"
 			tasks: [
 				{
 					id: "59D2D09C3865912F"
@@ -917,8 +900,8 @@
 					type: "item"
 				}
 			]
-			x: -3.7434221540178783d
-			y: -5.919997608418356d
+			x: -4.0d
+			y: -6.0d
 		}
 		{
 			dependencies: [
@@ -928,7 +911,7 @@
 			description: ["Multiblock version of alloy smeltery to procces multiple recipes at a same time."]
 			icon: "steamadditions:steam_foundry"
 			id: "5303D30192D7463A"
-			shape: "rsquare"
+			shape: "diamond"
 			tasks: [
 				{
 					id: "56271D842D9CAE50"
@@ -963,8 +946,8 @@
 					type: "item"
 				}
 			]
-			x: -6.018555683992368d
-			y: -2.1983684098639173d
+			x: -3.0d
+			y: -5.0d
 		}
 		{
 			dependencies: [
@@ -974,14 +957,13 @@
 			description: ["Aside from making alloys it can work with steel molds to create some components, blocks or nuggets from ingots.  "]
 			id: "61DA87FD5E45D2BC"
 			shape: "rsquare"
-			size: 1.2d
 			tasks: [{
 				id: "4A05A522EC33C3F6"
 				item: "gtceu:lp_steam_alloy_smelter"
 				type: "item"
 			}]
-			x: -6.018555683992368d
-			y: -3.1983684098639173d
+			x: -2.091836734693871d
+			y: -4.9435374149659665d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -995,10 +977,14 @@
 				type: "item"
 			}]
 			x: -2.75d
-			y: -2.0d
+			y: -1.6750000000000003d
 		}
 		{
-			dependencies: ["3CD05E2E5661246B"]
+			dependencies: [
+				"3CD05E2E5661246B"
+				"7B2C8205EC91FAA1"
+			]
+			dependency_requirement: "one_completed"
 			description: [
 				"Essential metal to reach indutrial age. Most complex machines will gonna need it."
 				""
@@ -1017,10 +1003,11 @@
 			y: -9.49870057397958d
 		}
 		{
-			dependencies: ["3129F95624CBEDD4"]
+			dependencies: ["373E3F62A749487E"]
 			description: ["You can get different liquids with Squeezer. "]
 			icon: "forestry:squeezer"
 			id: "05BC74C712E41396"
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "0565C7776F57AF97"
@@ -1033,11 +1020,11 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: -2.0d
+			x: 9.0d
+			y: -5.5d
 		}
 		{
-			dependencies: ["3129F95624CBEDD4"]
+			dependencies: ["05BC74C712E41396"]
 			dependency_requirement: "one_completed"
 			description: [
 				"Primary way to get Biomass for Biogas Engine."
@@ -1066,8 +1053,8 @@
 					type: "item"
 				}
 			]
-			x: 0.5d
-			y: -1.0d
+			x: 9.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["0F45980EACA70EBA"]
@@ -1084,150 +1071,8 @@
 				item: "forestry:engine_biogas"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"61DA87FD5E45D2BC"
-				"7A0C939E0FE540EC"
-			]
-			description: [
-				"With help of block mold you now can create proper glass blocks. No more small makeshift panels, now proper glass industry! "
-				""
-				"Put Glass Dust with Mold into Steam Alloy Smeltery to get your first actual glass."
-				""
-				"&lContinue in \"Ways of Glass\" tab.&r"
-			]
-			icon: "gtceu:glass_dust"
-			id: "5361A9865C6547F4"
-			rewards: [
-				{
-					count: 4
-					id: "4E97644868664113"
-					item: "gtceu:glass_dust"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "466FF922FBD36283"
-					item: "minecraft:glass"
-					type: "item"
-				}
-			]
-			shape: "gear"
-			size: 1.5d
-			tasks: [
-				{
-					id: "2A1BA25DA1C88106"
-					item: "gtceu:glass_dust"
-					type: "item"
-				}
-				{
-					id: "7BEC1A813C6A3DA9"
-					item: "minecraft:glass"
-					type: "item"
-				}
-				{
-					id: "02A828D3BBC95E60"
-					item: "gtceu:block_casting_mold"
-					type: "item"
-				}
-			]
-			title: "Getting glassed"
-			x: -6.0013970822704295d
-			y: -9.47509964923469d
-		}
-		{
-			dependencies: ["6AF4C17E9C8FF9DC"]
-			icon: "railcraft:steam_turbine"
-			id: "3C16D1C6847306F8"
-			shape: "diamond"
-			subtitle: "Work In Progress"
-			tasks: [
-				{
-					count: 12L
-					id: "73A0DCEEB3B5ACB8"
-					item: "railcraft:steam_turbine"
-					type: "item"
-				}
-				{
-					id: "359B30460ED1307D"
-					item: {
-						Count: 1
-						id: "railcraft:turbine_rotor"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Steam Turbine"
-			x: -0.6258503401360542d
-			y: -11.472789115646265d
-		}
-		{
-			dependencies: ["4A33371DB94DFD62"]
-			description: [
-				"This type of boilers have different variations depending on its size. Maximum amount fireboxes are 3x3. With each size level amount of minimum boilers grows. You can start with 1 firebox and boiler."
-				""
-				"They much more efficent than bronze and high pressure ones, but need fuel and &lconstant supply of WATER.&r If you will not provide it and boiler get too heated, trying adding more will make it EXPLODE. "
-			]
-			icon: "railcraft:solid_fueled_firebox"
-			id: "6AF4C17E9C8FF9DC"
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "5257950F383FFE22"
-					item: "railcraft:solid_fueled_firebox"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "215F0749F2FEB357"
-					item: "railcraft:low_pressure_steam_boiler_tank"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "3026ABFD8257B6E0"
-					item: "railcraft:high_pressure_steam_boiler_tank"
-					optional_task: true
-					type: "item"
-				}
-			]
-			title: "Modular Boilers"
-			x: -0.6054421768707456d
-			y: -10.574829931972793d
-		}
-		{
-			dependencies: ["6AF4C17E9C8FF9DC"]
-			description: ["Uses creosote oil instead of solid fuel."]
-			id: "311D638942ACCDBD"
-			shape: "diamond"
-			size: 0.6d
-			tasks: [{
-				id: "35AF971D08CA0D94"
-				item: "railcraft:fluid_fueled_firebox"
-				type: "item"
-			}]
-			x: -0.03401360544216914d
-			y: -10.023809523809526d
-		}
-		{
-			dependencies: ["7A0C939E0FE540EC"]
-			description: ["Every previous type of boiler or single block bronze machine can be made or upgraded with steel to High Pressure version."]
-			id: "4A33371DB94DFD62"
-			shape: "diamond"
-			size: 1.2d
-			tasks: [{
-				id: "5AFF08EF595FA079"
-				item: "gtceu:hp_steam_solid_boiler"
-				type: "item"
-			}]
-			x: -0.6d
-			y: -9.49260071215982d
+			x: 10.0d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -1244,11 +1089,11 @@
 				type: "item"
 			}]
 			title: "Steel Steam Oven"
-			x: -4.577095623405633d
-			y: -7.189385363520394d
+			x: -5.061224489795919d
+			y: -6.9853037308673365d
 		}
 		{
-			dependencies: ["3129F95624CBEDD4"]
+			dependencies: ["373E3F62A749487E"]
 			description: [
 				"Simple machine that can help create moist blocks. "
 				""
@@ -1261,11 +1106,11 @@
 				item: "forestry:moistener"
 				type: "item"
 			}]
-			x: 1.0793276001807186d
-			y: -1.5926206420067857d
+			x: 7.35d
+			y: -5.25d
 		}
 		{
-			dependencies: ["3129F95624CBEDD4"]
+			dependencies: ["0A1E7B5B3F0D9F74"]
 			description: [
 				"Before you can start to care about little bugs you should find them in the wild!"
 				""
@@ -1314,8 +1159,8 @@
 				}
 			]
 			title: "Catching Bugs"
-			x: 6.5d
-			y: 0.0d
+			x: 11.0d
+			y: -2.0d
 		}
 		{
 			can_repeat: true
@@ -1334,23 +1179,24 @@
 				type: "checkmark"
 			}]
 			title: "Beekeeper reading"
-			x: 6.512020022852823d
-			y: 0.7747608418367733d
+			x: 13.299999999999999d
+			y: -2.1d
 		}
 		{
-			dependencies: ["3F3FC863FA058BDF"]
+			dependencies: ["373E3F62A749487E"]
 			description: ["After your breaking hives session you get some amount of honeycombs. To procces them use Centrifuge, the resulting materials will be honey drops and beeswax."]
 			id: "0A1E7B5B3F0D9F74"
+			shape: "rsquare"
 			tasks: [{
 				id: "1CE2078C5ED64FF9"
 				item: "forestry:centrifuge"
 				type: "item"
 			}]
-			x: 8.506650922087601d
-			y: 0.0d
+			x: 9.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["0A1E7B5B3F0D9F74"]
+			dependencies: ["3F3FC863FA058BDF"]
 			description: ["Will consume Honey Drops to tell you information about bee habitable zones."]
 			icon: "forestry:portable_alyzer"
 			id: "34B155B4FCA71D5A"
@@ -1368,8 +1214,8 @@
 				}
 			]
 			title: "Bee, where you come from?"
-			x: 10.506650922087601d
-			y: -2.0d
+			x: 11.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3F3FC863FA058BDF"]
@@ -1389,14 +1235,11 @@
 				item: "forestry:bee_house"
 				type: "item"
 			}]
-			x: 6.5d
-			y: -1.0d
+			x: 13.22108843537415d
+			y: -3.0441472682822805d
 		}
 		{
-			dependencies: [
-				"4619627EEEE566A4"
-				"05BC74C712E41396"
-			]
+			dependencies: ["05BC74C712E41396"]
 			description: ["Using Seed Oil in Carpenter you can create special casing and sticks to use in creation of better bee housings and resource collection."]
 			id: "3AEE4DD01F88622A"
 			shape: "hexagon"
@@ -1413,8 +1256,8 @@
 				}
 			]
 			title: "Applying Seed Oil"
-			x: 8.506650922087601d
-			y: -2.5d
+			x: 11.0d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -1469,8 +1312,8 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
-			y: -1.203130314625838d
+			x: 13.2d
+			y: -4.2d
 		}
 		{
 			dependencies: [
@@ -1510,8 +1353,8 @@
 				item: "forestry:escritoire"
 				type: "item"
 			}]
-			x: 8.506650922087601d
-			y: -4.5d
+			x: 11.049659863945571d
+			y: -4.215575839710851d
 		}
 		{
 			dependencies: ["3129F95624CBEDD4"]
@@ -1524,8 +1367,8 @@
 				type: "item"
 			}]
 			title: "Stucked on charcoal"
-			x: 2.095238095238102d
-			y: -1.8428571428571416d
+			x: 0.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["69057739C5B7EB11"]
@@ -1538,63 +1381,8 @@
 				item: "immersiveengineering:workbench"
 				type: "item"
 			}]
-			x: 5.5222606425382565d
-			y: -9.693843005952392d
-		}
-		{
-			dependencies: ["7A0C939E0FE540EC"]
-			description: [
-				"Will wash your dusts and different items automatically on grand scale."
-				""
-				"&oCan help get rubber pulps as alternative to Extractor.&r"
-			]
-			icon: "steamadditions:steam_separator"
-			id: "37EE9AB51014DCBA"
-			shape: "diamond"
-			tasks: [
-				{
-					id: "505700760D3382BA"
-					item: "steamadditions:steam_separator"
-					type: "item"
-				}
-				{
-					count: 18L
-					id: "096F0F372F25D6F0"
-					item: { Count: 18, id: "gtceu:steam_machine_casing" }
-					type: "item"
-				}
-				{
-					id: "295D5313CA587714"
-					item: "gtceu:steam_input_hatch"
-					type: "item"
-				}
-				{
-					id: "3871FF62E82FC2ED"
-					item: "gtceu:steam_input_bus"
-					type: "item"
-				}
-				{
-					id: "2E5CA82252505532"
-					item: "gtceu:steam_output_bus"
-					type: "item"
-				}
-			]
-			x: -4.625698541135215d
-			y: -8.67217793367346d
-		}
-		{
-			dependencies: ["7A0C939E0FE540EC"]
-			description: ["With Tinker's Anvil at your disposal now you can make more different custom tools."]
-			id: "719A86D87C805DEB"
-			shape: "rsquare"
-			size: 1.0d
-			tasks: [{
-				id: "4C5D614C862D962E"
-				item: "tconstruct:tinkers_anvil"
-				type: "item"
-			}]
-			x: -4.605442176870746d
-			y: -10.472789115646261d
+			x: 6.0d
+			y: -7.756768176020415d
 		}
 		{
 			dependencies: [
@@ -1666,7 +1454,7 @@
 			}]
 			title: "Liquid Boilers"
 			x: -3.15d
-			y: -2.4499999999999997d
+			y: -2.125d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -1681,8 +1469,8 @@
 				type: "item"
 			}]
 			title: "Solar Boilers"
-			x: -1.05d
-			y: -2.4499999999999997d
+			x: -1.0499999999999998d
+			y: -2.125d
 		}
 		{
 			dependencies: ["11CAA0BF384301E3"]
@@ -1714,8 +1502,8 @@
 				type: "item"
 			}]
 			title: "Industrial Banners"
-			x: 6.081292517006807d
-			y: -8.685950786564646d
+			x: 6.4777393574617435d
+			y: -6.8999999999999995d
 		}
 		{
 			dependencies: ["11CAA0BF384301E3"]
@@ -1736,8 +1524,8 @@
 				type: "item"
 			}]
 			title: "Components"
-			x: 5.5222606425382565d
-			y: -10.937074829931976d
+			x: 6.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -1752,14 +1540,15 @@
 				"(&lP.S.&r &oStill unfinished in terms of custom recipes. I planning to make this a upgrade for Steam one similar to Steam Oven.&r)"
 			]
 			id: "0521F2E55A33A975"
+			shape: "diamond"
 			subtitle: "Work In Progress"
 			tasks: [{
 				id: "5F3EA4DE19BFA304"
 				item: "railcraft:crusher"
 				type: "item"
 			}]
-			x: -3.400944508662839d
-			y: -7.165409757653045d
+			x: -4.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3F3FC863FA058BDF"]
@@ -1791,8 +1580,8 @@
 					type: "item"
 				}
 			]
-			x: 5.392933042357569d
-			y: -0.7368383290816283d
+			x: 12.049659863945571d
+			y: -3.1298615539965695d
 		}
 		{
 			dependencies: ["2A300C72DC0C7533"]
@@ -1934,8 +1723,8 @@
 				title: "Bee Genetics"
 				type: "checkmark"
 			}]
-			x: 7.5d
-			y: -4.5d
+			x: 12.049659863945564d
+			y: -4.244147268282283d
 		}
 		{
 			dependencies: ["3129F95624CBEDD4"]
@@ -1975,8 +1764,8 @@
 					type: "item"
 				}
 			]
-			x: -1.275d
-			y: -0.85d
+			x: 2.125d
+			y: -1.275d
 		}
 		{
 			dependencies: ["15B5CF1F309CA82A"]
@@ -2026,8 +1815,8 @@
 				}
 			]
 			title: "Treated Gunpowder"
-			x: 5.535714285714299d
-			y: -5.389455782312922d
+			x: 6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["61DA87FD5E45D2BC"]
@@ -2035,6 +1824,7 @@
 			icon: "gtceu:rose_gold_ingot"
 			id: "6C65ACEF7AB7EAB5"
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "042C8721EEE5EEC5"
@@ -2068,24 +1858,33 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: -2.5d
+			x: -1.1394557823129006d
+			y: -4.943537414965952d
 		}
 		{
 			dependencies: [
 				"61DA87FD5E45D2BC"
 				"5C4DA67C07C8E9B7"
 			]
+			description: ["Using Copper and some Redstone dust you cab make special alloy for very primitive electric gadgets."]
+			icon: "gtceu:terminal"
 			id: "24EC059702D12795"
 			shape: "diamond"
 			size: 0.8d
-			tasks: [{
-				id: "69B80C8A25F6FD74"
-				item: "gtceu:terminal"
-				type: "item"
-			}]
-			x: -5.449547426392407d
-			y: -4.201124043367329d
+			tasks: [
+				{
+					id: "69B80C8A25F6FD74"
+					item: "gtceu:terminal"
+					type: "item"
+				}
+				{
+					id: "5C416B0367251745"
+					item: "gtceu:red_alloy_ingot"
+					type: "item"
+				}
+			]
+			x: -2.5799319727891046d
+			y: -4.110204081632617d
 		}
 		{
 			dependencies: [
@@ -2101,46 +1900,65 @@
 				item: "create:brass_casing"
 				type: "item"
 			}]
-			x: 3.4642857142857295d
-			y: -9.607142857142847d
+			x: 3.7598639455782177d
+			y: -6.0904761904761955d
 		}
 		{
-			dependencies: ["7A0C939E0FE540EC"]
-			description: ["Create air stream that push or pull things around. Can use different catalysts to proccess items."]
-			id: "621E6E9756E60D93"
-			subtitle: "Blown away!"
+			dependencies: [
+				"69057739C5B7EB11"
+				"62120CC3258F035B"
+			]
+			description: [
+				"Consumes FE energy to maintain heat and make various components for Forestry farms."
+				""
+				"&lContinue in \"Industrial Beekeeper\" tab next.&r"
+				""
+				"{@pagebreak}"
+				"You can use it to create glass blocks as alternative to alloy smelter. You can find this recipe in JEI, but &lyou still need block mold in right up slot&r. Resulted output don't stack, so prepare to get items by some means.  "
+			]
+			id: "4EC0457BBD8103AA"
+			shape: "rsquare"
+			size: 1.2d
 			tasks: [{
-				id: "0C9519C78E083041"
-				item: "create:encased_fan"
+				id: "2B68C930073C9943"
+				item: "forestry:fabricator"
 				type: "item"
 			}]
-			x: -2.5d
-			y: -11.224489795918387d
+			x: 8.039115646258502d
+			y: -7.753741496598636d
 		}
 		{
-			dependencies: ["621E6E9756E60D93"]
-			id: "04DAC545503E54B2"
-			shape: "diamond"
-			size: 0.65d
+			dependencies: ["4619627EEEE566A4"]
+			id: "373E3F62A749487E"
+			shape: "hexagon"
+			size: 1.2d
 			tasks: [{
-				id: "22EEB87EDF23F9E3"
-				item: "create_connected:empty_fan_catalyst"
+				id: "61F42742EDEB0FA7"
+				item: "forestry:sturdy_machine"
 				type: "item"
 			}]
-			x: -2.479081632653063d
-			y: -12.0d
+			x: 8.013945578231294d
+			y: -4.522718696853744d
 		}
 		{
-			dependencies: ["621E6E9756E60D93"]
-			id: "121519A8BF334E14"
-			size: 0.5d
+			dependencies: ["373E3F62A749487E"]
+			id: "62120CC3258F035B"
+			shape: "hexagon"
+			size: 1.2d
 			tasks: [{
-				id: "0E4B28AA52856E41"
-				item: "create:nozzle"
+				id: "72C1BF2B0B097C8F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "techboom:forestry_circuits"
+					}
+				}
+				title: "Circuits"
 				type: "item"
 			}]
-			x: -2.0d
-			y: -11.724489795918387d
+			x: 8.011904761904766d
+			y: -6.221428571428582d
 		}
 	]
 	title: "Bronze Age"
