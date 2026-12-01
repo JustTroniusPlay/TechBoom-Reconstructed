@@ -146,4 +146,5 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'railcraft:brass_gear' })
     event.remove({ id: 'railcraft:zinc_gear' })
     event.shapeless(Item.of('minecraft:leather', 2), ['minecraft:rotten_flesh', '#forge:salt', '#forge:salt', 'minecraft:rotten_flesh']).group('general_recipes').id('techboom:salt_leather')
+    event.shaped('thermal:machine_frame', ['#A#', 'ABA', 'CAC'], { '#': '#forge:plates/osmium', 'A': '#forge:glass/silica', 'B': 'create:precision_mechanism', 'C': 'create:sturdy_sheet' }).id('techboom:create_to_machine_frame')
 })

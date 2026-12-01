@@ -393,6 +393,7 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "4995DF26034CDA70"
@@ -412,6 +413,7 @@
 		{
 			dependencies: ["288826470DDF0F30"]
 			id: "0E4787407FD60897"
+			shape: "diamond"
 			tasks: [
 				{
 					id: "2AC23B59760A6EF8"
@@ -426,8 +428,8 @@
 				}
 			]
 			title: "Solar Heating Plate"
-			x: 5.5d
-			y: -5.5d
+			x: 5.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1BF667E512906C7F"]

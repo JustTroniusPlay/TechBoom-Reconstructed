@@ -74,11 +74,11 @@
 					type: "item"
 				}
 			]
-			x: 3.001062925170075d
-			y: -3.709693877551004d
+			x: 3.165136054421788d
+			y: -5.442006802721084d
 		}
 		{
-			dependencies: ["7B289C03327D9227"]
+			dependencies: ["0852CB10008D7CDB"]
 			description: [
 				"Infinite ore veins need special equipment and preporation to gather."
 				""
@@ -126,13 +126,12 @@
 							Air: 900
 						}
 					}
-					optional_task: true
 					type: "item"
 				}
 			]
 			title: "Looking For Eternal Veins"
-			x: 3.01909013605443d
-			y: -2.2649659863945324d
+			x: 5.5d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -244,7 +243,6 @@
 							Air: 900
 						}
 					}
-					optional_task: true
 					type: "item"
 				}
 			]
@@ -887,8 +885,8 @@
 				item: "createoreexcavation:extractor"
 				type: "item"
 			}]
-			x: 2.985926870748287d
-			y: -4.567687074829919d
+			x: 3.15d
+			y: -6.3d
 		}
 		{
 			dependencies: ["0852CB10008D7CDB"]
@@ -998,7 +996,7 @@
 				"&lSee in \"Transportation\" tab next.&r"
 			]
 			id: "6C63FA3003078E6E"
-			shape: "gear"
+			shape: "pentagon"
 			size: 1.5d
 			tasks: [
 				{

@@ -713,7 +713,7 @@
 			y: 0.6999999999999998d
 		}
 		{
-			dependencies: ["25B2030958956699"]
+			dependencies: ["5361A9865C6547F4"]
 			description: [
 				"Essential component for almost every Thermal machinery."
 				""
@@ -721,14 +721,23 @@
 				""
 				"&lFollow 'Redstone Machinery' tab.&r"
 			]
+			icon: "thermal:machine_frame"
 			id: "2798CCE5B1DE21DA"
 			shape: "gear"
 			size: 1.5d
-			tasks: [{
-				id: "6B8E234A47BC77E6"
-				item: "thermal:machine_frame"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6B8E234A47BC77E6"
+					item: "thermal:machine_frame"
+					type: "item"
+				}
+				{
+					id: "7C5530509E621BF2"
+					item: "thermal:rf_coil"
+					optional_task: true
+					type: "item"
+				}
+			]
 			x: 2.6190476190476204d
 			y: -0.9024659863945388d
 		}

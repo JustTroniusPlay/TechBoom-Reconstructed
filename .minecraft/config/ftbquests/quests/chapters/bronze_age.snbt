@@ -47,10 +47,15 @@
 				"330180412AC025EA"
 				"4DB042DAF83D7A0A"
 			]
-			description: ["Machine that can make some special crafts automaticaly. Most of the Forestry related machines made out of simple materials, so they can be made easily."]
+			description: [
+				"Special machine to create various items for your first energy machines and can help automate some processes. "
+				""
+				"{@pagebreak}"
+				"Carpenter can help you automate creation of Treated Planks using two different patterns: either 8 or 1 at a time."
+			]
 			id: "4619627EEEE566A4"
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.2d
 			tasks: [{
 				id: "5057F8074A16534B"
 				item: "forestry:carpenter"
@@ -79,8 +84,8 @@
 				}
 			]
 			title: "Piece of paper"
-			x: 7.824829931972793d
-			y: -4.304421768707485d
+			x: 9.357142857142868d
+			y: -4.20000000000001d
 		}
 		{
 			dependencies: ["031595756B809ADC"]
@@ -169,7 +174,7 @@
 			description: [
 				"Manual way to work with various metals to create components for early electronic machines."
 				""
-				"Can even make 4 plates at a time, but need your full attention of this looong process."
+				"Can even make 4 plates at a time, but need your full attention of this &olooong&r process."
 			]
 			icon: "railcraft:manual_rolling_machine"
 			id: "4DB042DAF83D7A0A"
@@ -218,6 +223,8 @@
 				"Standart rails that opens a bunch of possibilities for you in minecart uses."
 				""
 				"You can use Carpenter to automate creation of wooden ties for your railroads. Supply machine with creosote of any kind and put wooden slabs. It even make 4 that way!"
+				""
+				"Rail made in Rolling machine. Depending on rail type you need different variants."
 				""
 				"&lCheck \"Transportation\" tab to continue.&r"
 			]
@@ -1027,22 +1034,19 @@
 		}
 		{
 			dependencies: ["373E3F62A749487E"]
-			description: ["You can get different liquids with Squeezer. "]
+			description: [
+				"Machine to get different liquids from items."
+				""
+				"Most notable ones are Seed Oil to use as lubricant in creation of some items or making Biomass and getting Glue for Circuits."
+			]
 			icon: "forestry:squeezer"
 			id: "05BC74C712E41396"
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "0565C7776F57AF97"
-					item: "forestry:squeezer"
-					type: "item"
-				}
-				{
-					id: "145D9FC1F445DB3E"
-					item: "forestry:bucket_seed_oil"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "0565C7776F57AF97"
+				item: "forestry:squeezer"
+				type: "item"
+			}]
 			x: 9.5d
 			y: -5.5d
 		}
@@ -1129,8 +1133,8 @@
 				item: "forestry:moistener"
 				type: "item"
 			}]
-			x: 11.2d
-			y: -3.5d
+			x: 11.549999999999999d
+			y: -4.55d
 		}
 		{
 			dependencies: ["0A1E7B5B3F0D9F74"]
@@ -1207,7 +1211,7 @@
 		}
 		{
 			dependencies: ["373E3F62A749487E"]
-			description: ["After your breaking hives session you get some amount of honeycombs. To procces them use Centrifuge, the resulting materials will be honey drops and beeswax."]
+			description: ["Extracts Beeswax from Honeycombs along side other specific items and can make some Rubber out of Sticky Resin."]
 			id: "0A1E7B5B3F0D9F74"
 			shape: "rsquare"
 			tasks: [{
@@ -1279,12 +1283,12 @@
 				}
 			]
 			title: "Applying Seed Oil"
-			x: 9.5d
-			y: -7.0d
+			x: 8.67414965986395d
+			y: -6.597619047619055d
 		}
 		{
 			dependencies: ["3AEE4DD01F88622A"]
-			description: ["Upgraded Bee house tha buffs your income of various stuff from bees using Frames."]
+			description: ["Better Bee house tha buffs your income of various stuff from bees using Frames."]
 			icon: "forestry:apiary"
 			id: "42242A5A5BEAA077"
 			shape: "rsquare"
@@ -1332,8 +1336,8 @@
 					type: "item"
 				}
 			]
-			x: 10.457142857142863d
-			y: -7.838775510204144d
+			x: 10.2d
+			y: -7.8d
 		}
 		{
 			dependencies: ["34B155B4FCA71D5A"]
@@ -1927,8 +1931,9 @@
 		{
 			dependencies: [
 				"69057739C5B7EB11"
-				"62120CC3258F035B"
 				"3AEE4DD01F88622A"
+				"62120CC3258F035B"
+				"7F0C31DBBBFF337F"
 			]
 			description: [
 				"Consumes FE energy to maintain heat and make various components for Forestry farms."
@@ -1948,7 +1953,8 @@
 			y: -7.784693877551035d
 		}
 		{
-			dependencies: ["4619627EEEE566A4"]
+			dependencies: ["2D9254097394383E"]
+			description: ["Refined with creosote, this casing will be base of most bronze age energy machines."]
 			id: "373E3F62A749487E"
 			shape: "hexagon"
 			size: 1.2d
@@ -1961,10 +1967,7 @@
 			y: -4.129251700680275d
 		}
 		{
-			dependencies: [
-				"2D9254097394383E"
-				"05BC74C712E41396"
-			]
+			dependencies: ["05BC74C712E41396"]
 			id: "62120CC3258F035B"
 			shape: "hexagon"
 			size: 1.2d
@@ -1984,10 +1987,8 @@
 			y: -5.55782312925173d
 		}
 		{
-			dependencies: [
-				"4EC0457BBD8103AA"
-				"7F0C31DBBBFF337F"
-			]
+			dependencies: ["4EC0457BBD8103AA"]
+			description: ["Special csing used for creation of Forestry farms. Made in Thermionic Fabricator with Redstone Flux Coil as regulator in molds slot."]
 			icon: "forestry:flexible_casing"
 			id: "159EE12828C91E38"
 			shape: "hexagon"
@@ -2004,11 +2005,16 @@
 					type: "item"
 				}
 			]
-			x: 11.492857142857154d
-			y: -9.624489795918429d
+			x: 7.89285714285716d
+			y: -9.007142857142874d
 		}
 		{
 			dependencies: ["159EE12828C91E38"]
+			description: [
+				"The fastest self-sufficient Blast Furnace out there made out of various sturdy bricks. "
+				""
+				"Use Flexible Casing as blueprint in mold slot to show Thermionic Fabricator how to make it right!"
+			]
 			id: "11949DA63703D5EF"
 			shape: "rsquare"
 			size: 1.2d
@@ -2019,8 +2025,8 @@
 				type: "item"
 			}]
 			title: "Ultimate Blasting"
-			x: 11.492857142857154d
-			y: -11.195918367347005d
+			x: 7.873809523809513d
+			y: -11.192857142857154d
 		}
 		{
 			dependencies: ["0A1E7B5B3F0D9F74"]
@@ -2040,7 +2046,7 @@
 			]
 			title: "Special Gears"
 			x: 11.5d
-			y: -7.0d
+			y: -9.5d
 		}
 	]
 	title: "Bronze Age"

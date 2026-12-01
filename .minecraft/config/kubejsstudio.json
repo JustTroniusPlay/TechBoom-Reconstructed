@@ -3,7 +3,7 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 5,
+  "tab": 0,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 96,
   "recipesBrowserW": 280,
-  "previewH": 113,
+  "previewH": 112,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "mekanism:processing/quartz/to_ore",
-  "recipesSearch": "mekanism:processing/quartz/to_ore",
+  "recipesSelected": "gtceu:shapeless/red_alloy_cable_1",
+  "recipesSearch": "gtceu:shapeless/red_alloy_cable_1",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,21 +61,22 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\railcraft\\rolling_machine.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\forestry\\thermionic_customs.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\changed_general_recipes\\remove_steel_recipes.js"
   ],
   "recentPicks": [
+    "item thermal:machine_frame",
+    "item create:sturdy_sheet",
+    "item #forge:glass/silica",
+    "item create:precision_mechanism",
+    "item #forge:plates/osmium",
     "item gtceu:netherrack_nether_quartz_ore",
     "item #forge:ores/quartz",
     "item immersiveengineering:wirecoil_structure_rope",
     "item minecraft:redstone_torch",
     "item minecraft:leather",
     "item minecraft:rotten_flesh",
-    "item #forge:salt",
-    "item #forge:nuggets/iron",
-    "item #forge:plates/iron",
-    "item #forge:gears/iron",
-    "item railcraft:iron_electrode",
-    "item #forge:ingots/iron"
+    "item #forge:salt"
   ],
-  "filesActive": 0
+  "filesActive": 1
 }

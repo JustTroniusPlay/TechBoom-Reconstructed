@@ -14,15 +14,15 @@ ServerEvents.recipes(event => {
     Item.of('railcraft:powered_rolling_machine', 1),
     [
         'ACA',
-        'BDB',
-        'AEA'
+        'MDM',
+        'ARA'
     ],
     {
-        A: 'thermal:steel_gear',
-        B: 'gtceu:lv_electric_piston',
-        C: 'create:mechanical_press',
+        A: '#forge:plates/steel',
+        C: ['forestry:hardened_machine','thermal:machine_frame'],
         D: 'railcraft:manual_rolling_machine',
-        E: 'railcraft:charge_motor'
+        M: 'railcraft:charge_motor',
+        R: 'thermal:rf_coil'
     }
     )
     

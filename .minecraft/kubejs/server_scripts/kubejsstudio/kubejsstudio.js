@@ -419,10 +419,10 @@ ServerEvents.highPriorityData(event => {
           "category": "misc",
           "key": {
             "X": {"tag":"forge:plates/diamond"},
-            "Y": {"tag":"forge:gears/silver"},
+            "Y": {"item":"railcraft:zinc_gear"},
             "Z": {"tag":"forge:rods/osmium"},
             "R": {"item":"thermal:redstone_servo"},
-            "C": {"item": "forestry:circuit_board_refined"}
+            "C": {"item":"forestry:circuit_board_refined"}
           },
           "pattern": ["XYX","ZRZ","XCX"],
           "result": {"item":"forestry:hardened_machine"},
@@ -605,6 +605,46 @@ ServerEvents.highPriorityData(event => {
           {"amount":1000,"fluid":"immersiveengineering:redstone_acid","nbt":{}}
         ],
         "results": [{"count":2,"item":"ae2:fluix_crystal"}]
+      }
+    )
+})
+// kubejsstudio custom: gtceu:shaped/electronic_circuit_lv
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shaped/electronic_circuit_lv',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["RPR","VBV","CCC"],
+        "key": {
+          "R": {"item":"gtceu:resistor"},
+          "P": {"tag":"forge:plates/steel"},
+          "V": [
+            {"item":"gtceu:vacuum_tube"},
+            {"item":"create:electron_tube"},
+            {"item":"immersiveengineering:electron_tube"},
+            {"item":"forestry:electron_tube_gold"}],
+          "B":[ {"item":"gtceu:resin_printed_circuit_board"},
+          {"item":"immersiveengineering:circuit_board"},
+          {"item":"forestry:circuit_board_intricate"},
+          {"item":"create_new_age:blank_circuit"}],
+          "C": {"item":"gtceu:red_alloy_single_cable"}
+        },
+        "matchSize": false,
+        "result": {"item":"gtceu:basic_electronic_circuit"}
+      }
+    )
+})
+// kubejsstudio custom: gtceu:shapeless/red_alloy_cable_1
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shapeless/red_alloy_cable_1',
+      {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          [{"item":"gtceu:red_alloy_single_wire"},{"item":"immersiveengineering:wirecoil_redstone"}],
+          {"item":"gtceu:rubber_plate"}
+        ],
+        "result": {"item":"gtceu:red_alloy_single_cable","count":1}
       }
     )
 })
