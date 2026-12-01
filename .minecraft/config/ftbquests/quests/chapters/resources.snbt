@@ -97,7 +97,7 @@
 			description: [
 				"Iron is quite common type of resource."
 				""
-				"Its traces can be found in couple of other veins around. But if you wish find &oIron vein&r itself you should &llook for high mountains&r."
+				"Its traces can be found in couple of other veins around. But if you wish find &oIron vein&r itself you should &llook for high mountains&r or rarely on &lsandy beaches&r."
 				""
 				"There Nether iron vein that can be found in the &oCrimson Forests&r."
 				""
@@ -375,6 +375,21 @@
 					id: "3F5E975F722937FD"
 					item: "gtceu:raw_bauxite"
 					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4DCADE4FFD5354DB"
+					item: "gtceu:raw_mica"
+					type: "item"
+				}
+				{
+					id: "155777542D37E694"
+					item: "gtceu:raw_kyanite"
+					type: "item"
+				}
+				{
+					id: "1C16F758BB327898"
+					item: "gtceu:raw_pollucite"
 					type: "item"
 				}
 				{

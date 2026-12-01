@@ -397,12 +397,215 @@ ServerEvents.highPriorityData(event => {
     event.addJson(
       'tconstruct:recipes/smeltery/casting/scorched/brick_composite',
       {
-        "type": "tconstruct:casting_basin",
-        "cast": {"tag":"minecraft:soul_fire_base_blocks"},
+        "type": "tconstruct:casting_table",
+        "cast": {"item":"tconstruct:soul_glass_pane"},
         "cast_consumed": true,
         "cooling_time": 50,
         "fluid": {"amount":125,"tag":"forge:magma"},
         "result": "tconstruct:scorched_brick"
+      }
+    )
+})
+// kubejsstudio custom: forestry:carpenter/hardened_casing
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/carpenter/hardened_casing',
+      {
+        "type": "forestry:carpenter",
+        "box": [{"item":"forestry:impregnated_casing"}],
+        "liquid": {"Amount":5000,"FluidName":"minecraft:lava"},
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "misc",
+          "key": {
+            "X": {"tag":"forge:plates/diamond"},
+            "Y": {"tag":"forge:gears/silver"},
+            "Z": {"tag":"forge:rods/osmium"},
+            "R": {"item":"thermal:redstone_servo"},
+            "C": {"item": "forestry:circuit_board_refined"}
+          },
+          "pattern": ["XYX","ZRZ","XCX"],
+          "result": {"item":"forestry:hardened_machine"},
+          "show_notification": true
+        },
+        "time": 75
+      }
+    )
+})
+// kubejsstudio custom: forestry:fabricator/electron_tubes/flexible_casing
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/fabricator/electron_tubes/flexible_casing',
+      {
+        "type": "forestry:fabricator",
+        "molten": {"Amount":8000,"FluidName":"forestry:glass"},
+        "plan": [{"item":"thermal:rf_coil"}],
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "misc",
+          "key": {
+            "#": {"tag":"forge:ingots/beryllium"},
+            "B": {"item":"thermal:cured_rubber"},
+            "E": {"item":"thermal:redstone_servo"},
+            "G": {"tag":"forge:gears/brass"}
+          },
+          "pattern": ["#E#","BGB","#E#"],
+          "result": {"item":"forestry:flexible_casing"},
+          "show_notification": true
+        }
+      }
+    )
+})
+// kubejsstudio custom: forestry:carpenter/circuits/enhanced
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/carpenter/circuits/enhanced',
+      {
+        "type": "forestry:carpenter",
+        "box": [{"item":"gtceu:sticky_resin"}],
+        "liquid": {"Amount":1000,"FluidName":"minecraft:water"},
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "misc",
+          "key": {
+            "#": {"tag":"forge:ingots/bronze"},
+            "R": {"tag":"forge:dusts/redstone"},
+            "P": {"tag":"forge:sawdust"}
+          },
+          "pattern": ["RPR","###","RPR"],
+          "result": {"item":"forestry:circuit_board_enhanced"},
+          "show_notification": true
+        },
+        "result": {
+          "Count": 1,
+          "id": "forestry:circuit_board_enhanced",
+          "tag": {"T":1}
+        },
+        "time": 40
+      }
+    )
+})
+// kubejsstudio custom: forestry:carpenter/circuits/intricate
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/carpenter/circuits/intricate',
+      {
+        "type": "forestry:carpenter",
+        "box": [{"tag":"forge:plates/gold"}],
+        "liquid": {"Amount":100,"FluidName":"gtceu:glue"},
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "misc",
+          "key": {
+            "#": {"item":"railcraft:gold_electrode"},
+            "R": {"tag":"forge:dusts/redstone"},
+            "P": {"tag":"forge:sawdust"}
+          },
+          "pattern": ["RPR","R#R","RPR"],
+          "result": {"item":"forestry:circuit_board_intricate"},
+          "show_notification": true
+        },
+        "result": {
+          "Count": 1,
+          "id": "forestry:circuit_board_intricate",
+          "tag": {"T":3}
+        },
+        "time": 80
+      }
+    )
+})
+// kubejsstudio custom: forestry:carpenter/circuits/refined
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/carpenter/circuits/refined',
+      {
+        "type": "forestry:carpenter",
+        "box": [{"tag":"forge:plates/iron"}],
+        "liquid": {"Amount":100,"FluidName":"gtceu:glue"},
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "misc",
+          "key": {
+            "#": {"item":"railcraft:iron_electrode"},
+            "R": {"tag":"forge:dusts/redstone"},
+            "P": {"tag":"forge:sawdust"}
+          },
+          "pattern": ["RPR","R#R","RPR"],
+          "result": {"item":"forestry:circuit_board_refined"},
+          "show_notification": true
+        },
+        "result": {
+          "Count": 1,
+          "id": "forestry:circuit_board_refined",
+          "tag": {"T":2}
+        },
+        "time": 80
+      }
+    )
+})
+// kubejsstudio custom: forestry:carpenter/circuits/basic
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/carpenter/circuits/basic',
+      {
+        "type": "forestry:carpenter",
+        "box": [{"tag":"forge:plates/tin"}],
+        "liquid": {"Amount":100,"FluidName":"gtceu:glue"},
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "misc",
+          "key": {
+            "#": {"item":"railcraft:tin_electrode"},
+            "R": {"tag":"forge:dusts/redstone"},
+            "P": {"tag":"forge:sawdust"}
+          },
+          "pattern": ["RPR","R#R","RPR"],
+          "result": {"item":"forestry:circuit_board_basic"},
+          "show_notification": true
+        },
+        "result": {
+          "Count": 1,
+          "id": "forestry:circuit_board_basic",
+          "tag": {"T":0}
+        },
+        "time": 20
+      }
+    )
+})
+// kubejsstudio custom: forestry:carpenter/impregnated_casing
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/carpenter/impregnated_casing',
+      {
+        "type": "forestry:carpenter",
+        "box": [{"tag":"forge:frames/wood"}],
+        "liquid": {"Amount":250,"FluidName":"forestry:seed_oil"},
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "misc",
+          "key": {"#":{"tag":"minecraft:logs"}},
+          "pattern": ["###","# #","###"],
+          "result": {"item":"forestry:impregnated_casing"},
+          "show_notification": true
+        },
+        "time": 50
+      }
+    )
+})
+// kubejsstudio custom: create:mixing/compat/ae2/fluix_crystal
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'create:recipes/mixing/compat/ae2/fluix_crystal',
+      {
+        "type": "create:mixing",
+        "conditions": [{"type":"forge:mod_loaded","modid":"ae2"}],
+        "ingredients": [
+          {"tag":"forge:dusts/redstone"},
+          {"item":"ae2:charged_certus_quartz_crystal"},
+          {"tag":"forge:gems/quartz"},
+          {"amount":1000,"fluid":"minecraft:water","nbt":{}}
+        ],
+        "results": [{"count":2,"item":"ae2:fluix_crystal"}]
       }
     )
 })

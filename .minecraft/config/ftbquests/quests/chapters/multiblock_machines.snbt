@@ -18,8 +18,8 @@
 			id: "005DF84327CE400B"
 			linked_quest: "7B2C8205EC91FAA1"
 			shape: "rsquare"
-			x: 2.5d
-			y: -8.0d
+			x: 1.5d
+			y: -8.5d
 		}
 	]
 	quests: [
@@ -427,8 +427,8 @@
 					type: "item"
 				}
 			]
-			x: 1.1346938775510083d
-			y: -6.365816326530613d
+			x: 0.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["0729C937DEFF1E0B"]
@@ -539,7 +539,7 @@
 			dependencies: [
 				"5FDD4C98C139F016"
 				"60252A3A1D935245"
-				"7B2C8205EC91FAA1"
+				"745A282BA4A843D5"
 			]
 			description: [
 				"Arc Furnace is powerful multiblock machine &ocapable of processing multiple recipes&r at ones, but consumes a bunch of energy which indicated by its multiple energy inputs on the back."
@@ -1504,7 +1504,11 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["7B2C8205EC91FAA1"]
+			dependencies: [
+				"7B2C8205EC91FAA1"
+				"1DED6CBFB9327179"
+			]
+			dependency_requirement: "one_completed"
 			description: [
 				"With some steel plating and energy you can boost production of this industrial metal."
 				""

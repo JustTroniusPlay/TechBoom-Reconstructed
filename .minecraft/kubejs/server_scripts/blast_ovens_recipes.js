@@ -12,8 +12,7 @@ ServerEvents.recipes(event => {
     A: 'tconstruct:scorched_brick',
     B: 'crusty_chunks:blast_furnace_brick',  //arg 3: the mapping object
     C: 'gtceu:invar_frame'
-  }
-)
+  })
 
   event.remove({id: "railcraft:blast_furnace_bricks"});
   event.shaped(
@@ -28,6 +27,23 @@ ServerEvents.recipes(event => {
     A: 'immersiveengineering:blastbrick',  //arg 3: the mapping object
     C: 'create:blaze_burner',
     D: 'gtceu:firebricks'
-  }
-)
+  })
+  
+  event.custom({
+        "type": "forestry:fabricator",
+        "molten": {"Amount":8000,"FluidName":"forestry:glass"},
+        "plan": [{"item":"forestry:flexible_casing"}],
+        "recipe": {
+          "type": "minecraft:crafting_shaped",
+          "category": "building",
+          "key": {
+              "#":{"item":"tconstruct:seared_bricks"},
+              "$":{"item":"minecraft:polished_blackstone_bricks"},
+              "%":{"item":"railcraft:abyssal_bricks"},
+              "&":{"item":"gtceu:heatproof_machine_casing"}
+            },
+          "pattern": ["#$#","%&%","#$#"],
+          "result": {"count":2,"item":"railcraft:blast_furnace_bricks"},
+          "show_notification": true
+  }}).id("techboom:railcraft_blast_brick_fabricator")
 })

@@ -98,32 +98,25 @@ ServerEvents.recipes(event => {
         
         event.custom({
             type: "forestry:carpenter",
-            box: [],
+            box: [{tag: "forge:dusts/saltpeter"}],
             liquid: {
-                Amount: 1000,
+                Amount: 10000,
                 FluidName: creo
             },
             recipe: {
                 type: "minecraft:crafting_shaped",
                 category: "misc",
                 key: {
-                  "#": 
-                  {
-                      tag: "forge:plates/bronze"
-                  },
-                  "$":
-                  {
-                    item: "railcraft:rebar" 
-                  },
-                  "%":
-                  {
-                    item: "railcraft:charge_coil"
-                  }
+                  "#": {tag: "forge:plates/bronze"},
+                  "$":{item: "railcraft:rebar" },
+                  "%":{item: "railcraft:charge_coil"},
+                  "T":{item: "railcraft:charge_terminal"},
+                  "C":{item: "forestry:circuit_board_enhanced"}
                 },
                 pattern: [
-                "#$#",
+                "#T#",
                 "$%$",
-                "#$#"
+                "#C#"
                 ],
                 result: {
                 count: 1,
@@ -140,7 +133,7 @@ ServerEvents.recipes(event => {
             type: "forestry:carpenter",
             box: [],
             liquid: {
-                Amount: 250,
+                Amount: 1000,
                 FluidName: 'minecraft:water'
             },
             recipe: {
@@ -161,11 +154,42 @@ ServerEvents.recipes(event => {
                   }
                 },
                 pattern: [
-                "#$%"
+                "#$#",
+                "#%#"
                 ],
                 result: {
                 count: 3,
                 item: "ae2:fluix_crystal"
+                },
+                show_notification: true
+            },
+            time: 40
+        });
+        
+        //Brass Gear
+        event.custom({
+            type: "forestry:carpenter",
+            box: [{"item":"railcraft:zinc_gear"}],
+            liquid: {
+                Amount: 500,
+                FluidName: 'forestry:seed_oil'
+            },
+            recipe: {
+                type: "minecraft:crafting_shaped",
+                category: "misc",
+                key: {
+                  "#": {item: "railcraft:rebar"},
+                  "$": {tag: "forge:plates/brass" },
+                  "%": {tag: "forge:slag"}
+                },
+                pattern: [
+                "#$#",
+                "$%$",
+                "#$#"
+                ],
+                result: {
+                count:1,
+                item: "railcraft:brass_gear"
                 },
                 show_notification: true
             },

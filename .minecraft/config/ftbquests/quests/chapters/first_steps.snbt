@@ -16,6 +16,7 @@
 	}]
 	quests: [
 		{
+			dependency_requirement: "all_started"
 			description: ["Nothing changed in normal Minecraft progressin. So start with basic blocks for now!"]
 			icon: "minecraft:crafting_table"
 			id: "4EBBAB4B8A99D4A7"
@@ -44,6 +45,7 @@
 		}
 		{
 			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
 			description: ["In this modpack you can craft slabs back into blocks. It is working with all vanilla slabs and most modded ones."]
 			icon: "minecraft:oak_slab"
 			id: "5AD2F52BF6FA5417"
@@ -409,6 +411,7 @@
 		{
 			can_repeat: true
 			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
 			description: [
 				"You can move around more freely now with ParCool mod. You probably already tried to run or jump. It is highly recommended to read a ParCool book guide to better understand movement technics."
 				""
@@ -467,7 +470,7 @@
 			description: [
 				"Special GregTech tools that used in creation of different components."
 				""
-				"&lHammers&r can help with making casings and plates. Additionally you can get already crushed ores when mining with it and make dusts after."
+				"&lHammers&r can help with making casings and plates. Additionally you can get already crushed ores when mining with it and make dusts after. But most notable hiden use of it to &osearch for ores and caves&r by clicking blocks around."
 				""
 				"&lFiles&r can make metal components like rods, screws and others alike. They also used in combination with Hammer to &ocreate metal tools&r."
 				""
@@ -799,7 +802,11 @@
 		}
 		{
 			dependencies: ["5A9CA3D8F3E0A95C"]
-			description: ["You can dry Rotten Flesh using your Furnace. Simple but effective way to make something out of it..."]
+			description: [
+				"You can dry Rotten Flesh using your Furnace. Simple but effective way to make something out of it."
+				""
+				"if you find some &oSalt&r it can be used to convert 2 at a time!"
+			]
 			icon: "minecraft:rotten_flesh"
 			id: "306F6137CCDFF3C1"
 			rewards: [{
@@ -1063,6 +1070,7 @@
 		}
 		{
 			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
 			description: [
 				"Press \"M\" to open the world map."
 				""
@@ -1081,6 +1089,7 @@
 		}
 		{
 			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
 			description: [
 				"JEI view existing in modpack blocks and items."
 				""
@@ -1510,11 +1519,12 @@
 				}
 			]
 			title: "Ziplines"
-			x: 3.2500000000000004d
-			y: -9.100000000000001d
+			x: 2.6d
+			y: -9.75d
 		}
 		{
 			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
 			description: [
 				"While you explore the world you can find weapons and attachments blueprints for different ancient guns. They can be your \"trophies\", but very limited if you not lucky enough."
 				""
@@ -2451,7 +2461,10 @@
 			y: -8.557185374149647d
 		}
 		{
-			dependencies: ["4B31C89E0FA58CE0"]
+			dependencies: [
+				"4B31C89E0FA58CE0"
+				"1C1AF1DA2760DB59"
+			]
 			description: ["Will consume lava to generate energy."]
 			hide_dependent_lines: true
 			id: "4972940DA0DA30B4"
@@ -2727,7 +2740,6 @@
 			y: -7.5d
 		}
 		{
-			dependencies: ["1C1AF1DA2760DB59"]
 			description: ["Makes Thermal Dynamos not loose stored energy!"]
 			id: "0073EAB8E0A299DC"
 			size: 0.7d
@@ -2809,6 +2821,7 @@
 		}
 		{
 			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
 			description: [
 				"Curious mod add special equipment slots for various useful trinkets."
 				""
@@ -3048,6 +3061,7 @@
 		}
 		{
 			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
 			description: [
 				"In this modpack you not gonna loose most of items and things related to equipment:"
 				""
@@ -3159,22 +3173,16 @@
 				type: "item"
 			}]
 			x: 3.3d
-			y: -6.7214285714285555d
+			y: -8.1d
 		}
 		{
 			dependencies: ["5D86113FD3732735"]
 			description: [
-				"The most straightforwad way to generate energy by burning solid fuel. There two types of solid fuel generators you can make now."
+				"The most straightforwad way to generate energy by burning solid fuel. There three types of solid fuel generators you can make, but for now lets start with simple one."
 				""
-				"{@pagebreak}"
 				"&lCoal Generator&r is fuel efficient and will more slowly burn out fuel unlike it's relatives, but its energy output is rather slow. In theory it can generate more energy in the long run while your network is in congestion. Also don't generate much pollution at all! "
 				""
-				"It will stop burning fuel and even freeze burning timer if it can't output. "
-				""
-				"{@pagebreak}"
-				"&lStirling Dynamo&r optimal in generating a moderate amount of energy with average fuel consumption. It's output based on local demand: it will output less energy if network have abundance of it, but will still burn fuel. "
-				""
-				"If no fuel is provided and energy don't go anywhere, dynamo will loose stored amount very slowly overtime. "
+				"It will stop burning fuel and even freeze burning timer if it can't output."
 			]
 			id: "56766749439CD7E0"
 			rewards: [{
@@ -3185,20 +3193,12 @@
 			}]
 			shape: "rsquare"
 			size: 1.2d
-			tasks: [
-				{
-					id: "5476B07FF0EC880F"
-					item: "ad_astra:coal_generator"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "2D3F8FCBB88F979C"
-					item: "thermal:dynamo_stirling"
-					optional_task: true
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5476B07FF0EC880F"
+				item: "ad_astra:coal_generator"
+				optional_task: true
+				type: "item"
+			}]
 			title: "Primitive energy"
 			x: 3.9811224489796047d
 			y: -7.435714285714278d
@@ -3218,14 +3218,16 @@
 				type: "item"
 			}]
 			title: "Free furnaces"
-			x: 4.707312925170094d
-			y: -6.685714285714271d
+			x: 4.705006377551079d
+			y: -8.192984693877484d
 		}
 		{
 			dependencies: [
 				"56766749439CD7E0"
 				"4972940DA0DA30B4"
 				"1B421255FFACA12D"
+				"7F69DD31EAF59108"
+				"04A0F70827AA6155"
 			]
 			dependency_requirement: "one_completed"
 			description: [
@@ -3255,7 +3257,7 @@
 			y: -7.435714285714278d
 		}
 		{
-			dependencies: ["56766749439CD7E0"]
+			dependencies: ["1C1AF1DA2760DB59"]
 			dependency_requirement: "one_started"
 			description: [
 				"You can find gems almost everywhere in the world, mostly mining ore veins. Some of them can look kinda useless for you without high quallity proccessing, but Lapidary dynamo here to help you! It can extract Forge Energy from different gems. "
@@ -3264,6 +3266,7 @@
 				""
 				"&lP.S.&r &oNot all gems in the list actually can be used in dynamo, but for convenience sake was used common tag for gems.&r "
 			]
+			hide_dependent_lines: true
 			icon: "thermal:dynamo_lapidary"
 			id: "04A0F70827AA6155"
 			shape: "diamond"
@@ -3290,8 +3293,8 @@
 				}
 			]
 			title: "Gems Application"
-			x: 4.600170068027232d
-			y: -8.114285714285701d
+			x: 2.50942814625855d
+			y: -17.24740646258497d
 		}
 		{
 			dependencies: ["4879433BBEEF8352"]
@@ -3308,6 +3311,9 @@
 				""
 				"{@pagebreak}"
 				"&l\"Freedom\" SMG&r - crystalic bullet spewer that can help with many enemy encounters. Especially with many options for attachments."
+				""
+				"{@pagebreak}"
+				"&lVigenere&r - powerful rifle with ultimate precision and a lot of ways to customize. Quite advanced even for it's old look."
 			]
 			id: "28E5E2CFBF6E9979"
 			shape: "rsquare"
@@ -3395,6 +3401,57 @@
 			title: "Applied Projectiles"
 			x: 5.800000000000014d
 			y: -9.9d
+		}
+		{
+			dependencies: ["1C1AF1DA2760DB59"]
+			description: [
+				"&lStirling Dynamo&r optimal in generating a moderate amount of energy with average fuel consumption. It's output based on local demand: it will output less energy if network have abundance of it, but will still burn fuel. "
+				""
+				"If no fuel is provided and energy don't go anywhere, dynamo will loose stored amount very slowly overtime. "
+			]
+			hide_dependent_lines: true
+			id: "7F69DD31EAF59108"
+			shape: "diamond"
+			tasks: [{
+				id: "705CDCB0AFBBEED9"
+				item: "thermal:dynamo_stirling"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["0A47F74F64457575"]
+			icon: "tconstruct:puny_smelting"
+			id: "0E247418187ADA41"
+			rewards: [
+				{
+					id: "2B5849FB8E2E3975"
+					item: "tconstruct:puny_smelting"
+					type: "item"
+				}
+				{
+					id: "19B5316FBEA9E558"
+					item: "tconstruct:mighty_smelting"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "7A06C164671C62E1"
+					type: "checkmark"
+				}
+				{
+					id: "379D652B54848B23"
+					item: "tconstruct:encyclopedia"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Casting and Smelting"
+			x: -2.0d
+			y: -7.0d
 		}
 	]
 	title: "Age of Beginning"

@@ -1,4 +1,7 @@
-
+ServerEvents.tags('item', event => {
+  event.add('forge:ores/quartz','gtceu:netherrack_nether_quartz_ore');
+  
+})
 
 ServerEvents.recipes(event => {
 
@@ -11,4 +14,9 @@ ServerEvents.recipes(event => {
         'minecraft:comparator',
         'minecraft:repeater'
     )
+    
+    event.replaceInput({input: "minecraft:nether_quartz_ore"},
+    "minecraft:nether_quartz_ore",
+    "gtceu:netherrack_nether_quartz_ore")
+    
 })

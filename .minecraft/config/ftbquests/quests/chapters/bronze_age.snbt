@@ -37,8 +37,8 @@
 			linked_quest: "7B2C8205EC91FAA1"
 			shape: "rsquare"
 			size: 1.2d
-			x: 3.797619047619058d
-			y: -7.661904761904765d
+			x: 3.7431972789115804d
+			y: -8.887755102040842d
 		}
 	]
 	quests: [
@@ -56,8 +56,8 @@
 				item: "forestry:carpenter"
 				type: "item"
 			}]
-			x: 8.0d
-			y: -3.0d
+			x: 10.509523809523834d
+			y: -2.9523809523809774d
 		}
 		{
 			dependencies: ["4619627EEEE566A4"]
@@ -65,7 +65,7 @@
 			icon: "forestry:wood_pulp"
 			id: "2D9254097394383E"
 			shape: "diamond"
-			size: 0.7d
+			size: 1.0d
 			tasks: [
 				{
 					id: "0864A98334B666E2"
@@ -79,8 +79,8 @@
 				}
 			]
 			title: "Piece of paper"
-			x: 7.0d
-			y: -3.85d
+			x: 7.824829931972793d
+			y: -4.304421768707485d
 		}
 		{
 			dependencies: ["031595756B809ADC"]
@@ -166,7 +166,11 @@
 		}
 		{
 			dependencies: ["15B5CF1F309CA82A"]
-			description: ["Manual way to make rails and create other simple components."]
+			description: [
+				"Manual way to work with various metals to create components for early electronic machines."
+				""
+				"Can even make 4 plates at a time, but need your full attention of this looong process."
+			]
 			icon: "railcraft:manual_rolling_machine"
 			id: "4DB042DAF83D7A0A"
 			shape: "rsquare"
@@ -176,9 +180,9 @@
 				item: "railcraft:manual_rolling_machine"
 				type: "item"
 			}]
-			title: "Rails Time!"
-			x: 6.0d
-			y: -3.0d
+			title: "Metallica!"
+			x: 5.994217687074858d
+			y: -2.99829931972792d
 		}
 		{
 			dependencies: ["4DB042DAF83D7A0A"]
@@ -205,8 +209,8 @@
 				}
 			]
 			title: "Unreliable batteries"
-			x: 6.013945578231294d
-			y: -2.14176631590135d
+			x: 6.008163265306152d
+			y: -2.14006563562927d
 		}
 		{
 			dependencies: ["4619627EEEE566A4"]
@@ -246,8 +250,8 @@
 				}
 			]
 			title: "Railways"
-			x: 8.013945578231287d
-			y: -1.6179567920918316d
+			x: 10.513945578231287d
+			y: -1.2914261798469049d
 		}
 		{
 			dependencies: [
@@ -748,6 +752,12 @@
 			description: ["Can smelt 8 items at a time using steam. "]
 			icon: "gtceu:steam_oven"
 			id: "35DDCEC2CECEF4D6"
+			rewards: [{
+				count: 10
+				id: "1EDECC704F6B1FF3"
+				item: "gtceu:bronze_normal_fluid_pipe"
+				type: "item"
+			}]
 			shape: "diamond"
 			tasks: [
 				{
@@ -783,8 +793,8 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
-			y: -3.5d
+			x: -5.092176870748304d
+			y: -3.5030001062925678d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -871,6 +881,12 @@
 			]
 			icon: "gtceu:steam_grinder"
 			id: "6D95B9D2E5EB331E"
+			rewards: [{
+				count: 10
+				id: "673AE12713F77643"
+				item: "gtceu:bronze_normal_fluid_pipe"
+				type: "item"
+			}]
 			shape: "diamond"
 			tasks: [
 				{
@@ -911,6 +927,12 @@
 			description: ["Multiblock version of alloy smeltery to procces multiple recipes at a same time."]
 			icon: "steamadditions:steam_foundry"
 			id: "5303D30192D7463A"
+			rewards: [{
+				count: 10
+				id: "1A671AF70D684192"
+				item: "gtceu:bronze_normal_fluid_pipe"
+				type: "item"
+			}]
 			shape: "diamond"
 			tasks: [
 				{
@@ -983,6 +1005,7 @@
 			dependencies: [
 				"3CD05E2E5661246B"
 				"7B2C8205EC91FAA1"
+				"11949DA63703D5EF"
 			]
 			dependency_requirement: "one_completed"
 			description: [
@@ -999,8 +1022,8 @@
 				type: "item"
 			}]
 			title: "Industrialization"
-			x: -2.0783043686224545d
-			y: -9.49870057397958d
+			x: -2.066666666666663d
+			y: -11.29891847363951d
 		}
 		{
 			dependencies: ["373E3F62A749487E"]
@@ -1020,7 +1043,7 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
+			x: 9.5d
 			y: -5.5d
 		}
 		{
@@ -1053,8 +1076,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: -4.5d
+			x: 10.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["0F45980EACA70EBA"]
@@ -1071,8 +1094,8 @@
 				item: "forestry:engine_biogas"
 				type: "item"
 			}]
-			x: 10.0d
-			y: -4.5d
+			x: 10.5d
+			y: -6.5d
 		}
 		{
 			dependencies: [
@@ -1106,8 +1129,8 @@
 				item: "forestry:moistener"
 				type: "item"
 			}]
-			x: 7.35d
-			y: -5.25d
+			x: 11.2d
+			y: -3.5d
 		}
 		{
 			dependencies: ["0A1E7B5B3F0D9F74"]
@@ -1159,12 +1182,12 @@
 				}
 			]
 			title: "Catching Bugs"
-			x: 11.0d
-			y: -2.0d
+			x: 12.5d
+			y: -5.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["3F3FC863FA058BDF"]
+			dependencies: ["4619627EEEE566A4"]
 			icon: "forestry:foresters_manual"
 			id: "3A992BAB2BD9A2DB"
 			rewards: [{
@@ -1179,8 +1202,8 @@
 				type: "checkmark"
 			}]
 			title: "Beekeeper reading"
-			x: 13.299999999999999d
-			y: -2.1d
+			x: 11.881632653061232d
+			y: -2.967346938775563d
 		}
 		{
 			dependencies: ["373E3F62A749487E"]
@@ -1192,8 +1215,8 @@
 				item: "forestry:centrifuge"
 				type: "item"
 			}]
-			x: 9.0d
-			y: -3.5d
+			x: 11.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["3F3FC863FA058BDF"]
@@ -1214,8 +1237,8 @@
 				}
 			]
 			title: "Bee, where you come from?"
-			x: 11.0d
-			y: -3.0d
+			x: 13.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["3F3FC863FA058BDF"]
@@ -1235,8 +1258,8 @@
 				item: "forestry:bee_house"
 				type: "item"
 			}]
-			x: 13.22108843537415d
-			y: -3.0441472682822805d
+			x: 12.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["05BC74C712E41396"]
@@ -1256,14 +1279,11 @@
 				}
 			]
 			title: "Applying Seed Oil"
-			x: 11.0d
-			y: -5.5d
+			x: 9.5d
+			y: -7.0d
 		}
 		{
-			dependencies: [
-				"3AEE4DD01F88622A"
-				"693B43DD699B1707"
-			]
+			dependencies: ["3AEE4DD01F88622A"]
 			description: ["Upgraded Bee house tha buffs your income of various stuff from bees using Frames."]
 			icon: "forestry:apiary"
 			id: "42242A5A5BEAA077"
@@ -1312,14 +1332,11 @@
 					type: "item"
 				}
 			]
-			x: 13.2d
-			y: -4.2d
+			x: 10.457142857142863d
+			y: -7.838775510204144d
 		}
 		{
-			dependencies: [
-				"3AEE4DD01F88622A"
-				"34B155B4FCA71D5A"
-			]
+			dependencies: ["34B155B4FCA71D5A"]
 			description: [
 				"To use the Escritoire, &oplace a Bee&r in the &lcentral hexagon&r. It will help you get valuable information about bees and their mutations!"
 				""
@@ -1353,8 +1370,8 @@
 				item: "forestry:escritoire"
 				type: "item"
 			}]
-			x: 11.049659863945571d
-			y: -4.215575839710851d
+			x: 12.49795918367348d
+			y: -7.828571428571486d
 		}
 		{
 			dependencies: ["3129F95624CBEDD4"]
@@ -1438,7 +1455,7 @@
 			]
 			title: "Steel plated Coke Oven"
 			x: 1.5d
-			y: -5.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["15C30310B03E4F79"]
@@ -1502,8 +1519,8 @@
 				type: "item"
 			}]
 			title: "Industrial Banners"
-			x: 6.4777393574617435d
-			y: -6.8999999999999995d
+			x: 6.8999999999999995d
+			y: -8.4d
 		}
 		{
 			dependencies: ["11CAA0BF384301E3"]
@@ -1580,8 +1597,8 @@
 					type: "item"
 				}
 			]
-			x: 12.049659863945571d
-			y: -3.1298615539965695d
+			x: 12.510204081632665d
+			y: -4.632653061224545d
 		}
 		{
 			dependencies: ["2A300C72DC0C7533"]
@@ -1723,8 +1740,8 @@
 				title: "Bee Genetics"
 				type: "checkmark"
 			}]
-			x: 12.049659863945564d
-			y: -4.244147268282283d
+			x: 13.710204081632654d
+			y: -7.804081632653123d
 		}
 		{
 			dependencies: ["3129F95624CBEDD4"]
@@ -1891,7 +1908,11 @@
 				"15B5CF1F309CA82A"
 				"1A155790CD83B2A7"
 			]
-			description: ["Refined casing for more precise mechaanisms."]
+			description: [
+				"Refined casing for more precise mechaanisms."
+				""
+				"&lSee \"Moving Parts\" tab to continue.&r"
+			]
 			id: "4DB35E534F12ABA6"
 			shape: "gear"
 			size: 1.5d
@@ -1907,11 +1928,10 @@
 			dependencies: [
 				"69057739C5B7EB11"
 				"62120CC3258F035B"
+				"3AEE4DD01F88622A"
 			]
 			description: [
 				"Consumes FE energy to maintain heat and make various components for Forestry farms."
-				""
-				"&lContinue in \"Industrial Beekeeper\" tab next.&r"
 				""
 				"{@pagebreak}"
 				"You can use it to create glass blocks as alternative to alloy smelter. You can find this recipe in JEI, but &lyou still need block mold in right up slot&r. Resulted output don't stack, so prepare to get items by some means.  "
@@ -1924,8 +1944,8 @@
 				item: "forestry:fabricator"
 				type: "item"
 			}]
-			x: 8.039115646258502d
-			y: -7.753741496598636d
+			x: 7.852040816326529d
+			y: -7.784693877551035d
 		}
 		{
 			dependencies: ["4619627EEEE566A4"]
@@ -1937,11 +1957,14 @@
 				item: "forestry:sturdy_machine"
 				type: "item"
 			}]
-			x: 8.013945578231294d
-			y: -4.522718696853744d
+			x: 10.47414965986394d
+			y: -4.129251700680275d
 		}
 		{
-			dependencies: ["373E3F62A749487E"]
+			dependencies: [
+				"2D9254097394383E"
+				"05BC74C712E41396"
+			]
 			id: "62120CC3258F035B"
 			shape: "hexagon"
 			size: 1.2d
@@ -1957,8 +1980,67 @@
 				title: "Circuits"
 				type: "item"
 			}]
-			x: 8.011904761904766d
-			y: -6.221428571428582d
+			x: 7.839455782312946d
+			y: -5.55782312925173d
+		}
+		{
+			dependencies: [
+				"4EC0457BBD8103AA"
+				"7F0C31DBBBFF337F"
+			]
+			icon: "forestry:flexible_casing"
+			id: "159EE12828C91E38"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "11C3B548E27BF4F1"
+					item: "forestry:flexible_casing"
+					type: "item"
+				}
+				{
+					id: "7B3CC415DAB75208"
+					item: "thermal:rf_coil"
+					type: "item"
+				}
+			]
+			x: 11.492857142857154d
+			y: -9.624489795918429d
+		}
+		{
+			dependencies: ["159EE12828C91E38"]
+			id: "11949DA63703D5EF"
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{
+				count: 34L
+				id: "05E576F26E22FACD"
+				item: { Count: 34, id: "railcraft:blast_furnace_bricks" }
+				type: "item"
+			}]
+			title: "Ultimate Blasting"
+			x: 11.492857142857154d
+			y: -11.195918367347005d
+		}
+		{
+			dependencies: ["0A1E7B5B3F0D9F74"]
+			id: "7F0C31DBBBFF337F"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4905CF617B56F773"
+					item: "railcraft:zinc_gear"
+					type: "item"
+				}
+				{
+					id: "125D7C75163BF36F"
+					item: "railcraft:brass_gear"
+					type: "item"
+				}
+			]
+			title: "Special Gears"
+			x: 11.5d
+			y: -7.0d
 		}
 	]
 	title: "Bronze Age"

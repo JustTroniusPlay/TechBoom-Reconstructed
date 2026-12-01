@@ -534,8 +534,8 @@
 				item: "create:content_observer"
 				type: "item"
 			}]
-			x: 7.037755102040812d
-			y: 4.37959183673474d
+			x: 7.041496598639448d
+			y: 4.48367346938776d
 		}
 		{
 			dependencies: [
@@ -1028,11 +1028,7 @@
 			dependencies: ["75D2966F919D360B"]
 			dependency_requirement: "one_completed"
 			description: [
-				"By crushing Netherack into dust you can mix it with some Fire Clays and Blaze Powder. But for procces to work you need "
-				""
-				"Better version of Blast Furnace from Nether resources!"
-				""
-				"Makes steel faster and &ocan proccess Geology ores&r better then other ways."
+				"By crushing Netherack into dust you can mix it with some Fire Clays and Blaze Powder. But for procces to work you need some lava. After refining it into bricks, no you can make faster Blast Furnace to make &lSteel&r and &oproccess Geology ores&r better then other ways."
 				""
 				"Just remember to clear Slag out of it!"
 			]

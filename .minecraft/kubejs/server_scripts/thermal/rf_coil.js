@@ -9,7 +9,7 @@ ServerEvents.recipes(event => {
         ' B '
     ],
     {
-        A: 'gtceu:long_gold_rod',
+        A: 'gtceu:long_electrum_rod',
         B: 'immersiveengineering:wirecoil_redstone'  
     })
 

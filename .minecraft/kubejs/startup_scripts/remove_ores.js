@@ -40,7 +40,9 @@ WorldgenEvents.remove(event => {
         "railcraft:deepslate_sulfur_ore",
         "railcraft:sulfur_ore",
 
-        "crusty_chunks:bauxite"
+        "crusty_chunks:bauxite",
+        
+        "minecraft:nether_quartz_ore"
 
     ];
 
