@@ -40,12 +40,20 @@
 			x: 3.7431972789115804d
 			y: -8.887755102040842d
 		}
+		{
+			id: "5C898B8CDD64B111"
+			linked_quest: "69DB58E1CD20ED2B"
+			shape: "octagon"
+			x: 9.0d
+			y: -2.0d
+		}
 	]
 	quests: [
 		{
 			dependencies: [
 				"330180412AC025EA"
 				"4DB042DAF83D7A0A"
+				"69DB58E1CD20ED2B"
 			]
 			description: [
 				"Special machine to create various items for your first energy machines and can help automate some processes. "
@@ -1206,8 +1214,8 @@
 				type: "checkmark"
 			}]
 			title: "Beekeeper reading"
-			x: 11.881632653061232d
-			y: -2.967346938775563d
+			x: 11.857142857142861d
+			y: -3.00714285714286d
 		}
 		{
 			dependencies: ["373E3F62A749487E"]
@@ -1227,6 +1235,7 @@
 			description: ["Will consume Honey Drops to tell you information about bee habitable zones."]
 			icon: "forestry:portable_alyzer"
 			id: "34B155B4FCA71D5A"
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "05958303C47ECD2A"
@@ -1262,8 +1271,8 @@
 				item: "forestry:bee_house"
 				type: "item"
 			}]
-			x: 12.5d
-			y: -6.5d
+			x: 13.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["05BC74C712E41396"]
@@ -1283,8 +1292,8 @@
 				}
 			]
 			title: "Applying Seed Oil"
-			x: 8.67414965986395d
-			y: -6.597619047619055d
+			x: 9.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3AEE4DD01F88622A"]
@@ -1292,7 +1301,7 @@
 			icon: "forestry:apiary"
 			id: "42242A5A5BEAA077"
 			shape: "rsquare"
-			size: 1.2d
+			size: 1.0d
 			tasks: [
 				{
 					id: "2A49F745AAC7E513"
@@ -1336,8 +1345,8 @@
 					type: "item"
 				}
 			]
-			x: 10.2d
-			y: -7.8d
+			x: 8.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["34B155B4FCA71D5A"]
@@ -1605,149 +1614,6 @@
 			y: -4.632653061224545d
 		}
 		{
-			dependencies: ["2A300C72DC0C7533"]
-			description: ["To see existing bee genes please consult Forestry guide book: \"Beekeeping\" section."]
-			icon: {
-				Count: 1
-				ForgeCaps: {
-					Parent: {
-						analyzed: 0b
-						genome: {
-							"forestry:activity": {
-								active: "forestry:activity_diurnal"
-								inactive: "forestry:activity_diurnal"
-							}
-							"forestry:bee_effect": {
-								active: "forestry:bee_effect_none"
-								inactive: "forestry:bee_effect_none"
-							}
-							"forestry:bee_species": {
-								active: "forestry:bee_diligent"
-								inactive: "forestry:bee_diligent"
-							}
-							"forestry:cave_dwelling": {
-								active: "forestry:falsed"
-								inactive: "forestry:falsed"
-							}
-							"forestry:fertility": {
-								active: "forestry:2id"
-								inactive: "forestry:2id"
-							}
-							"forestry:flower_type": {
-								active: "forestry:flower_type_vanilla"
-								inactive: "forestry:flower_type_vanilla"
-							}
-							"forestry:humidity_tolerance": {
-								active: "forestry:tolerance_none"
-								inactive: "forestry:tolerance_none"
-							}
-							"forestry:lifespan": {
-								active: "forestry:30id"
-								inactive: "forestry:30id"
-							}
-							"forestry:pollination": {
-								active: "forestry:15i"
-								inactive: "forestry:15i"
-							}
-							"forestry:speed": {
-								active: "forestry:0.6fd"
-								inactive: "forestry:0.6fd"
-							}
-							"forestry:temperature_tolerance": {
-								active: "forestry:tolerance_none"
-								inactive: "forestry:tolerance_none"
-							}
-							"forestry:territory": {
-								active: "forestry:9_6_9"
-								inactive: "forestry:9_6_9"
-							}
-							"forestry:tolerates_rain": {
-								active: "forestry:falsed"
-								inactive: "forestry:falsed"
-							}
-						}
-						health: 30
-						max_heath: 30
-						pristine: 1b
-					}
-				}
-				id: "forestry:bee_larvae_ge"
-				tag: {
-					ForgeCaps: {
-						Parent: {
-							analyzed: 0b
-							genome: {
-								"forestry:activity": {
-									active: "forestry:activity_diurnal"
-									inactive: "forestry:activity_diurnal"
-								}
-								"forestry:bee_effect": {
-									active: "forestry:bee_effect_none"
-									inactive: "forestry:bee_effect_none"
-								}
-								"forestry:bee_species": {
-									active: "forestry:bee_diligent"
-									inactive: "forestry:bee_diligent"
-								}
-								"forestry:cave_dwelling": {
-									active: "forestry:falsed"
-									inactive: "forestry:falsed"
-								}
-								"forestry:fertility": {
-									active: "forestry:2id"
-									inactive: "forestry:2id"
-								}
-								"forestry:flower_type": {
-									active: "forestry:flower_type_vanilla"
-									inactive: "forestry:flower_type_vanilla"
-								}
-								"forestry:humidity_tolerance": {
-									active: "forestry:tolerance_none"
-									inactive: "forestry:tolerance_none"
-								}
-								"forestry:lifespan": {
-									active: "forestry:30id"
-									inactive: "forestry:30id"
-								}
-								"forestry:pollination": {
-									active: "forestry:15i"
-									inactive: "forestry:15i"
-								}
-								"forestry:speed": {
-									active: "forestry:0.6fd"
-									inactive: "forestry:0.6fd"
-								}
-								"forestry:temperature_tolerance": {
-									active: "forestry:tolerance_none"
-									inactive: "forestry:tolerance_none"
-								}
-								"forestry:territory": {
-									active: "forestry:9_6_9"
-									inactive: "forestry:9_6_9"
-								}
-								"forestry:tolerates_rain": {
-									active: "forestry:falsed"
-									inactive: "forestry:falsed"
-								}
-							}
-							health: 30
-							max_heath: 30
-							pristine: 1b
-						}
-					}
-				}
-			}
-			id: "630517C8505B3E73"
-			shape: "square"
-			tasks: [{
-				id: "3254702A8AE6D4C7"
-				title: "Bee Genetics"
-				type: "checkmark"
-			}]
-			x: 13.710204081632654d
-			y: -7.804081632653123d
-		}
-		{
 			dependencies: ["3129F95624CBEDD4"]
 			description: [
 				"To get &oPeat&r you need to make a Bog Earth - simple mix of dirt and sand with water. Leave it in near water for it to transform into your new fuel source."
@@ -1936,13 +1802,15 @@
 				"7F0C31DBBBFF337F"
 			]
 			description: [
-				"Consumes FE energy to maintain heat and make various components for Forestry farms."
+				"Consumes FE energy to maintain heat and make various components for Forestry farms. Resulted output don't stack, so prepare to get items by some means."
+				""
+				"&lCheck \"Industrial beekeeper\" tab next.&r"
 				""
 				"{@pagebreak}"
-				"You can use it to create glass blocks as alternative to alloy smelter. You can find this recipe in JEI, but &lyou still need block mold in right up slot&r. Resulted output don't stack, so prepare to get items by some means.  "
+				"You can use it to create glass blocks as alternative to other methods, but &lyou still need Block Mold in right up slot&r. Melt some glass and add some small flint dust in the center."
 			]
 			id: "4EC0457BBD8103AA"
-			shape: "rsquare"
+			shape: "gear"
 			size: 1.2d
 			tasks: [{
 				id: "2B68C930073C9943"
@@ -2011,7 +1879,7 @@
 		{
 			dependencies: ["159EE12828C91E38"]
 			description: [
-				"The fastest self-sufficient Blast Furnace out there made out of various sturdy bricks. "
+				"The fastest self-sufficient Blast Furnace out there made out of various sturdy bricks. &oAbyssal Bricks&r appear undeground in caves, so be reay for some cave exploration!"
 				""
 				"Use Flexible Casing as blueprint in mold slot to show Thermionic Fabricator how to make it right!"
 			]
@@ -2031,7 +1899,7 @@
 		{
 			dependencies: ["0A1E7B5B3F0D9F74"]
 			id: "7F0C31DBBBFF337F"
-			shape: "rsquare"
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "4905CF617B56F773"
@@ -2045,8 +1913,200 @@
 				}
 			]
 			title: "Special Gears"
-			x: 11.5d
-			y: -9.5d
+			x: 11.464285714285708d
+			y: -7.804761904761911d
+		}
+		{
+			dependencies: ["4619627EEEE566A4"]
+			description: ["Pack some items using Carpenter."]
+			id: "5FF8BCD1FE8E3DD9"
+			shape: "diamond"
+			size: 0.7d
+			tasks: [{
+				id: "6AD60C659A48C61F"
+				item: "forestry:crate"
+				type: "item"
+			}]
+			x: 11.2d
+			y: -3.5d
+		}
+		{
+			dependencies: ["373E3F62A749487E"]
+			description: ["Alloy Smeltery working on FE energy."]
+			id: "6E3B0EE3EF4234D4"
+			shape: "diamond"
+			tasks: [{
+				id: "47680221074A913C"
+				item: "forestry:smelter"
+				type: "item"
+			}]
+			x: 12.535714285714285d
+			y: -3.769047619047619d
+		}
+		{
+			dependencies: [
+				"2A300C72DC0C7533"
+				"4EC0457BBD8103AA"
+			]
+			icon: "forestry:engine_solar"
+			id: "6B9D12DFF85E5A49"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3222014CF244135D"
+					item: "forestry:engine_solar"
+					type: "item"
+				}
+				{
+					id: "0D94B7F2B42E94E7"
+					item: "forestry:solar_panel"
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2D9254097394383E"]
+			description: ["Emergency bronze tools kits that stack to 24 in one slot."]
+			id: "2BD6EE59CE9262D7"
+			shape: "diamond"
+			size: 0.85d
+			tasks: [{
+				id: "3B9F51A98345B7B0"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "techboom:forestry_bronze_toolkit"
+					}
+				}
+				title: "Bronze Tools Kit"
+				type: "item"
+			}]
+			x: 8.382653061224488d
+			y: -4.180612244897958d
+		}
+		{
+			dependencies: ["0A1E7B5B3F0D9F74"]
+			description: ["With getting silk from some bees you can upgrade old special backpacks to get more slots!"]
+			id: "7FE5BB78B5610889"
+			shape: "diamond"
+			tasks: [{
+				id: "692084FA42F021F3"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "techboom:forestry_woven_backpacks"
+					}
+				}
+				title: "Woven Backpacks"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3F3FC863FA058BDF"]
+			description: ["Honeycombs from The End bees can give special Propolis that can be used to make actual Ender Pearls!"]
+			id: "5AE0A44502BB506B"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4296C382FE990892"
+					item: "forestry:pulsating_mesh"
+					type: "item"
+				}
+				{
+					id: "1E8C12A01D2D973A"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			x: 13.392857142857146d
+			y: -4.257142857142867d
+		}
+		{
+			dependencies: ["4EC0457BBD8103AA"]
+			description: [
+				"Mailboxes can send letters to other people in the world. But they take some fees in form of stamps. Amount of attached items per slot costs 1n fee. If you want to send more stuff cost get bigger."
+				""
+				"Aside from regular mail you can create trading posts so other players (or even you) could exchange items! Using catalogue you will see available traiding stations to send your resources."
+			]
+			icon: {
+				Count: 1
+				id: "forestry:letter_empty_stamped"
+				tag: {
+					INV: [ ]
+					PRC: 1b
+					RC: {
+						carrier: "forestry:player"
+						profile: {
+							Id: [I;
+								308068083
+								-468038701
+								-1892634033
+								-982489010
+							]
+							Name: "JustTroniusPlay"
+							Properties: {
+								textures: [{
+									Value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxOTYxNjUwMSwKICAicHJvZmlsZUlkIiA6ICIxMjVjYmVmM2U0MWE0YmQzOGYzMGIyNGZjNTcwNjg0ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJKdXN0VHJvbml1c1BsYXkiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmFjYzhlYWFmZDkwOThjYTE0ZDM4ZTZlMWJlYTk4NzEwNThhMTQ2OWQ1ODVmZjllOTcwOTA0Zjk5NDY1ZDZhMCIKICAgIH0KICB9Cn0="
+								}]
+							}
+						}
+					}
+					SDR: {
+						carrier: "forestry:trader"
+						profile: {
+							Name: "Tron"
+						}
+					}
+					TXT: "128 orders from JustTroniusPlay were fulfilled."
+					UID: 583022886
+				}
+			}
+			id: "12E22FEDA7D28721"
+			rewards: [{
+				id: "28F0C4C141D0CD0B"
+				item: "forestry:letter_empty_fresh"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "You got mail!"
+			tasks: [
+				{
+					id: "6025E912F6182760"
+					item: "forestry:mailbox"
+					type: "item"
+				}
+				{
+					id: "178307CFBB87DFBF"
+					item: "forestry:trade_station"
+					type: "item"
+				}
+				{
+					id: "29DB96CA0D1EF98E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forestry:stamps"
+						}
+					}
+					title: "Letter Stamps"
+					type: "item"
+				}
+				{
+					id: "09D982462E21CF10"
+					item: "forestry:catalogue"
+					type: "item"
+				}
+			]
+			title: "You got mail!"
+			x: 9.5d
+			y: -9.0d
 		}
 	]
 	title: "Bronze Age"

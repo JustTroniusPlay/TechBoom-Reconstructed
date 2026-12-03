@@ -634,3 +634,34 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: gtceu:shapeless/red_alloy_cable_1
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shapeless/red_alloy_cable_1',
+      {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          [{"item":"gtceu:red_alloy_single_wire"},{"item":"immersiveengineering:wirecoil_redstone"}],
+          {"item":"gtceu:rubber_plate"}
+        ],
+        "result": {"item":"gtceu:red_alloy_single_cable","count":1}
+      }
+    )
+})
+// kubejsstudio custom: ulvcovm:shaped/ulv_electric_conveyor
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'ulvcovm:recipes/shaped/ulv_electric_conveyor',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["RRR","MCM","RRR"],
+        "key": {
+          "R": {"tag":"techboom:resins"},
+          "M": {"item":"ulvcovm:ulv_electric_motor"},
+          "C": {"item":"gtceu:lead_single_cable"}
+        },
+        "matchSize": false,
+        "result": {"item":"ulvcovm:ulv_conveyor_module"}
+      }
+    )
+})

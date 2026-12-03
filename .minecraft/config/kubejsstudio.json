@@ -3,7 +3,7 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 0,
+  "tab": 5,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
@@ -15,7 +15,7 @@
   "filesConsoleCollapsed": false,
   "filesFilterFolders": true,
   "filesExplorerW": 212,
-  "filesConsoleH": 96,
+  "filesConsoleH": 104,
   "recipesBrowserW": 280,
   "previewH": 112,
   "sideListW": 200,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "gtceu:shapeless/red_alloy_cable_1",
-  "recipesSearch": "gtceu:shapeless/red_alloy_cable_1",
+  "recipesSelected": "forestry:smelter/constantan_from_raw_materials",
+  "recipesSearch": "forestry:smelter/constantan_from_raw_materials",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,22 +61,21 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\forestry\\thermionic_customs.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\changed_general_recipes\\remove_steel_recipes.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\gregtech\\forge_hammer_change.js"
   ],
   "recentPicks": [
-    "item thermal:machine_frame",
-    "item create:sturdy_sheet",
-    "item #forge:glass/silica",
-    "item create:precision_mechanism",
-    "item #forge:plates/osmium",
-    "item gtceu:netherrack_nether_quartz_ore",
-    "item #forge:ores/quartz",
-    "item immersiveengineering:wirecoil_structure_rope",
-    "item minecraft:redstone_torch",
-    "item minecraft:leather",
-    "item minecraft:rotten_flesh",
-    "item #forge:salt"
+    "item #forge:glass_panes",
+    "item #forge:glass_panes/colorless",
+    "item forestry:sturdy_machine",
+    "item #forge:plates/iron",
+    "item railcraft:iron_electrode",
+    "item #forge:plates/copper",
+    "item railcraft:copper_electrode",
+    "item railcraft:brass_electrode",
+    "item #forge:plates/brass",
+    "item #forge:ingots/brass",
+    "item minecraft:nether_bricks",
+    "item forestry:circuit_board_intricate"
   ],
-  "filesActive": 1
+  "filesActive": 0
 }

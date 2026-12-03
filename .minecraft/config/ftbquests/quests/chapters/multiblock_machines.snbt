@@ -18,8 +18,15 @@
 			id: "005DF84327CE400B"
 			linked_quest: "7B2C8205EC91FAA1"
 			shape: "rsquare"
+			x: 2.2452380952381006d
+			y: -7.6476190476190595d
+		}
+		{
+			id: "18DD51A49170635C"
+			linked_quest: "11CAA0BF384301E3"
+			shape: "octagon"
 			x: 1.5d
-			y: -8.5d
+			y: -10.0d
 		}
 	]
 	quests: [
@@ -242,8 +249,8 @@
 					type: "item"
 				}
 			]
-			x: -2.847619047619048d
-			y: -6.326360544217671d
+			x: -1.980952380952374d
+			y: -6.247959183673437d
 		}
 		{
 			dependencies: [
@@ -261,8 +268,8 @@
 				type: "item"
 			}]
 			title: "Repurposing wastes"
-			x: -2.8666666666666742d
-			y: -12.078401360544234d
+			x: -2.0d
+			y: -12.0d
 		}
 		{
 			dependencies: [
@@ -381,7 +388,10 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["0729C937DEFF1E0B"]
+			dependencies: [
+				"0729C937DEFF1E0B"
+				"60252A3A1D935245"
+			]
 			description: ["Fills things with liquids or procces them using molds!"]
 			icon: "immersiveengineering:bottling_machine"
 			id: "1DED6CBFB9327179"
@@ -431,7 +441,10 @@
 			y: -7.5d
 		}
 		{
-			dependencies: ["0729C937DEFF1E0B"]
+			dependencies: [
+				"0729C937DEFF1E0B"
+				"60252A3A1D935245"
+			]
 			description: ["Press that use FE energy to procces things. But to work with anything you need different molds!"]
 			icon: "immersiveengineering:metal_press"
 			id: "62EEE8CB1320336E"
@@ -538,7 +551,6 @@
 		{
 			dependencies: [
 				"5FDD4C98C139F016"
-				"60252A3A1D935245"
 				"745A282BA4A843D5"
 			]
 			description: [
@@ -694,11 +706,7 @@
 			y: -6.5d
 		}
 		{
-			dependencies: [
-				"11CAA0BF384301E3"
-				"62EEE8CB1320336E"
-				"1DED6CBFB9327179"
-			]
+			dependencies: ["11CAA0BF384301E3"]
 			description: ["Molds to use in metal press. Not only for plates, but for other things: gears, rods, wires and even to pack items!"]
 			icon: "immersiveengineering:mold_gear"
 			id: "60252A3A1D935245"
@@ -834,7 +842,7 @@
 					type: "item"
 				}
 			]
-			x: -5.3999999999999995d
+			x: -3.5999999999999996d
 			y: -11.4d
 		}
 		{
@@ -886,8 +894,8 @@
 				}
 			]
 			title: "Unseen veins"
-			x: -5.3999999999999995d
-			y: -3.5999999999999996d
+			x: -3.5690476190476206d
+			y: -3.7569727891156504d
 		}
 		{
 			dependencies: [
@@ -974,7 +982,7 @@
 					type: "item"
 				}
 			]
-			x: -5.390986394557829d
+			x: -3.590986394557829d
 			y: -13.2d
 		}
 		{
@@ -994,7 +1002,7 @@
 				item: "immersiveengineering:earmuffs"
 				type: "item"
 			}]
-			x: -5.3999999999999995d
+			x: -3.5999999999999996d
 			y: -14.1d
 		}
 		{
@@ -1006,8 +1014,8 @@
 				item: "immersiveengineering:jerrycan"
 				type: "item"
 			}]
-			x: -2.0d
-			y: -15.0d
+			x: -0.5d
+			y: -16.5d
 		}
 		{
 			dependencies: ["5C9C2540BA21612F"]
@@ -1054,8 +1062,8 @@
 				}
 			]
 			title: "Heavy Tools"
-			x: -2.0d
-			y: -16.0d
+			x: 1.0d
+			y: -15.5d
 		}
 		{
 			dependencies: ["45B0F7A0D28F319F"]
@@ -1072,8 +1080,8 @@
 				}
 				type: "item"
 			}]
-			x: -2.0d
-			y: -17.0d
+			x: 2.5d
+			y: -16.5d
 		}
 		{
 			dependencies: ["45B0F7A0D28F319F"]
@@ -1130,8 +1138,8 @@
 				}
 			]
 			title: "Heavy Drills"
-			x: -3.5d
-			y: -17.0d
+			x: 0.0d
+			y: -17.5d
 		}
 		{
 			dependencies: ["45B0F7A0D28F319F"]
@@ -1169,8 +1177,8 @@
 				}
 			]
 			title: "Heavy Upgrades"
-			x: -3.5d
-			y: -16.0d
+			x: 1.0d
+			y: -17.5d
 		}
 		{
 			dependencies: ["45B0F7A0D28F319F"]
@@ -1220,8 +1228,8 @@
 				}
 			]
 			title: "Heavy Sawblades"
-			x: -3.5d
-			y: -15.0d
+			x: 2.0d
+			y: -17.5d
 		}
 		{
 			dependencies: ["45B0F7A0D28F319F"]
@@ -1264,8 +1272,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -16.0d
+			x: 5.0d
+			y: -15.5d
 		}
 		{
 			dependencies: [
@@ -1280,8 +1288,8 @@
 				item: "immersiveengineering:herbicide_bucket"
 				type: "item"
 			}]
-			x: 8.5d
-			y: -16.0d
+			x: 5.0d
+			y: -13.5d
 		}
 		{
 			dependencies: ["0729C937DEFF1E0B"]
@@ -1545,8 +1553,8 @@
 				}
 			]
 			title: "Improved blasting"
-			x: 3.6285714285714334d
-			y: -7.504591836734697d
+			x: 2.269047619047626d
+			y: -8.719047619047636d
 		}
 	]
 	title: "Heavy Duty"

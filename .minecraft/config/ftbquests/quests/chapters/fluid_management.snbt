@@ -1171,6 +1171,44 @@
 			x: -1.1146683673469382d
 			y: -9.277083333333312d
 		}
+		{
+			dependencies: ["784AEC9BF8755F95"]
+			description: ["Can fill or empty fluid containers using energy or dump fluids without it to nearby blocks."]
+			id: "47E2CC7D0C2F4A85"
+			size: 0.7d
+			tasks: [{
+				id: "427B99F33A9AE598"
+				item: "forestry:bottler"
+				type: "item"
+			}]
+			x: -0.7d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0B9E46B8967F33B0"]
+			icon: "forestry:rainmaker"
+			id: "52D4071140E45849"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "504A73937D3F0C7C"
+					item: "forestry:rainmaker"
+					type: "item"
+				}
+				{
+					id: "57F99448A7ACEED9"
+					item: "forestry:iodine_capsule"
+					type: "item"
+				}
+				{
+					id: "6227F993AD2984CD"
+					item: "forestry:dissipation_charge"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -4.5d
+		}
 	]
 	title: "Fluid Management"
 }

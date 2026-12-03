@@ -3,7 +3,7 @@ ServerEvents.recipes(event => {
   event.custom(
     {
     "type": "forestry:fabricator",
-    "molten": {"Amount":4000,"FluidName":"forestry:glass"},
+    "molten": {"Amount":1000,"FluidName":"forestry:glass"},
     "plan": [{"item":"thermal:rf_coil"}],
     "recipe": {
       "type": "minecraft:crafting_shaped",

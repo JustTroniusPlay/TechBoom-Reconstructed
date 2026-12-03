@@ -20,8 +20,8 @@
 			linked_quest: "4EC0457BBD8103AA"
 			shape: "gear"
 			size: 1.5d
-			x: 5.5d
-			y: 1.0d
+			x: 3.482142857142854d
+			y: 0.9464285714285765d
 		}
 	]
 	quests: [
@@ -42,8 +42,8 @@
 				title: "Electron Tubes"
 				type: "item"
 			}]
-			x: 3.5999999999999996d
-			y: 0.0d
+			x: 3.473214285714292d
+			y: -1.0892857142857082d
 		}
 		{
 			dependencies: [
@@ -72,8 +72,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.8214285714285623d
-			y: -1.4071428571428584d
+			x: 3.5089285714285765d
+			y: -3.0178571428571423d
 		}
 		{
 			dependencies: ["2A300C72DC0C7533"]
@@ -184,6 +184,371 @@
 			}]
 			x: -2.5d
 			y: -4.0d
+		}
+		{
+			dependencies: [
+				"714613AF584BBB2A"
+				"5E539F7C431A81F3"
+			]
+			dependency_requirement: "one_completed"
+			id: "0F998D458CAE7D46"
+			shape: "rsquare"
+			tasks: [{
+				id: "5ADC37BE06ACD1B8"
+				item: {
+					Count: 1
+					id: "forestry:naturalist_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2CFFEF0941DDD68B"]
+			description: [
+				"Forestry Farms for different plants and some special resources."
+				""
+				"There two version you can always change: &lManaged and Manual&r. With Manual mod farm not gonna place blocks around anymore and works with area you set. Can be useful if you wish to puts some limits. &oYou always craft Managed farm first.&r"
+				""
+				"{@pagebreak}"
+				"When placed and provided with resources farms will create square around themselves with blocks to plant, 4 blocks away from center point where they are. You can use empty area for any logistics you want to collect or provide items. The same for Energy and Water."
+				""
+				"{@pagebreak}"
+				"There next specialized farms you can make:"
+				""
+				"- &lArboretum&r: simply a tree farm that collect wood, &obut&r some trees when growing can mutate into some new genomes with &onew saplings&r. "
+				""
+				"- &lPeat Bog&r: place bog earth and collects Peat in the process."
+				""
+				"- (Crop) &lFarm&r: as name suggests plants and collect different crops (Unfortunately only works with Vanilla crops as current version). "
+				""
+				"- &lMushroom Farm&r: using mycelium or podzol to plant vanilla mushrooms."
+				""
+				"- &lGourd Farm&r: plants and collects specificaly Pumpkins and Melons."
+				""
+				"- &lInfernal Farm&r: works with Nether Warts."
+				""
+				"- &lEnder Farm&r: plants Chorus Fruits from The End."
+			]
+			id: "06558375AC2D5E71"
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{
+				id: "6FE860BC523DA57A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "techboom:forestry_managed_farm"
+					}
+				}
+				title: "Forestry Single Block Farms"
+				type: "item"
+			}]
+			x: 1.09375d
+			y: -1.0892857142857153d
+		}
+		{
+			dependencies: [
+				"2A300C72DC0C7533"
+				"06558375AC2D5E71"
+			]
+			description: [
+				"Special pipe-like block to filter bees and saplings by gens."
+				""
+				"Please read Forester's Manual \"Genetics\" section."
+			]
+			id: "65EC218DA4C8FB51"
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "2ED7DF49BD0FD8F1"
+				item: "forestry:genetic_filter"
+				type: "item"
+			}]
+			x: 1.078443877551031d
+			y: 0.9923469387755048d
+		}
+		{
+			dependencies: ["0F998D458CAE7D46"]
+			description: [
+				"Massive Forestry MultiFarms capable of doing multiple things at once!"
+				""
+				"Use your programmed circuits to set up what they gonna plant and collect."
+				""
+				"There different sizes and blocks you can use for farm structure. And you even can missmatch different block types! "
+				""
+				"For more detailed information please consult Forester's Manual -> \"Farming\" section."
+			]
+			id: "01176A04D7015C04"
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3AD346EE9A78254D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "techboom:forestry_farm_plain_blocks"
+						}
+					}
+					title: "Farm Blocks"
+					type: "item"
+				}
+				{
+					id: "43929D706AC6F12D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "techboom:forestry_farm_gearbox_blocks"
+						}
+					}
+					title: "Farm Gearbox"
+					type: "item"
+				}
+				{
+					id: "01EDDE49BD2DA7DC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "techboom:forestry_farm_hatch_blocks"
+						}
+					}
+					title: "Farm Hatch"
+					type: "item"
+				}
+				{
+					id: "4DCC5A4E7E755876"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "techboom:forestry_farm_valve_blocks"
+						}
+					}
+					title: "Farm Valve"
+					type: "item"
+				}
+				{
+					id: "19471A720B5C6264"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "techboom:forestry_farm_control_blocks"
+						}
+					}
+					title: "Farm Control"
+					type: "item"
+				}
+			]
+			title: "Heavy Farmer"
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2A300C72DC0C7533"]
+			description: ["To see existing bee genes please consult Forestry guide book: \"Beekeeping\" section."]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						analyzed: 0b
+						genome: {
+							"forestry:activity": {
+								active: "forestry:activity_diurnal"
+								inactive: "forestry:activity_diurnal"
+							}
+							"forestry:bee_effect": {
+								active: "forestry:bee_effect_none"
+								inactive: "forestry:bee_effect_none"
+							}
+							"forestry:bee_species": {
+								active: "forestry:bee_diligent"
+								inactive: "forestry:bee_diligent"
+							}
+							"forestry:cave_dwelling": {
+								active: "forestry:falsed"
+								inactive: "forestry:falsed"
+							}
+							"forestry:fertility": {
+								active: "forestry:2id"
+								inactive: "forestry:2id"
+							}
+							"forestry:flower_type": {
+								active: "forestry:flower_type_vanilla"
+								inactive: "forestry:flower_type_vanilla"
+							}
+							"forestry:humidity_tolerance": {
+								active: "forestry:tolerance_none"
+								inactive: "forestry:tolerance_none"
+							}
+							"forestry:lifespan": {
+								active: "forestry:30id"
+								inactive: "forestry:30id"
+							}
+							"forestry:pollination": {
+								active: "forestry:15i"
+								inactive: "forestry:15i"
+							}
+							"forestry:speed": {
+								active: "forestry:0.6fd"
+								inactive: "forestry:0.6fd"
+							}
+							"forestry:temperature_tolerance": {
+								active: "forestry:tolerance_none"
+								inactive: "forestry:tolerance_none"
+							}
+							"forestry:territory": {
+								active: "forestry:9_6_9"
+								inactive: "forestry:9_6_9"
+							}
+							"forestry:tolerates_rain": {
+								active: "forestry:falsed"
+								inactive: "forestry:falsed"
+							}
+						}
+						health: 30
+						max_heath: 30
+						pristine: 1b
+					}
+				}
+				id: "forestry:bee_larvae_ge"
+				tag: {
+					ForgeCaps: {
+						Parent: {
+							analyzed: 0b
+							genome: {
+								"forestry:activity": {
+									active: "forestry:activity_diurnal"
+									inactive: "forestry:activity_diurnal"
+								}
+								"forestry:bee_effect": {
+									active: "forestry:bee_effect_none"
+									inactive: "forestry:bee_effect_none"
+								}
+								"forestry:bee_species": {
+									active: "forestry:bee_diligent"
+									inactive: "forestry:bee_diligent"
+								}
+								"forestry:cave_dwelling": {
+									active: "forestry:falsed"
+									inactive: "forestry:falsed"
+								}
+								"forestry:fertility": {
+									active: "forestry:2id"
+									inactive: "forestry:2id"
+								}
+								"forestry:flower_type": {
+									active: "forestry:flower_type_vanilla"
+									inactive: "forestry:flower_type_vanilla"
+								}
+								"forestry:humidity_tolerance": {
+									active: "forestry:tolerance_none"
+									inactive: "forestry:tolerance_none"
+								}
+								"forestry:lifespan": {
+									active: "forestry:30id"
+									inactive: "forestry:30id"
+								}
+								"forestry:pollination": {
+									active: "forestry:15i"
+									inactive: "forestry:15i"
+								}
+								"forestry:speed": {
+									active: "forestry:0.6fd"
+									inactive: "forestry:0.6fd"
+								}
+								"forestry:temperature_tolerance": {
+									active: "forestry:tolerance_none"
+									inactive: "forestry:tolerance_none"
+								}
+								"forestry:territory": {
+									active: "forestry:9_6_9"
+									inactive: "forestry:9_6_9"
+								}
+								"forestry:tolerates_rain": {
+									active: "forestry:falsed"
+									inactive: "forestry:falsed"
+								}
+							}
+							health: 30
+							max_heath: 30
+							pristine: 1b
+						}
+					}
+				}
+			}
+			id: "630517C8505B3E73"
+			shape: "square"
+			tasks: [{
+				id: "3254702A8AE6D4C7"
+				title: "Bee Genetics"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2A300C72DC0C7533"]
+			id: "62252864C37CABAA"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "44D93D8845E76E46"
+					item: {
+						Count: 1
+						id: "forestry:apiarist_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "085F03BD9F75048D"
+					item: {
+						Count: 1
+						id: "forestry:apiarist_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "090B18BAF6FABFDD"
+					item: {
+						Count: 1
+						id: "forestry:apiarist_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4F41D60CE5B403EC"
+					item: {
+						Count: 1
+						id: "forestry:apiarist_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Apiarist's Armor"
+			x: -2.5d
+			y: -0.5d
 		}
 	]
 	title: "Industrial Beekeeper"

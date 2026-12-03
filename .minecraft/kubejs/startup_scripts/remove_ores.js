@@ -40,9 +40,7 @@ WorldgenEvents.remove(event => {
         "railcraft:deepslate_sulfur_ore",
         "railcraft:sulfur_ore",
 
-        "crusty_chunks:bauxite",
-        
-        "minecraft:nether_quartz_ore"
+        "crusty_chunks:bauxite"
 
     ];
 
@@ -51,4 +49,7 @@ WorldgenEvents.remove(event => {
         props.blocks = ore_ids
     });
 
+    event.removeFeatureById('underground_decoration', ['minecraft:ore_quartz_nether']);
+
+    event.printFeatures('', 'minecraft:nether_wastes')
 })

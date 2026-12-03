@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "first_complex_electronics"
 	group: "1BFD5ACB45CB2ED0"
+	icon: "gtceu:lv_steam_turbine"
 	id: "6DF9E5421743A3EC"
 	order_index: 0
 	quest_links: [{
