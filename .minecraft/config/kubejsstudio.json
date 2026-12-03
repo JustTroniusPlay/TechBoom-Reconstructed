@@ -3,11 +3,11 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 5,
+  "tab": 0,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
-  "previewCollapsed": false,
+  "previewCollapsed": true,
   "filesFavoritesCollapsed": false,
   "pickerInventoryCollapsed": false,
   "pickerRecentCollapsed": false,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "forestry:smelter/constantan_from_raw_materials",
-  "recipesSearch": "forestry:smelter/constantan_from_raw_materials",
+  "recipesSelected": "forestry:bottler",
+  "recipesSearch": "forestry:bottler",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -64,18 +64,18 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\gregtech\\forge_hammer_change.js"
   ],
   "recentPicks": [
+    "item railcraft:iron_electrode",
+    "item railcraft:copper_electrode",
+    "item #forge:ingots/beryllium",
     "item #forge:glass_panes",
     "item #forge:glass_panes/colorless",
     "item forestry:sturdy_machine",
     "item #forge:plates/iron",
-    "item railcraft:iron_electrode",
     "item #forge:plates/copper",
-    "item railcraft:copper_electrode",
     "item railcraft:brass_electrode",
     "item #forge:plates/brass",
     "item #forge:ingots/brass",
-    "item minecraft:nether_bricks",
-    "item forestry:circuit_board_intricate"
+    "item minecraft:nether_bricks"
   ],
   "filesActive": 0
 }
