@@ -328,7 +328,7 @@
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
-			description: ["Fastest Coke Oven version that do things on its own without any additional requirements."]
+			description: ["Fastest Coke Oven version that do things on its own without any additional requirements. Combines power of other two predecessors."]
 			id: "575BDE04271E94D1"
 			shape: "diamond"
 			size: 1.0d

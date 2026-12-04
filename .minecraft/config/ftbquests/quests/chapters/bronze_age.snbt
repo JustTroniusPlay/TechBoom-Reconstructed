@@ -1026,7 +1026,7 @@
 			description: [
 				"Essential metal to reach indutrial age. Most complex machines will gonna need it."
 				""
-				"&lCheck \"Fancy Engineering\" tab next.&r"
+				"&lContinue in \"Steel Glaze\" tab next.&r"
 			]
 			id: "7A0C939E0FE540EC"
 			shape: "gear"

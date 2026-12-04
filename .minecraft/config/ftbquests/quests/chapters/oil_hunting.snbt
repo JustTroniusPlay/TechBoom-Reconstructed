@@ -161,6 +161,7 @@
 				"043F7FFDC6430B34"
 			]
 			dependency_requirement: "one_completed"
+			description: ["Rotates attached shafts similare to Steam Engine."]
 			id: "00A2DD71A6D04C32"
 			shape: "rsquare"
 			size: 1.0d
@@ -285,6 +286,7 @@
 				"05BC74C712E41396"
 				"5771754309EAFB99"
 				"5FDD4C98C139F016"
+				"1A3BA4BEFD861942"
 			]
 			dependency_requirement: "one_completed"
 			icon: "gtceu:seed_oil_bucket"

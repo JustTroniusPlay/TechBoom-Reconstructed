@@ -700,3 +700,30 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: tconstruct:smeltery/casting/metal/rose_gold/ingot_gold_cast
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casting/metal/rose_gold/ingot_gold_cast',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"tconstruct:casts/multi_use/ingot"},
+        "cooling_time": 65,
+        "fluid": {"amount":144,"fluid":"gtceu:rose_gold"},
+        "result": {"item":"gtceu:rose_gold_ingot"}
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casting/metal/rose_gold/ingot_sand_cast
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casting/metal/rose_gold/ingot_sand_cast',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"tconstruct:casts/single_use/ingot"},
+        "cast_consumed": true,
+        "cooling_time": 65,
+        "fluid": {"amount":144,"fluid":"gtceu:rose_gold"},
+        "result": {"item":"gtceu:rose_gold_ingot"}
+      }
+    )
+})

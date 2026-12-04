@@ -665,3 +665,38 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: forestry:smelter/brass_from_raw_materials
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/smelter/brass_from_raw_materials',
+      {
+        "type": "forestry:smelter",
+        "inputs": [
+          {
+            "count": 1,
+            "ingredient": {"tag":"forge:raw_materials/copper"}
+          },
+          {"count":1,"ingredient":{"tag":"forge:raw_materials/zinc"}}
+        ],
+        "output": {"count":2,"ingredient":{"item":"create:brass_ingot"}},
+        "processingTime": 40,
+        "temperature": 0
+      }
+    )
+})
+// kubejsstudio custom: forestry:smelter/brass_from_ingots
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/smelter/brass_from_ingots',
+      {
+        "type": "forestry:smelter",
+        "inputs": [
+          {"count":1,"ingredient":{"tag":"forge:ingots/copper"}},
+          {"count":1,"ingredient":{"tag":"forge:ingots/zinc"}}
+        ],
+        "output": {"count":2,"ingredient":{"item":"create:brass_ingot"}},
+        "processingTime": 40,
+        "temperature": 0
+      }
+    )
+})

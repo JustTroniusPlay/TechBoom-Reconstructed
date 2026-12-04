@@ -43,6 +43,7 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: ["Don't have a shaft, at the same time shafts can go throught them. "]
 			id: "2FB249F10D1AA777"
 			shape: "diamond"
 			tasks: [
@@ -81,6 +82,7 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: ["Can sum or substruct power of two connected networks."]
 			id: "7DA9B81F0E5C1A28"
 			shape: "diamond"
 			tasks: [{
@@ -93,6 +95,7 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: ["Shaft and main gear rotation differs."]
 			id: "024F753F2FAAC210"
 			shape: "diamond"
 			tasks: [{
@@ -105,6 +108,7 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: ["&lBIG&r, what else there to say?"]
 			id: "01AB8F49F3F439C8"
 			shape: "diamond"
 			size: 1.2d
@@ -118,6 +122,7 @@
 		}
 		{
 			dependencies: ["32FCC9DCD937E066"]
+			description: ["Transfers items using rotational power throught more flexible connection."]
 			id: "1196A36E66D35045"
 			tasks: [{
 				id: "26BD44B5629B5971"
@@ -140,6 +145,11 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: [
+				"Transfers rotational power using chains, using some of it in the process, but distance can be worth it."
+				""
+				"Used for packages supply network and using Create Wrench you can take a ride yoursefl!"
+			]
 			icon: "create:chain_conveyor"
 			id: "6F496DC9A766E115"
 			rewards: [{
@@ -161,6 +171,7 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: ["Vertical and horizontal stress transfer."]
 			id: "1B53FA2848ED5392"
 			rewards: [{
 				count: 4
@@ -280,6 +291,7 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: ["Stopes rotation with redstone signal."]
 			id: "072634110D7A6027"
 			rewards: [{
 				count: 4
@@ -400,6 +412,7 @@
 		}
 		{
 			dependencies: ["5A3BFC118141DC5C"]
+			description: ["Connects to each other."]
 			id: "0966F994586EED73"
 			rewards: [{
 				count: 6
@@ -438,6 +451,7 @@
 		}
 		{
 			dependencies: ["0966F994586EED73"]
+			description: ["Depending on where you place it, will slow or speed up your chain drives."]
 			id: "32F4C3407FBD4B16"
 			rewards: [{
 				count: 4
@@ -505,6 +519,7 @@
 		}
 		{
 			dependencies: ["11F275436272AE0A"]
+			description: ["Programmable gearshift that executes instructions after redstone signal."]
 			id: "2EDF601D368B62D4"
 			rewards: [{
 				count: 4
@@ -522,6 +537,7 @@
 		}
 		{
 			dependencies: ["0966F994586EED73"]
+			description: ["With redstone power changes rotation direction."]
 			id: "11F275436272AE0A"
 			rewards: [{
 				count: 4
@@ -588,6 +604,7 @@
 		}
 		{
 			dependencies: ["072634110D7A6027"]
+			description: ["Disconnects one of kinetic networks if it overstresses whole system."]
 			id: "139BFA1FD353C0A9"
 			size: 1.2d
 			tasks: [{

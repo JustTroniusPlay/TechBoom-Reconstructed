@@ -2024,15 +2024,15 @@
 			size: 1.2d
 			tasks: [
 				{
-					id: "187E62150E57BE0C"
-					item: "immersivegeology:bloomery"
-					optional_task: true
-					type: "item"
-				}
-				{
 					count: 12L
 					id: "4CFF6B76A4E87ECC"
 					item: { Count: 12, id: "immersivegeology:storage_block_refractory_brick" }
+					type: "item"
+				}
+				{
+					id: "187E62150E57BE0C"
+					item: "immersivegeology:bloomery"
+					optional_task: true
 					type: "item"
 				}
 			]

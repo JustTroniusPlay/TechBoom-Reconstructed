@@ -3,11 +3,11 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 0,
+  "tab": 5,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
-  "previewCollapsed": true,
+  "previewCollapsed": false,
   "filesFavoritesCollapsed": false,
   "pickerInventoryCollapsed": false,
   "pickerRecentCollapsed": false,
@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 104,
   "recipesBrowserW": 280,
-  "previewH": 112,
+  "previewH": 108,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "forestry:bottler",
-  "recipesSearch": "forestry:bottler",
+  "recipesSelected": "tconstruct:smeltery/casting/metal/steel/block",
+  "recipesSearch": "tconstruct:smeltery/casting/metal/steel/block",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,21 +61,21 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\gregtech\\forge_hammer_change.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\create\\create_removed_recipes.js"
   ],
   "recentPicks": [
+    "item create_new_age:magnetite_block",
+    "item #forge:storage_blocks/brass",
+    "item vintageimprovements:brass_spring",
+    "item #forge:blocks/brass",
+    "item vintageimprovements:small_brass_spring",
+    "item create:belt_connector",
+    "item #forge:rotors/steel",
     "item railcraft:iron_electrode",
     "item railcraft:copper_electrode",
     "item #forge:ingots/beryllium",
     "item #forge:glass_panes",
-    "item #forge:glass_panes/colorless",
-    "item forestry:sturdy_machine",
-    "item #forge:plates/iron",
-    "item #forge:plates/copper",
-    "item railcraft:brass_electrode",
-    "item #forge:plates/brass",
-    "item #forge:ingots/brass",
-    "item minecraft:nether_bricks"
+    "item #forge:glass_panes/colorless"
   ],
   "filesActive": 0
 }

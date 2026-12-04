@@ -28,11 +28,7 @@
 	quests: [
 		{
 			dependencies: ["25951FDCB7908145"]
-			description: [
-				"The backbone tool of Create mod is its gold plated beatiful wrench! "
-				""
-				"It helps you rotate mechanisms, change their behavior and brake them without use of tools (shift+right click)."
-			]
+			description: ["The backbone tool of Create mod is its gold plated beatiful wrench!"]
 			icon: "create:wrench"
 			id: "7F493483338AF21E"
 			shape: "diamond"
@@ -46,7 +42,7 @@
 		}
 		{
 			dependencies: ["7F493483338AF21E"]
-			description: ["Toolbox can hold up to 8 items inside that you can take from it remotely using a keybind (ALT bu default). Its range not infinite, but it can be picked up with one click."]
+			description: ["Toolbox can hold up to 8 items inside that you can take from it remotely using a keybind (ALT by default). Its range not infinite, but it can be picked up with one click."]
 			id: "0DE96BB04654485F"
 			shape: "diamond"
 			size: 0.7d
@@ -142,7 +138,7 @@
 		}
 		{
 			dependencies: ["691DD9FDCE3E58DA"]
-			description: ["The most simple kinetic power generator you can make."]
+			description: ["The most simple kinetic power generator from flowing water."]
 			id: "22BE56C3CA087A04"
 			shape: "rsquare"
 			size: 1.2d
@@ -170,7 +166,7 @@
 		}
 		{
 			dependencies: ["1BF667E512906C7F"]
-			description: [""]
+			description: ["Can automate shapeless recipes, mix item and liquids."]
 			icon: "create:mechanical_mixer"
 			id: "2185592369B7D5FC"
 			tasks: [{
@@ -221,11 +217,7 @@
 		}
 		{
 			dependencies: ["25951FDCB7908145"]
-			description: [
-				"Ponder is one of the most useful features of Create mod. Press and hold 'W' on item in your inventory and you will see animated guide of how to use the blocks or items. "
-				""
-				"Instead of explaining things quests will say interesting facts. But if there no ponder then quest will still tell you what and how to use thing."
-			]
+			description: ["Ponder is one of the most useful features of Create mod. Press and hold 'W' on item in your inventory and you will see animated guide of how to use the blocks or items."]
 			icon: "create:hand_crank"
 			id: "691DD9FDCE3E58DA"
 			rewards: [{
@@ -378,6 +370,7 @@
 		}
 		{
 			dependencies: ["50E059F7BCAE779E"]
+			description: ["Transfers heat."]
 			id: "288826470DDF0F30"
 			rewards: [
 				{
@@ -412,6 +405,7 @@
 		}
 		{
 			dependencies: ["288826470DDF0F30"]
+			description: ["Generates heat from simple solar power."]
 			id: "0E4787407FD60897"
 			shape: "diamond"
 			tasks: [
@@ -671,6 +665,7 @@
 		}
 		{
 			dependencies: ["1DB745BC4D6EDCA5"]
+			description: ["Give some kinetic machines way to interact with Comparator."]
 			id: "63BBA18C50C124F0"
 			size: 0.7d
 			tasks: [{
@@ -763,7 +758,7 @@
 			description: [
 				"Bulk Fermentor can procces items and liquids to get new results. One block is enough to start, but you can make it bigger to speed up the processes."
 				""
-				"Bulk Fermenter can create &oRedstone Acid&r, but you can extract it only with kinetic pipes and Smart Fluid Pipe to filter output. So make first couple buckets manually."
+				"Bulk Fermenter can create &oRedstone Acid&r, but you can extract it only with kinetic pipes and Smart Fluid Pipe to filter output. &oSo make first couple buckets manually.&r"
 				""
 				"Another notable liquid is &oEthanol&r, that you can use to make &oBiodiesel&r."
 			]
@@ -1046,7 +1041,7 @@
 		}
 		{
 			dependencies: ["04EAB75326EB42CF"]
-			description: [""]
+			description: ["Keep items for other machines to process.. Or to just display stuff."]
 			id: "7950CD25991A2CD6"
 			shape: "diamond"
 			tasks: [
@@ -1067,6 +1062,7 @@
 		}
 		{
 			dependencies: ["188E10C139F48264"]
+			description: ["Primitive gravity gun."]
 			id: "015E916A3E3700BE"
 			shape: "diamond"
 			tasks: [{
