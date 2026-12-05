@@ -4,7 +4,11 @@ ServerEvents.recipes(event => {
     ["minecraft:iron_block",'ingots/iron'],
     ["minecraft:copper_block",'ingots/copper'],
     ["create:brass_block",'ingots/brass'],
-    ['minecraft:redstone_block','dusts/redstone']
+    ['minecraft:redstone_block','dusts/redstone'],
+    
+    ['minecraft:iron_ingot','nuggets/iron'],
+    ['minecraft:copper_ingot','nuggets/copper'],
+    ['create:brass_ingot','nuggets/brass']
   ])
   
   metal.forEach( (resource, block) => 

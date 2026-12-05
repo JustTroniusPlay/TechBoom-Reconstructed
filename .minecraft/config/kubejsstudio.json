@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 104,
   "recipesBrowserW": 280,
-  "previewH": 112,
+  "previewH": 109,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "crusty_chunks:iron_gear_recipe",
-  "recipesSearch": "crusty_chunks:iron_gear_recipe",
+  "recipesSelected": "thermal:machine_pulverizer",
+  "recipesSearch": "thermal:machine_pulverizer",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,22 +61,21 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\railcraft\\rolling_machine.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\gregtech\\greg_removed_recipes.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\thermal\\machines\\fabricator.js"
   ],
   "recentPicks": [
+    "item gtceu:steel_buzz_saw_blade",
+    "item create:mechanical_arm",
+    "item minecraft:piston",
+    "item thermal:machine_frame",
+    "item thermal:rf_coil",
+    "item minecraft:anvil",
+    "item #forge:ingots/steel",
+    "item #forge:nuggets",
     "item #forge:nuggets/iron",
     "item #forge:rods/iron",
     "item gtceu:bronze_gearbox",
-    "item ae2:crank",
-    "item create:hand_crank",
-    "item minecraft:anvil",
-    "item #forge:treated_wood",
-    "item forestry:sturdy_machine",
-    "item #forge:ingots/osmium",
-    "item #forge:plates/iron",
-    "item railcraft:iron_electrode",
-    "item #forge:ingots/copper"
+    "item ae2:crank"
   ],
   "filesActive": 0
 }
