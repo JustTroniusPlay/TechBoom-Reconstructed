@@ -100,7 +100,7 @@ ServerEvents.recipes(event => {
             type: "forestry:carpenter",
             box: [{tag: "forge:dusts/saltpeter"}],
             liquid: {
-                Amount: 10000,
+                Amount: 5000,
                 FluidName: creo
             },
             recipe: {

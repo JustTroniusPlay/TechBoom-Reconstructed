@@ -92,8 +92,8 @@
 				}
 			]
 			title: "Piece of paper"
-			x: 9.357142857142868d
-			y: -4.20000000000001d
+			x: 9.365306122448985d
+			y: -3.7193877551020478d
 		}
 		{
 			dependencies: ["031595756B809ADC"]
@@ -1984,8 +1984,8 @@
 				title: "Bronze Tools Kit"
 				type: "item"
 			}]
-			x: 8.382653061224488d
-			y: -4.180612244897958d
+			x: 8.390816326530604d
+			y: -3.6999999999999957d
 		}
 		{
 			dependencies: ["0A1E7B5B3F0D9F74"]
@@ -2107,6 +2107,19 @@
 			title: "You got mail!"
 			x: 9.5d
 			y: -9.0d
+		}
+		{
+			dependencies: ["373E3F62A749487E"]
+			id: "175630B47CDA42D6"
+			shape: "diamond"
+			subtitle: "WIP"
+			tasks: [{
+				id: "2C5257AEC993347A"
+				item: "ad_astra:compressor"
+				type: "item"
+			}]
+			x: 8.717346938775506d
+			y: -4.780612244897959d
 		}
 	]
 	title: "Bronze Age"

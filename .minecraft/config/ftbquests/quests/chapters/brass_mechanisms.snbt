@@ -525,6 +525,7 @@
 				"4DB35E534F12ABA6"
 				"1E7D1485FC28B70C"
 			]
+			description: ["More ways to detect things happening."]
 			id: "269BE244B9748C44"
 			shape: "diamond"
 			tasks: [{

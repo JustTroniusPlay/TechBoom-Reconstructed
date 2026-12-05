@@ -727,3 +727,22 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: immersiveengineering:crafting/rs_engineering
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'immersiveengineering:recipes/crafting/rs_engineering',
+      {
+        "type": "immersiveengineering:turn_and_copy",
+        "category": "misc",
+        "key": {
+          "c": {"tag":"forge:gears/copper"},
+          "i": {"tag":"forge:sheetmetals/iron"},
+          "r": {"item":"immersiveengineering:wirecoil_redstone"}
+        },
+        "pattern": ["iri","rcr","iri"],
+        "quarter_turn": true,
+        "result": {"count":4,"item":"immersiveengineering:rs_engineering"},
+        "show_notification": true
+      }
+    )
+})

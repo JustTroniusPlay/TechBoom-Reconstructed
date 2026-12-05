@@ -1,8 +1,8 @@
-ServerEvents.recipes(event => {
+/*ServerEvents.recipes(event => {
 
-    event.remove({id: "mekanism:dynamic_tank"});
-    event.remove({id: "mekanism:dynamic_valve"});
-    event.remove({id: "mekanism:structural_glass"});
+    //event.remove({id: "mekanism:dynamic_tank"});
+    //event.remove({id: "mekanism:dynamic_valve"});
+    //event.remove({id: "mekanism:structural_glass"});
 
     event.shaped(
     Item.of('mekanism:structural_glass', 4),
@@ -43,4 +43,4 @@ ServerEvents.recipes(event => {
       C: 'mekanism:ultimate_fluid_tank'
     })
 
-})
+})*/
