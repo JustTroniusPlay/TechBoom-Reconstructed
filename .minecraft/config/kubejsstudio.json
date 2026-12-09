@@ -7,7 +7,7 @@
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
-  "previewCollapsed": true,
+  "previewCollapsed": false,
   "filesFavoritesCollapsed": false,
   "pickerInventoryCollapsed": false,
   "pickerRecentCollapsed": false,
@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 104,
   "recipesBrowserW": 280,
-  "previewH": 109,
+  "previewH": 110,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "thermal:machine_pulverizer",
-  "recipesSearch": "thermal:machine_pulverizer",
+  "recipesSelected": "thermal:drill_head",
+  "recipesSearch": "",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -60,9 +60,7 @@
   "createRegistry": "item",
   "createSelected": "",
   "createSearch": "",
-  "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\thermal\\machines\\fabricator.js"
-  ],
+  "filesOpen": [],
   "recentPicks": [
     "item gtceu:steel_buzz_saw_blade",
     "item create:mechanical_arm",
@@ -77,5 +75,5 @@
     "item gtceu:bronze_gearbox",
     "item ae2:crank"
   ],
-  "filesActive": 0
+  "filesActive": -1
 }
