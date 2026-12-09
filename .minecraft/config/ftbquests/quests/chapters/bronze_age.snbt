@@ -1805,9 +1805,6 @@
 				"Consumes FE energy to maintain heat and make various components for Forestry farms. Resulted output don't stack, so prepare to get items by some means."
 				""
 				"&lCheck \"Industrial beekeeper\" tab next.&r"
-				""
-				"{@pagebreak}"
-				"You can use it to create glass blocks as alternative to other methods, but &lyou still need Block Mold in right up slot&r. Melt some glass and add some small flint dust in the center."
 			]
 			id: "4EC0457BBD8103AA"
 			shape: "gear"

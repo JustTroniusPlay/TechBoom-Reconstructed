@@ -717,7 +717,9 @@
 			description: [
 				"Essential component for almost every Thermal machinery."
 				""
-				"All machines have configurable sides for in- and output.  "
+				"All machines have configurable sides for in- and output."
+				""
+				"To craft it in Thermionic Fabricator, use Redstone Flux Coil as regulator."
 				""
 				"&lFollow 'Redstone Machinery' tab.&r"
 			]

@@ -269,6 +269,7 @@
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
+			description: ["Revolver cpable of shooting special projectiles for fun of the game!"]
 			icon: {
 				Count: 1
 				ForgeCaps: {
@@ -349,6 +350,7 @@
 				"11CAA0BF384301E3"
 				"721BB33A3E1675DB"
 			]
+			description: ["Simple and straightforward bullets for simple revolver."]
 			icon: "immersiveengineering:empty_casing"
 			id: "287ACA017CA51588"
 			shape: "diamond"
@@ -369,6 +371,7 @@
 		}
 		{
 			dependencies: ["287ACA017CA51588"]
+			description: ["Special blueprint that can be only found in old villages. Looks like some ancient knowledge still persist in minds of locals."]
 			icon: "immersiveengineering:wolfpack"
 			id: "013187654108253F"
 			shape: "diamond"
@@ -475,7 +478,7 @@
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
-			description: [""]
+			description: ["Burners are used to heat up Steam Engines for more stress output or help process various things with other mechanisms."]
 			id: "54661956247869DD"
 			shape: "rsquare"
 			size: 1.2d
@@ -503,6 +506,7 @@
 		}
 		{
 			dependencies: ["5B4C38C2E2CA7441"]
+			description: ["Delicious treat for your Blazes that gonna boost their heat!"]
 			id: "13992CA785DBF66B"
 			size: 0.6d
 			tasks: [{
@@ -517,6 +521,7 @@
 			dependencies: ["5B4C38C2E2CA7441"]
 			id: "005DB10C76DA5354"
 			size: 0.7d
+			subtitle: "siiiiip"
 			tasks: [{
 				id: "0451DA21192C9998"
 				item: "createaddition:straw"
@@ -913,7 +918,7 @@
 				"To build a Smeltery you need to create a closed enclosure with floor and wals from seared blocks with controller, fuel tank, chutes and drains. The quest requires you to craft minimal amount, but you can always expand the smeltery in all directions which give it more storage and slots for simultaneous smelting."
 				""
 				"{@pagebreak}"
-				"Smeltery use lava as fuel to melt any resources down. Put it in &oFuel Tank&r."
+				"Smeltery use lava as fuel to melt any resources down. Put or pump it in &oFuel Tank&r."
 				""
 				"Clicking the Controller will open its UI, where you can put meltable things manually or provide items throught &oChute&r with various means like hoppers. &l!!!BE CAREFUl!!!&r Metals will become alloys automatically after smelting, so look what you put there."
 				""
@@ -1297,8 +1302,8 @@
 				}
 			]
 			title: "Hellish Replacement"
-			x: 7.30170068027212d
-			y: -10.237159863945543d
+			x: 7.3295918367347195d
+			y: -10.200127551020401d
 		}
 		{
 			dependencies: ["69DB58E1CD20ED2B"]
@@ -1339,8 +1344,8 @@
 				}
 			]
 			title: "Celestial Objects"
-			x: 6.480952380952369d
-			y: -10.189625850340125d
+			x: 6.508843537414968d
+			y: -10.152593537414983d
 		}
 		{
 			dependencies: ["4879433BBEEF8352"]
@@ -1411,7 +1416,11 @@
 				"4879433BBEEF8352"
 				"2185592369B7D5FC"
 			]
-			description: ["Fluix crystals are essential in the creation of most of AE2 blocks and components."]
+			description: [
+				"Fluix crystals are essential in the creation of most of AE2 blocks and components."
+				""
+				"Various machines can create it in controlled enviroment. Check recipes to see which one gonna be suitable for you. Just keep in mind the more advanced processes yield more income."
+			]
 			id: "76422C026A6749CA"
 			shape: "hexagon"
 			size: 1.2d
@@ -1456,8 +1465,8 @@
 					type: "item"
 				}
 			]
-			x: 4.992176870748317d
-			y: -9.589540816326497d
+			x: 5.206802721088437d
+			y: -10.827678571428564d
 		}
 		{
 			dependencies: [
@@ -1509,6 +1518,11 @@
 					type: "item"
 				}
 				{
+					id: "09C8561C6B735270"
+					item: "ae2:fluix_glass_cable"
+					type: "item"
+				}
+				{
 					id: "473F8D6510E53CA6"
 					item: "ae2:terminal"
 					type: "item"
@@ -1517,11 +1531,6 @@
 					id: "7229AFD712C4987A"
 					item: "ae2:crafting_terminal"
 					optional_task: true
-					type: "item"
-				}
-				{
-					id: "09C8561C6B735270"
-					item: "ae2:fluix_glass_cable"
 					type: "item"
 				}
 			]
@@ -1560,8 +1569,8 @@
 				type: "checkmark"
 			}]
 			title: "Energistic Learning"
-			x: 6.469727891156461d
-			y: -9.179251700680272d
+			x: 6.497619047619061d
+			y: -9.14221938775513d
 		}
 	]
 	title: "Steel Glaze"

@@ -161,7 +161,7 @@
 				"043F7FFDC6430B34"
 			]
 			dependency_requirement: "one_completed"
-			description: ["Rotates attached shafts similare to Steam Engine."]
+			description: ["Rotates to attached shafts similare to Steam Engine."]
 			id: "00A2DD71A6D04C32"
 			shape: "rsquare"
 			size: 1.0d

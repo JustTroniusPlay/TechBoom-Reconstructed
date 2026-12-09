@@ -43,7 +43,7 @@
 		}
 		{
 			dependencies: ["108C99B4F1FE705F"]
-			description: [""]
+			description: ["Extendable to reach any place you want."]
 			icon: "create:mechanical_piston"
 			id: "131F6E41A7F8D902"
 			rewards: [{
@@ -75,6 +75,7 @@
 		}
 		{
 			dependencies: ["108C99B4F1FE705F"]
+			description: ["Moves along side of gantry shafts and everything what was glued to it."]
 			icon: "create:gantry_carriage"
 			id: "63D13484D290E086"
 			rewards: [{
@@ -101,6 +102,7 @@
 		}
 		{
 			dependencies: ["108C99B4F1FE705F"]
+			description: ["Goes up and down depending on rotational direction."]
 			icon: "create:rope_pulley"
 			id: "006BE374861F163C"
 			tasks: [
@@ -121,6 +123,7 @@
 		}
 		{
 			dependencies: ["108C99B4F1FE705F"]
+			description: ["Can connect without need to be glued."]
 			id: "6CB66A8B5CA50E79"
 			tasks: [
 				{
@@ -146,6 +149,7 @@
 		{
 			dependencies: ["108C99B4F1FE705F"]
 			dependency_requirement: "one_completed"
+			description: ["Communication for item transfer and redstone signal."]
 			id: "5BCF22055EDA1850"
 			tasks: [
 				{
@@ -192,6 +196,7 @@
 		}
 		{
 			dependencies: ["6CB66A8B5CA50E79"]
+			description: ["Stick to blocks when provided with redstone signal."]
 			id: "5C76216A1010F53A"
 			tasks: [{
 				id: "1A5E65B530FCD384"
@@ -203,6 +208,7 @@
 		}
 		{
 			dependencies: ["108C99B4F1FE705F"]
+			description: ["Toggles various things on contrptions or can be used for elevators!"]
 			id: "7FB3323035BFA2A5"
 			tasks: [{
 				id: "44E3412E0A30E847"
@@ -230,6 +236,7 @@
 				"1A155790CD83B2A7"
 				"5BCF22055EDA1850"
 			]
+			description: ["Transfers energy between contraption and stationary place."]
 			id: "44BAF1D73912447F"
 			tasks: [{
 				id: "3912433E1D751A96"
@@ -245,6 +252,7 @@
 				"5BCF22055EDA1850"
 				"7FB3323035BFA2A5"
 			]
+			description: ["Can create a functional elevator."]
 			id: "3F3B85401746F8BC"
 			tasks: [{
 				id: "248D68B3369469F7"
