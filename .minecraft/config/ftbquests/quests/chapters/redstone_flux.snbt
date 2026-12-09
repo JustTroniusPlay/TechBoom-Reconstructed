@@ -19,14 +19,6 @@
 	order_index: 1
 	quest_links: [
 		{
-			id: "088304EF00FB61C8"
-			linked_quest: "43943D53B8603D29"
-			shape: "diamond"
-			size: 0.6d
-			x: -0.7000000000000002d
-			y: 0.5999999999999996d
-		}
-		{
 			id: "28C7B746F4C22299"
 			linked_quest: "757887491266FA38"
 			size: 0.7d
@@ -48,6 +40,14 @@
 			size: 0.7d
 			x: 4.99285714285714d
 			y: 1.3689625850340121d
+		}
+		{
+			id: "3699CE0C026189E1"
+			linked_quest: "5169668687940129"
+			shape: "gear"
+			size: 1.5d
+			x: -4.5d
+			y: -3.0d
 		}
 	]
 	quests: [
@@ -80,8 +80,8 @@
 				item: "thermal:upgrade_augment_2"
 				type: "item"
 			}]
-			x: -0.7000000000000002d
-			y: -0.1999999999999993d
+			x: -2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0D808399A2E281BC"]
@@ -92,8 +92,8 @@
 				item: "thermal:upgrade_augment_3"
 				type: "item"
 			}]
-			x: 0.2999999999999998d
-			y: -0.1999999999999993d
+			x: -4.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -843,6 +843,158 @@
 			}]
 			x: -4.78673469387757d
 			y: 0.7710034013605593d
+		}
+		{
+			dependencies: [
+				"69DB58E1CD20ED2B"
+				"2798CCE5B1DE21DA"
+			]
+			description: ["Simple chargers, just put your item inside!"]
+			id: "6E68DB6406FB4D3F"
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					id: "20AF6CC7140305D1"
+					item: "thermal:charge_bench"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2989E62548390D70"
+					item: "immersiveengineering:charging_station"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -1.7304421768707314d
+			y: -2.523299319727929d
+		}
+		{
+			dependencies: ["6E68DB6406FB4D3F"]
+			dependency_requirement: "all_started"
+			id: "49BC12E8322CB378"
+			shape: "diamond"
+			tasks: [{
+				id: "565D187B97710361"
+				item: {
+					Count: 1
+					id: "thermal:flux_magnet"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.1938775510204067d
+			y: -3.0066326530612493d
+		}
+		{
+			dependencies: ["6E68DB6406FB4D3F"]
+			dependency_requirement: "all_started"
+			icon: {
+				Count: 1
+				id: "thermal:flux_capacitor"
+				tag: { }
+			}
+			id: "3F84A2143ACABE45"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "609EC953E3C65D79"
+					item: {
+						Count: 1
+						id: "thermal:flux_capacitor"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "7B2B07AFADF08094"
+					item: {
+						Count: 1
+						id: "thermal:rf_potato"
+						tag: { }
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -2.2959183673469425d
+			y: -3.0066326530612493d
+		}
+		{
+			dependencies: ["6E68DB6406FB4D3F"]
+			dependency_requirement: "all_started"
+			id: "56D8B89369ABF606"
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [
+				{
+					id: "69FBDB8122F8582A"
+					item: {
+						Count: 1
+						id: "thermal:flux_drill"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "04D95D7B901BFE60"
+					item: {
+						Count: 1
+						id: "thermal:flux_saw"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "Powered by Flux"
+			x: -1.724489795918366d
+			y: -3.965816326530639d
+		}
+		{
+			dependencies: ["1BB3AB8685428FB7"]
+			id: "43943D53B8603D29"
+			shape: "diamond"
+			tasks: [{
+				id: "414D6656567D8585"
+				item: "thermal:upgrade_augment_1"
+				type: "item"
+			}]
+			x: -0.908163265306122d
+			y: -4.782142857142883d
+		}
+		{
+			dependencies: ["1BB3AB8685428FB7"]
+			description: ["Expand the mining radius and stored energy in the tools."]
+			id: "7BA759BE13798919"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "195D1EBFEA53C9E7"
+					item: "thermal:area_radius_augment"
+					type: "item"
+				}
+				{
+					id: "75E3AAD0A151E534"
+					item: "thermal:rf_coil_augment"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -4.720918367346965d
+		}
+		{
+			dependencies: ["56D8B89369ABF606"]
+			dependency_requirement: "one_completed"
+			id: "1BB3AB8685428FB7"
+			shape: "diamond"
+			tasks: [{
+				id: "08EAFEAA5BE16F17"
+				item: "thermal:tinker_bench"
+				type: "item"
+			}]
+			x: -1.7204081632652972d
+			y: -5.0d
 		}
 	]
 	title: "Redstone Machinery"

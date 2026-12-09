@@ -19,8 +19,70 @@
 			id: "6A111940E2357F42"
 			linked_quest: "5186990A391ADB8D"
 			shape: "octagon"
-			x: -1.7471422260310234d
-			y: -1.3219812925169734d
+			x: -3.0198508749203086d
+			y: -1.8061330782312837d
+		}
+		{
+			id: "78ABA45B58D237FF"
+			linked_quest: "467322DDC62BF603"
+			shape: "octagon"
+			size: 0.7d
+			x: -0.6d
+			y: -5.1d
+		}
+		{
+			id: "48A83E67504D0E5C"
+			linked_quest: "0729C937DEFF1E0B"
+			shape: "gear"
+			size: 1.5d
+			x: 4.1515776965082765d
+			y: -6.613275935374137d
+		}
+		{
+			id: "18DD51A49170635C"
+			linked_quest: "11CAA0BF384301E3"
+			shape: "octagon"
+			x: 4.200217152290605d
+			y: 3.112914540816327d
+		}
+		{
+			id: "183BD844B51E68E0"
+			linked_quest: "2798CCE5B1DE21DA"
+			shape: "gear"
+			size: 1.5d
+			x: 4.147619047619067d
+			y: -8.48988095238095d
+		}
+		{
+			id: "69298028232E244E"
+			linked_quest: "0A47F74F64457575"
+			shape: "octagon"
+			size: 0.7d
+			x: -2.6870205418593187d
+			y: -10.064583333333335d
+		}
+		{
+			id: "2EEDB6CA32AA7D88"
+			linked_quest: "0F45980EACA70EBA"
+			shape: "octagon"
+			size: 0.7d
+			x: -1.8543674806348278d
+			y: -7.642134353741497d
+		}
+		{
+			id: "49CAA662EE010716"
+			linked_quest: "0DAACB42DF4A9056"
+			shape: "octagon"
+			x: -0.8071428571428498d
+			y: -10.597470238095234d
+		}
+		{
+			id: "0918317AA7162DA2"
+			linked_quest: "5B16DA7287A8ABFE"
+			shape: "diamond"
+			size: 0.7d
+			x: 3.05d
+			y: -12.325d
 		}
 	]
 	quests: [
@@ -44,8 +106,8 @@
 				}
 			]
 			title: "Water Energy"
-			x: 3.5d
-			y: 0.5d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -58,8 +120,8 @@
 				item: "immersiveengineering:thermoelectric_generator"
 				type: "item"
 			}]
-			x: 2.4499999999999997d
-			y: 1.75d
+			x: 0.1999999999999993d
+			y: 1.4499999999999993d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -202,8 +264,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -2.5d
+			x: -1.7442176870748414d
+			y: -1.0391156462584776d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -339,8 +401,8 @@
 				type: "item"
 			}]
 			title: "Industrial Coke Oven"
-			x: -0.5d
-			y: 0.5d
+			x: -0.7000000000000002d
+			y: 0.5499999999999998d
 		}
 		{
 			dependencies: [
@@ -355,8 +417,8 @@
 				item: "create_new_age:heater"
 				type: "item"
 			}]
-			x: -3.5d
-			y: -3.0d
+			x: -2.334136589206011d
+			y: -5.81428571428571d
 		}
 		{
 			dependencies: [
@@ -382,8 +444,8 @@
 					type: "item"
 				}
 			]
-			x: -1.7471422260310234d
-			y: -2.3505527210883983d
+			x: -3.0198508749203086d
+			y: -2.8347045068027086d
 		}
 		{
 			dependencies: ["5CD12AC552AA4061"]
@@ -395,8 +457,8 @@
 				item: "moreburners:heat_upgrade"
 				type: "item"
 			}]
-			x: -3.0d
-			y: -4.5d
+			x: -2.534136589206014d
+			y: -5.0061330782312865d
 		}
 		{
 			dependencies: ["54661956247869DD"]
@@ -408,8 +470,8 @@
 				item: "moreburners:electric_burner"
 				type: "item"
 			}]
-			x: -3.0d
-			y: -3.5d
+			x: -1.8484223034917235d
+			y: -5.328571428571422d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -422,8 +484,8 @@
 				item: "create:empty_blaze_burner"
 				type: "item"
 			}]
-			x: -1.7428571428571429d
-			y: -3.5285714285714276d
+			x: -1.7999999999999998d
+			y: -4.2d
 		}
 		{
 			dependencies: ["54661956247869DD"]
@@ -436,8 +498,8 @@
 				item: "create:blaze_burner"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -3.5d
+			x: -1.839701749840593d
+			y: -6.348990221088435d
 		}
 		{
 			dependencies: ["5B4C38C2E2CA7441"]
@@ -448,8 +510,8 @@
 				item: "create:blaze_cake"
 				type: "item"
 			}]
-			x: -4.5d
-			y: -3.0d
+			x: -2.4d
+			y: -6.8999999999999995d
 		}
 		{
 			dependencies: ["5B4C38C2E2CA7441"]
@@ -460,8 +522,8 @@
 				item: "createaddition:straw"
 				type: "item"
 			}]
-			x: -4.55d
-			y: -4.2d
+			x: -1.3341365892060182d
+			y: -6.94899022108843d
 		}
 		{
 			dependencies: ["54661956247869DD"]
@@ -520,7 +582,7 @@
 				}
 			]
 			title: "Blazing Tools"
-			x: -2.4d
+			x: -0.8999999999999999d
 			y: -4.2d
 		}
 		{
@@ -541,8 +603,8 @@
 				item: "createdieselgenerators:burner"
 				type: "item"
 			}]
-			x: -3.5d
-			y: -4.0d
+			x: -1.334136589206011d
+			y: -5.81428571428571d
 		}
 		{
 			dependencies: ["54661956247869DD"]
@@ -554,8 +616,8 @@
 				item: "create_new_age:copper_circuit"
 				type: "item"
 			}]
-			x: -1.7063258995003991d
-			y: -4.74851190476187d
+			x: -3.0198508749203015d
+			y: -4.263275935374139d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -568,8 +630,8 @@
 				item: "gtceu:hp_steam_solid_boiler"
 				type: "item"
 			}]
-			x: 3.3620930989583715d
-			y: -1.9198115965135556d
+			x: 0.41799839564735264d
+			y: -3.1185679740646046d
 		}
 		{
 			dependencies: ["6AF4C17E9C8FF9DC"]
@@ -582,8 +644,8 @@
 				item: "railcraft:fluid_fueled_firebox"
 				type: "item"
 			}]
-			x: 3.928079493516202d
-			y: -2.4510204081632607d
+			x: -0.14409470331101903d
+			y: -3.607812500000008d
 		}
 		{
 			dependencies: ["4A33371DB94DFD62"]
@@ -616,15 +678,18 @@
 				}
 			]
 			title: "Modular Boilers"
-			x: 3.3566509220876255d
-			y: -3.0020408163265286d
+			x: 0.41255621877660664d
+			y: -4.200797193877578d
 		}
 		{
-			dependencies: ["6AF4C17E9C8FF9DC"]
+			dependencies: [
+				"6AF4C17E9C8FF9DC"
+				"467322DDC62BF603"
+			]
+			description: ["Consumes a LOT of Steam to convert it into Forge Energy and water after processing. Need Turbine rotor that can be repaired using blades."]
 			icon: "railcraft:steam_turbine"
 			id: "3C16D1C6847306F8"
 			shape: "diamond"
-			subtitle: "Work In Progress"
 			tasks: [
 				{
 					count: 12L
@@ -645,8 +710,8 @@
 				}
 			]
 			title: "Steam Turbine"
-			x: 3.336242758822317d
-			y: -3.9d
+			x: 0.39214805551129805d
+			y: -5.098756377551049d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -659,8 +724,8 @@
 				item: "create:encased_fan"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 0.025510204081612642d
+			x: -1.2000000000000002d
+			y: 0.07551020408161246d
 		}
 		{
 			dependencies: ["621E6E9756E60D93"]
@@ -671,8 +736,8 @@
 				item: "create:nozzle"
 				type: "item"
 			}]
-			x: -1.5d
-			y: 0.5d
+			x: -1.7000000000000002d
+			y: 0.5499999999999998d
 		}
 		{
 			dependencies: ["621E6E9756E60D93"]
@@ -684,8 +749,8 @@
 				item: "create_connected:empty_fan_catalyst"
 				type: "item"
 			}]
-			x: -1.9500000000000002d
-			y: 0.0d
+			x: -2.1500000000000004d
+			y: 0.04999999999999982d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -698,40 +763,49 @@
 				item: "tconstruct:tinkers_anvil"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 1.5d
+			x: 2.5d
+			y: 1.0d
 		}
 		{
-			dependencies: [
-				"7A0C939E0FE540EC"
-				"54661956247869DD"
-			]
+			dependencies: ["7A0C939E0FE540EC"]
+			dependency_requirement: "one_completed"
 			description: [
 				"With help of block mold you now can create proper glass blocks. No more small makeshift panels, now proper glass industry! "
 				""
-				"Put Glass Dust with Mold into Steam Alloy Smeltery to get your first actual glass."
+				"There multiple ways you can make glass depending how you reach this point:"
 				""
-				"&lContinue in \"Ways of Glass\" tab.&r"
+				"- Put Glass Dust with Mold into Steam Alloy Smeltery."
+				""
+				"- Use Burners to melt Glass Dust with help of Mechanical Press and then pour it into Bar Mold with Spout."
+				""
+				"- Put Mold into Thermionic Fabricator and after melting things into Liquid Glass apply it to Tiny Flint Dust."
+				""
+				"{@pagebreak}"
+				"There additional options later to get glass: Induction Furnace or using lava in Bottling Machine."
 			]
 			icon: "gtceu:glass_dust"
 			id: "5361A9865C6547F4"
-			rewards: [
-				{
-					count: 4
-					id: "4E97644868664113"
-					item: "gtceu:glass_dust"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "466FF922FBD36283"
-					item: "minecraft:glass"
-					type: "item"
-				}
-			]
-			shape: "gear"
+			shape: "hexagon"
 			size: 1.5d
 			tasks: [
+				{
+					id: "02A828D3BBC95E60"
+					item: "gtceu:block_casting_mold"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "03B91A426AD058AF"
+					item: {
+						Count: 1
+						id: "createdieselgenerators:mold"
+						tag: {
+							Mold: "createdieselgenerators:bar"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
 				{
 					id: "2A1BA25DA1C88106"
 					item: "gtceu:glass_dust"
@@ -742,15 +816,10 @@
 					item: "minecraft:glass"
 					type: "item"
 				}
-				{
-					id: "02A828D3BBC95E60"
-					item: "gtceu:block_casting_mold"
-					type: "item"
-				}
 			]
 			title: "Getting glassed"
-			x: 1.230408794377155d
-			y: -5.372023809523803d
+			x: 1.128788580862043d
+			y: -6.63708545918367d
 		}
 		{
 			dependencies: ["7A0C939E0FE540EC"]
@@ -759,6 +828,7 @@
 				""
 				"&oCan help get rubber pulps as alternative to Extractor.&r"
 			]
+			hide_dependent_lines: true
 			icon: "steamadditions:steam_separator"
 			id: "37EE9AB51014DCBA"
 			rewards: [{
@@ -796,8 +866,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.0d
+			x: -0.20000000000000018d
+			y: 1.0499999999999998d
 		}
 		{
 			dependencies: ["0E72E4B73D245BA0"]
@@ -815,8 +885,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -3.5d
+			x: -5.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -831,8 +901,667 @@
 				item: "railcraft:powered_rolling_machine"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -0.5d
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0A47F74F64457575"
+				"5361A9865C6547F4"
+			]
+			description: [
+				"To build a Smeltery you need to create a closed enclosure with floor and wals from seared blocks with controller, fuel tank, chutes and drains. The quest requires you to craft minimal amount, but you can always expand the smeltery in all directions which give it more storage and slots for simultaneous smelting."
+				""
+				"{@pagebreak}"
+				"Smeltery use lava as fuel to melt any resources down. Put it in &oFuel Tank&r."
+				""
+				"Clicking the Controller will open its UI, where you can put meltable things manually or provide items throught &oChute&r with various means like hoppers. &l!!!BE CAREFUl!!!&r Metals will become alloys automatically after smelting, so look what you put there."
+				""
+				"After they become liquids you can click on them in the UI to change their order. Those at the very bottom will get poured out of the &oDrain&r, but only if there Faucet on them and Casting Table or Basin to pour."
+				""
+				"&lFollow 'Blacksimthing' tab for custom tools, armor and metal work.&r"
+			]
+			icon: "tconstruct:smeltery_controller"
+			id: "25B2030958956699"
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "Becoming the blacksmith"
+			tasks: [
+				{
+					id: "5F0E4AC9EF1AC999"
+					item: "tconstruct:smeltery_controller"
+					type: "item"
+				}
+				{
+					id: "164208078012D19B"
+					item: "tconstruct:seared_fuel_tank"
+					type: "item"
+				}
+				{
+					id: "58B6BE24808E5EB1"
+					item: "tconstruct:seared_drain"
+					type: "item"
+				}
+				{
+					id: "2E62C009FEC8340B"
+					item: "tconstruct:seared_chute"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "34B56298262F8E82"
+					item: { Count: 8, id: "tconstruct:seared_bricks" }
+					type: "item"
+				}
+			]
+			x: -1.8724823828456643d
+			y: -10.07576530612245d
+		}
+		{
+			dependencies: ["5361A9865C6547F4"]
+			description: ["Spreads potion effects around."]
+			id: "4D54D4EE4DBF13E0"
+			shape: "diamond"
+			tasks: [{
+				id: "49A598650EF66838"
+				item: "thermal:device_potion_diffuser"
+				type: "item"
+			}]
+			x: 3.0150745625398514d
+			y: -4.05416666666666d
+		}
+		{
+			dependencies: [
+				"5361A9865C6547F4"
+				"63DAC2C8EA115E22"
+			]
+			id: "3BA851632B31C836"
+			shape: "diamond"
+			tasks: [{
+				id: "286A00F6B3BC43EB"
+				item: "thermal:device_xp_condenser"
+				type: "item"
+			}]
+			x: 2.5150745625398514d
+			y: -3.55416666666666d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "thermal:xp_crystal"
+				tag: { }
+			}
+			id: "63DAC2C8EA115E22"
+			shape: "diamond"
+			size: 0.6d
+			tasks: [
+				{
+					id: "4A8FDF1D8DE1E5F9"
+					item: {
+						Count: 1
+						id: "thermal:xp_crystal"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "5976E2B11ACEBFA6"
+					item: "thermal:xp_storage_augment"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 2.501577696508278d
+			y: -2.8654761904761727d
+		}
+		{
+			dependencies: ["5361A9865C6547F4"]
+			description: [
+				"Work as automatic stone blocks type farm. "
+				""
+				"Put water and lava on opposite sides of Extruder. Different blocks underneath will change its output."
+			]
+			id: "016889850869B51A"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "1AFF19B5C1CD91F1"
+				item: "thermal:device_rock_gen"
+				type: "item"
+			}]
+			title: "Stone farming"
+			x: 2.5150745625398514d
+			y: -4.55416666666666d
+		}
+		{
+			dependencies: ["4D54D4EE4DBF13E0"]
+			id: "5E8C6076F2C33137"
+			progression_mode: "flexible"
+			shape: "diamond"
+			size: 0.85d
+			tasks: [{
+				id: "4FD3CE150526A9D4"
+				item: {
+					Count: 1
+					id: "thermal:potion_quiver"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 3.444434839365421d
+			y: -4.522619047619038d
+		}
+		{
+			dependencies: ["4D54D4EE4DBF13E0"]
+			id: "423F84ADDE1CC9ED"
+			progression_mode: "flexible"
+			shape: "diamond"
+			size: 0.85d
+			tasks: [{
+				id: "5718A24DF83ECC71"
+				item: {
+					Count: 1
+					id: "thermal:potion_infuser"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 3.415863410793989d
+			y: -3.551190476190463d
+		}
+		{
+			dependencies: ["5361A9865C6547F4"]
+			description: ["&lArboreal Extractor&r will help you get &osimple rubber&r more effectively and other liquids from trees like &oResin and Sap&r."]
+			icon: "thermal:device_tree_extractor"
+			id: "4DE3A5EB02DCDC59"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "4E67081F5752155F"
+				item: "thermal:device_tree_extractor"
+				type: "item"
+			}]
+			title: "Latex"
+			x: 2.0150745625398514d
+			y: -4.05416666666666d
+		}
+		{
+			dependencies: [
+				"5361A9865C6547F4"
+				"0F45980EACA70EBA"
+			]
+			description: ["Simple machine that convert Biomass into Ethanol."]
+			icon: "forestry:still"
+			id: "28AF57B15FD06843"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "07FBF9E7A550D62A"
+					item: "forestry:still"
+					type: "item"
+				}
+				{
+					id: "3C0756A5630BB7C3"
+					item: "forestry:bucket_bio_ethanol"
+					type: "item"
+				}
+			]
+			x: -1.8584491132878895d
+			y: -8.593154761904763d
+		}
+		{
+			dependencies: ["28AF57B15FD06843"]
+			description: ["Consumes Ethanol to generate FE energy."]
+			id: "793EBD9F1B6C1A3F"
+			shape: "diamond"
+			tasks: [{
+				id: "723E777692F061EA"
+				item: "forestry:engine_combustion"
+				type: "item"
+			}]
+			x: -2.854367480634828d
+			y: -8.601318027210887d
+		}
+		{
+			dependencies: ["5361A9865C6547F4"]
+			id: "0B87BE74ACF8791E"
+			shape: "diamond"
+			subtitle: "And here comes the sun!"
+			tasks: [{
+				id: "7BD176196E10776F"
+				item: "torchmaster:feral_flare_lantern"
+				type: "item"
+			}]
+			x: 3.0272651724263895d
+			y: -5.1431547619047535d
+		}
+		{
+			dependencies: [
+				"37EE9AB51014DCBA"
+				"07ABC2B46A21B461"
+				"0DAACB42DF4A9056"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"With help of Extractor you now get first proper rubber."
+				""
+				"You can use &oSteam Separator&r multiblocks as alternative. Or even use some Create Centrifuge with heated Mechanical Press!"
+			]
+			icon: "gtceu:rubber_ingot"
+			id: "5771754309EAFB99"
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "712CC7E813185EC5"
+					item: "gtceu:lp_steam_extractor"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7AE9B9E498507096"
+					item: "gtceu:raw_rubber_dust"
+					type: "item"
+				}
+				{
+					id: "02EB1B7EBBEEFC90"
+					item: "gtceu:rubber_ingot"
+					type: "item"
+				}
+			]
+			title: "Refined Rubber"
+			x: -0.12857142857143344d
+			y: -11.482738095238084d
+		}
+		{
+			dependencies: ["5771754309EAFB99"]
+			description: [
+				"Low Voltage circuit opens you a path to complex electronic machines."
+				""
+				"Its always better to make as much of them as possible, because of quite annoying recipes chain."
+				""
+				"&l&oGregTech Low Voltage questline not finished in current patch, sorry :(&r"
+			]
+			icon: "gtceu:basic_electronic_circuit"
+			id: "1C59476B07336B42"
+			rewards: [{
+				count: 5
+				id: "1A521DF0F4AC5D7D"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "298BFE41EAE4BE11"
+					item: "gtceu:basic_electronic_circuit"
+					type: "item"
+				}
+				{
+					id: "471926DD4EB9A9DA"
+					item: "gtceu:resistor"
+					type: "item"
+				}
+				{
+					id: "7B9A40F294EFAA93"
+					item: "gtceu:vacuum_tube"
+					type: "item"
+				}
+				{
+					id: "3EBD5A265A15E71B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/red_alloy"
+						}
+					}
+					title: "Red Alloy"
+					type: "item"
+				}
+			]
+			title: "Low Voltage"
+			x: -1.8844080295692294d
+			y: -11.456845238095227d
+		}
+		{
+			dependencies: [
+				"1C59476B07336B42"
+				"3E7E613DF18680A6"
+			]
+			id: "76889788A0271286"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "078864211106C431"
+				item: "ad_astra:nasa_workbench"
+				type: "item"
+			}]
+			x: -3.5904761904761884d
+			y: -11.445705782312913d
+		}
+		{
+			dependencies: ["0324FC7EAE1601BA"]
+			id: "3E7E613DF18680A6"
+			tasks: [{
+				id: "4BA66895712E5A8F"
+				item: "ad_astra:fuel_refinery"
+				type: "item"
+			}]
+			x: -3.545660607993206d
+			y: -12.60892857142857d
+		}
+		{
+			dependencies: ["5361A9865C6547F4"]
+			description: [
+				"Extracts liquids or resources from various items."
+				""
+				"Can be used to get Raw Rubber Pulps."
+			]
+			id: "07ABC2B46A21B461"
+			tasks: [
+				{
+					id: "6B647348EA08FD11"
+					item: "gtceu:lp_steam_extractor"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "786CA247ADE97022"
+					item: "gtceu:hp_steam_extractor"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -0.06559197043075216d
+			y: -10.086458333333319d
+		}
+		{
+			dependencies: ["4879433BBEEF8352"]
+			description: ["In the depths of the Nether you can find ore veins containing certus quartz native to hellish landscape. It can be used in some crafting recipe instead of one you farm in meteors."]
+			icon: "gtceu:certus_quartz_gem"
+			id: "7E322C0C7CE5B091"
+			shape: "hexagon"
+			size: 0.7d
+			tasks: [
+				{
+					id: "53D6CF29C5CC2C9A"
+					item: "gtceu:raw_certus_quartz"
+					type: "item"
+				}
+				{
+					id: "4F9072AEF24597BF"
+					item: "gtceu:certus_quartz_gem"
+					type: "item"
+				}
+			]
+			title: "Hellish Replacement"
+			x: 7.30170068027212d
+			y: -10.237159863945543d
+		}
+		{
+			dependencies: ["69DB58E1CD20ED2B"]
+			description: [
+				"By charging normal compass you can seek for fallen meteors. "
+				""
+				"Inside one of them you will find presses and certus quartz to start making components for your first digital storage system in the future."
+				""
+				"Press 'G' on Certus Quarts Cluster to read important info about the buddings."
+				""
+				"{@pagebreak}"
+				"If compass just spinning that means there no meteros in close proximity. You should go and look in other places in the world."
+			]
+			icon: "ae2:sky_stone_block"
+			id: "4879433BBEEF8352"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "19ED3647BB91E7C8"
+					item: "ae2:charger"
+					type: "item"
+				}
+				{
+					id: "051424CB82D92F48"
+					item: "ae2:meteorite_compass"
+					type: "item"
+				}
+				{
+					id: "33EDB4874960F550"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "1F189006AD4FE158"
+					item: "ae2:quartz_cluster"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Celestial Objects"
+			x: 6.480952380952369d
+			y: -10.189625850340125d
+		}
+		{
+			dependencies: ["4879433BBEEF8352"]
+			description: ["To make components and blocks of your future digital storage you need processors. Inscriber is ultimate way to craft them."]
+			icon: "ae2:inscriber"
+			id: "4A8233ADB6406DA9"
+			rewards: [
+				{
+					count: 3
+					id: "691BF866CD14A702"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "47D5A77B463D0ABD"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1A30DFDDE0B615A1"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3B43AE49CABA5141"
+					item: "ae2:inscriber"
+					type: "item"
+				}
+				{
+					id: "0AA69E31F8CCE46A"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					id: "664C4D46FEDD5789"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					id: "6CEBE4F7B9183079"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+			]
+			x: 6.473129251700691d
+			y: -11.551445578231256d
+		}
+		{
+			dependencies: ["4A8233ADB6406DA9"]
+			description: ["Presses can be coppied with iron block and coresponding press."]
+			icon: "minecraft:iron_block"
+			id: "2F3E8A2C8A46E941"
+			size: 0.5d
+			tasks: [{
+				id: "07F74B626CCB2A6A"
+				title: "Press Recreation"
+				type: "checkmark"
+			}]
+			x: 6.473129251700691d
+			y: -12.208588435374118d
+		}
+		{
+			dependencies: [
+				"4879433BBEEF8352"
+				"2185592369B7D5FC"
+			]
+			description: ["Fluix crystals are essential in the creation of most of AE2 blocks and components."]
+			id: "76422C026A6749CA"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "1BD37126F7CBFA84"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			x: 4.200340136054457d
+			y: -10.141241496598631d
+		}
+		{
+			dependencies: ["540D62BE372AE7D1"]
+			description: ["Generate energy natively for Applied Energistic network and &oonly&r for it."]
+			id: "09BD3CED744A51DB"
+			shape: "diamond"
+			size: 0.65d
+			tasks: [{
+				id: "462BC67A712946FE"
+				item: "ae2:vibration_chamber"
+				type: "item"
+			}]
+			x: 3.5250000000000004d
+			y: -12.675d
+		}
+		{
+			dependencies: ["76422C026A6749CA"]
+			description: ["Will boost grow of crystal like blocks or plants adjusted to it. Power it with AE energy or use wooden crank."]
+			icon: "ae2:growth_accelerator"
+			id: "4C18C52168A5F91D"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1B3C573B8080D192"
+					item: "ae2:growth_accelerator"
+					type: "item"
+				}
+				{
+					id: "6A16C7FE47F7A93D"
+					item: "ae2:crank"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 4.992176870748317d
+			y: -9.589540816326497d
+		}
+		{
+			dependencies: [
+				"76422C026A6749CA"
+				"4A8233ADB6406DA9"
+				"5361A9865C6547F4"
+			]
+			description: [
+				"Too convert any form of energy for your main digital storage network you need Energy Acceptor. Connect it to your power by any means. "
+				""
+				"You then can use Fluix Cables to transfer energy between machines in the network. "
+				""
+				"{@pagebreak}"
+				"Digital storage use Storage Cells with various properties: Bytes and Types."
+				""
+				"&oTypes&r: means how many different items can cell hold."
+				""
+				"&oBytes&r: show how many items cell can hold. 1 item = 1 bit, so for a byte you need 8 items."
+				""
+				"Put them in ME Drive and connect terminal to it with fluix cables. Now you have simple way to store your items in one block!"
+				""
+				"With addition of crafting terminal you now can create things directly from ME system."
+				""
+				"&lFollow 'Storage Solutions' tab next.&r"
+			]
+			icon: "ae2:drive"
+			id: "540D62BE372AE7D1"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Who needs item sorting?"
+			tasks: [
+				{
+					id: "6252E3E7118B4D0D"
+					item: "ae2:energy_acceptor"
+					type: "item"
+				}
+				{
+					id: "07BF7D74DD8A3B9B"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					id: "074050C53154702C"
+					item: {
+						Count: 1
+						id: "ae2:item_storage_cell_1k"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "473F8D6510E53CA6"
+					item: "ae2:terminal"
+					type: "item"
+				}
+				{
+					id: "7229AFD712C4987A"
+					item: "ae2:crafting_terminal"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "09C8561C6B735270"
+					item: "ae2:fluix_glass_cable"
+					type: "item"
+				}
+			]
+			title: "Digital Storage"
+			x: 4.200340136054457d
+			y: -11.54124149659863d
+		}
+		{
+			dependencies: ["540D62BE372AE7D1"]
+			description: ["Passively generates very small amount of energy for little AE network."]
+			id: "51AF8A3A73F7EBF5"
+			shape: "diamond"
+			size: 0.8d
+			tasks: [{
+				id: "7ECB7CE9AF1AB3FE"
+				item: "ae2:crystal_resonance_generator"
+				type: "item"
+			}]
+			x: 2.6d
+			y: -11.825000000000001d
+		}
+		{
+			can_repeat: true
+			dependencies: ["4879433BBEEF8352"]
+			description: ["Useful information about your digital storage network. Consult for detailed explanations or if you need specific details."]
+			icon: "ae2:guide"
+			id: "0B1366F7C28F5686"
+			rewards: [{
+				id: "3F2384BDE05D9949"
+				item: "ae2:guide"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7E7F4DF2226F2C3C"
+				type: "checkmark"
+			}]
+			title: "Energistic Learning"
+			x: 6.469727891156461d
+			y: -9.179251700680272d
 		}
 	]
 	title: "Steel Glaze"

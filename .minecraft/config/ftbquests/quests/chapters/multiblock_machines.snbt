@@ -21,17 +21,13 @@
 			x: 2.2452380952381006d
 			y: -7.6476190476190595d
 		}
-		{
-			id: "18DD51A49170635C"
-			linked_quest: "11CAA0BF384301E3"
-			shape: "octagon"
-			x: 1.5d
-			y: -10.0d
-		}
 	]
 	quests: [
 		{
-			dependencies: ["7A0C939E0FE540EC"]
+			dependencies: [
+				"11CAA0BF384301E3"
+				"5361A9865C6547F4"
+			]
 			description: [
 				"Some complex machinery require you to build a structure from multiple blocks which are present here."
 				""
@@ -48,9 +44,11 @@
 				""
 				"{@pagebreak}"
 				"You can always check JEI to see what block you need to click with Engineer's Hammer for activation. Every quest have completed machine showed in it."
+				""
+				"&lContinue in \"Fancy Engineering\" tabs.&r"
 			]
 			id: "0729C937DEFF1E0B"
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.5d
 			tasks: [
 				{
@@ -388,10 +386,7 @@
 			y: -6.5d
 		}
 		{
-			dependencies: [
-				"0729C937DEFF1E0B"
-				"60252A3A1D935245"
-			]
+			dependencies: ["0729C937DEFF1E0B"]
 			description: ["Fills things with liquids or procces them using molds!"]
 			icon: "immersiveengineering:bottling_machine"
 			id: "1DED6CBFB9327179"
@@ -441,10 +436,7 @@
 			y: -7.5d
 		}
 		{
-			dependencies: [
-				"0729C937DEFF1E0B"
-				"60252A3A1D935245"
-			]
+			dependencies: ["0729C937DEFF1E0B"]
 			description: ["Press that use FE energy to procces things. But to work with anything you need different molds!"]
 			icon: "immersiveengineering:metal_press"
 			id: "62EEE8CB1320336E"
@@ -706,7 +698,10 @@
 			y: -6.5d
 		}
 		{
-			dependencies: ["11CAA0BF384301E3"]
+			dependencies: [
+				"1DED6CBFB9327179"
+				"62EEE8CB1320336E"
+			]
 			description: ["Molds to use in metal press. Not only for plates, but for other things: gears, rods, wires and even to pack items!"]
 			icon: "immersiveengineering:mold_gear"
 			id: "60252A3A1D935245"
@@ -727,10 +722,7 @@
 			y: -9.935544217687088d
 		}
 		{
-			dependencies: [
-				"11CAA0BF384301E3"
-				"067427129EC1D197"
-			]
+			dependencies: ["067427129EC1D197"]
 			description: [
 				"Electrodes you create using presses unfortunately gets damaged in the process."
 				""
@@ -1514,7 +1506,7 @@
 		{
 			dependencies: [
 				"7B2C8205EC91FAA1"
-				"1DED6CBFB9327179"
+				"60252A3A1D935245"
 			]
 			dependency_requirement: "one_completed"
 			description: [

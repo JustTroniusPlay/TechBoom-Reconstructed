@@ -379,19 +379,6 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
-// kubejsstudio custom: thermal:machines/furnace/furnace_rotten_flesh_to_leather
-ServerEvents.highPriorityData(event => {
-    event.addJson(
-      'thermal:recipes/machines/furnace/furnace_rotten_flesh_to_leather',
-      {
-        "type": "thermal:furnace",
-        "ingredient": {"item":"minecraft:rotten_flesh","count":4},
-        "result": {"item":"minecraft:leather","count":6},
-        "experience": 0.3,
-        "energy_mod": 2
-      }
-    )
-})
 // kubejsstudio custom: tconstruct:smeltery/casting/scorched/brick_composite
 ServerEvents.highPriorityData(event => {
     event.addJson(

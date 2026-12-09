@@ -323,7 +323,9 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"You have different options to transfer liquids around with various benefits and drawbacks. "
+				"You have different options to transfer liquids around with various benefits and drawbacks."
+				""
+				"Just keep in mind that some pumps can still work with different unrelated pipes! "
 				""
 				"{@pagebreak}"
 				"&lCopper Fluid Pipes&r are simpliest to make, but by themselves they can't extract any fluids and will not get any fluid throught them without &lMechanical Pump&r."

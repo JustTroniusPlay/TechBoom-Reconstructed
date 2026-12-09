@@ -6,14 +6,24 @@
 	icon: "gtceu:lv_steam_turbine"
 	id: "6DF9E5421743A3EC"
 	order_index: 0
-	quest_links: [{
-		id: "7AA4342B1CC816C1"
-		linked_quest: "1C59476B07336B42"
-		shape: "gear"
-		size: 1.5d
-		x: 2.5d
-		y: -0.5d
-	}]
+	quest_links: [
+		{
+			id: "7AA4342B1CC816C1"
+			linked_quest: "1C59476B07336B42"
+			shape: "gear"
+			size: 1.5d
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			id: "7084B51B3AD4EA62"
+			linked_quest: "5169668687940129"
+			shape: "gear"
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["1C59476B07336B42"]

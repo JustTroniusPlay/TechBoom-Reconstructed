@@ -6,24 +6,14 @@
 	icon: "thermal:energy_duct"
 	id: "153E7C5D5F57897F"
 	order_index: 4
-	quest_links: [
-		{
-			id: "13DF990FC49D788F"
-			linked_quest: "69DB58E1CD20ED2B"
-			shape: "pentagon"
-			size: 1.5d
-			x: 1.0d
-			y: -0.5d
-		}
-		{
-			id: "792420F3FC228E88"
-			linked_quest: "799F7F64000A3084"
-			shape: "rsquare"
-			size: 0.7d
-			x: -1.4d
-			y: 2.8d
-		}
-	]
+	quest_links: [{
+		id: "13DF990FC49D788F"
+		linked_quest: "69DB58E1CD20ED2B"
+		shape: "pentagon"
+		size: 1.5d
+		x: 1.0d
+		y: -0.5d
+	}]
 	quests: [
 		{
 			dependencies: ["4CCBE98B5628C77A"]
@@ -504,7 +494,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["799F7F64000A3084"]
 			description: ["Will store energy for ME network."]
 			id: "4ED512F235419F02"
 			tasks: [{
@@ -720,7 +709,11 @@
 		}
 		{
 			dependencies: ["3E885ACD84B8FF4F"]
-			description: ["Limits energy flow for Fluxducts."]
+			description: [
+				"Limits energy flow for Fluxducts."
+				""
+				"Can be used to attach ducts to machines that they can't connect for some reason."
+			]
 			id: "0B4F441261E26A73"
 			shape: "diamond"
 			size: 0.8d

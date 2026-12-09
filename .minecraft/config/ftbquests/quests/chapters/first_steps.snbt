@@ -803,9 +803,9 @@
 		{
 			dependencies: ["5A9CA3D8F3E0A95C"]
 			description: [
-				"You can dry Rotten Flesh using your Furnace. Simple but effective way to make something out of it."
+				"You can dry Rotten Flesh using Salt found in the world. "
 				""
-				"if you find some &oSalt&r it can be used to convert 2 at a time!"
+				"Additionally with some water and machines processing you can get even more!"
 			]
 			icon: "minecraft:rotten_flesh"
 			id: "306F6137CCDFF3C1"
@@ -3452,6 +3452,18 @@
 			title: "Casting and Smelting"
 			x: -2.0d
 			y: -7.0d
+		}
+		{
+			dependencies: ["330180412AC025EA"]
+			id: "08772C8BA5BE9DB8"
+			shape: "diamond"
+			tasks: [{
+				id: "322C360866FB990B"
+				item: "torchmaster:dreadlamp"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -12.0d
 		}
 	]
 	title: "Age of Beginning"

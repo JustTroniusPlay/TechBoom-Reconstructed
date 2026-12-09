@@ -1,6 +1,6 @@
 ServerEvents.recipes(event => {
 
-    tinker_rec_ids = [
+    let tinker_rec_ids = [
         "gm_construct:smeltery/casting/metal/malachite/block",
         "tconstruct:common/materials/cobalt_ingot_blasting",
         "tconstruct:smeltery/casts/gold/wires",

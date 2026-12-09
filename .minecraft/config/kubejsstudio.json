@@ -3,7 +3,7 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 5,
+  "tab": 0,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 104,
   "recipesBrowserW": 280,
-  "previewH": 110,
+  "previewH": 101,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "thermal:drill_head",
-  "recipesSearch": "",
+  "recipesSelected": "warium_ponder_jei:alloy_furnace/advanced_alloy_ingot",
+  "recipesSearch": "warium_ponder_jei:alloy_furnace/advanced_alloy_ingot",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -60,20 +60,23 @@
   "createRegistry": "item",
   "createSelected": "",
   "createSearch": "",
-  "filesOpen": [],
-  "recentPicks": [
-    "item gtceu:steel_buzz_saw_blade",
-    "item create:mechanical_arm",
-    "item minecraft:piston",
-    "item thermal:machine_frame",
-    "item thermal:rf_coil",
-    "item minecraft:anvil",
-    "item #forge:ingots/steel",
-    "item #forge:nuggets",
-    "item #forge:nuggets/iron",
-    "item #forge:rods/iron",
-    "item gtceu:bronze_gearbox",
-    "item ae2:crank"
+  "filesOpen": [
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio\\recipes.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\forestry\\thermionic_fabricator\\machine_frame_fabr.js"
   ],
-  "filesActive": -1
+  "recentPicks": [
+    "item #forge:glass",
+    "item #forge:glass_panes",
+    "item minecraft:glowstone",
+    "item #forge:dusts/glowstone",
+    "item thermal:machine_frame",
+    "item create:sturdy_sheet",
+    "item gtceu:wrought_iron_ingot",
+    "item gtceu:bronze_gearbox",
+    "item create:precision_mechanism",
+    "item thermal:signalum_gear",
+    "item #forge:ingots/osmium",
+    "item mekanism:ingot_osmium"
+  ],
+  "filesActive": 1
 }

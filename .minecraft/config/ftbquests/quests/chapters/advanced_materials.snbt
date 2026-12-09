@@ -24,7 +24,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["25B2030958956699"]
+			dependencies: ["4AD162D4214DFACB"]
 			description: [
 				"&lUnfortunately Mekanism quest line is not finished in current patch&r. "
 				""

@@ -970,8 +970,8 @@
 		}
 		{
 			dependencies: [
-				"799F7F64000A3084"
 				"0852CB10008D7CDB"
+				"540D62BE372AE7D1"
 			]
 			description: ["Attachment for Energy Acceptor. With it you now can power your ME system with rotational power."]
 			id: "5B16DA7287A8ABFE"
