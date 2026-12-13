@@ -3,11 +3,11 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 0,
+  "tab": 5,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
-  "previewCollapsed": false,
+  "previewCollapsed": true,
   "filesFavoritesCollapsed": false,
   "pickerInventoryCollapsed": false,
   "pickerRecentCollapsed": false,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "mekanism:metallurgic_infusing/alloy/infused",
-  "recipesSearch": "mekanism:metallurgic_infusing/alloy/infused",
+  "recipesSelected": "thermal:machine_centrifuge",
+  "recipesSearch": "thermal:machine_centrifuge",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,22 +61,22 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio\\recipes.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\forestry\\thermionic_fabricator\\machine_frame_fabr.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\machines_recipes\\thermal\\induction_smelter.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\machines_recipes\\thermal\\pyrolyzer.js"
   ],
   "recentPicks": [
-    "item #forge:glass",
-    "item #forge:glass_panes",
-    "item minecraft:glowstone",
-    "item #forge:dusts/glowstone",
+    "item thermal:machine_smelter",
+    "item thermal:cured_rubber",
+    "item thermal:redstone_servo",
+    "item immersiveengineering:furnace_heater",
+    "item #thermal:glass/hardened",
     "item thermal:machine_frame",
-    "item create:sturdy_sheet",
-    "item gtceu:wrought_iron_ingot",
-    "item gtceu:bronze_gearbox",
-    "item create:precision_mechanism",
-    "item thermal:signalum_gear",
-    "item #forge:ingots/osmium",
-    "item mekanism:ingot_osmium"
+    "item thermal:rf_coil",
+    "item #forge:gears/invar",
+    "item thermal:invar_gear",
+    "item #railcraft:strengthened_glass",
+    "item forestry:smelter",
+    "item #forge:dusts/saltpeter"
   ],
   "filesActive": 1
 }

@@ -1,4 +1,5 @@
 {
+	autofocus_id: "2798CCE5B1DE21DA"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "redstone_flux"
@@ -21,33 +22,34 @@
 		{
 			id: "28C7B746F4C22299"
 			linked_quest: "757887491266FA38"
+			shape: "octagon"
 			size: 0.7d
-			x: 3.1857142857142846d
-			y: 4.988010204081644d
+			x: -3.490136054421747d
+			y: -1.158248299319709d
 		}
 		{
 			id: "164196E53947B6E2"
 			linked_quest: "382680D8EC3065F3"
 			shape: "hexagon"
 			size: 0.85d
-			x: 0.5102040816326507d
-			y: -3.6632653061224474d
+			x: -1.9503401360544075d
+			y: -4.9464285714285126d
 		}
 		{
 			id: "62D4B7186FC8809D"
 			linked_quest: "4DE3A5EB02DCDC59"
 			shape: "octagon"
 			size: 0.7d
-			x: 4.99285714285714d
-			y: 1.3689625850340121d
+			x: 0.28809523809523796d
+			y: 1.1144557823129517d
 		}
 		{
 			id: "3699CE0C026189E1"
 			linked_quest: "5169668687940129"
 			shape: "gear"
 			size: 1.5d
-			x: -4.5d
-			y: -3.0d
+			x: 2.7544217687074877d
+			y: -11.195663265306091d
 		}
 	]
 	quests: [
@@ -65,13 +67,13 @@
 				item: "thermal:machine_pulverizer"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -2.8d
+			x: -1.4183673469387728d
+			y: -4.304846938775476d
 		}
 		{
 			dependencies: [
 				"43943D53B8603D29"
-				"3155C182FC72865E"
+				"1553365BB32E7666"
 			]
 			id: "0D808399A2E281BC"
 			shape: "diamond"
@@ -80,20 +82,24 @@
 				item: "thermal:upgrade_augment_2"
 				type: "item"
 			}]
-			x: -2.5d
-			y: -1.5d
+			x: 6.746258503401371d
+			y: -6.020153061224455d
 		}
 		{
-			dependencies: ["0D808399A2E281BC"]
+			dependencies: [
+				"0D808399A2E281BC"
+				"21F9764D362E05BD"
+			]
 			id: "4AD162D4214DFACB"
 			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				id: "462CF174CED05F6C"
 				item: "thermal:upgrade_augment_3"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -1.5d
+			x: 2.7829931972789197d
+			y: -9.85280612244894d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -104,26 +110,28 @@
 			]
 			id: "3155C182FC72865E"
 			shape: "rsquare"
+			size: 1.5d
 			tasks: [{
 				id: "741F7FE453646B65"
 				item: "thermal:machine_smelter"
 				type: "item"
 			}]
-			x: -1.703571428571422d
-			y: -0.8619472789115576d
+			x: 2.642517006802734d
+			y: -3.468792517006783d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
 			description: ["Machine to procces fluids into different things."]
 			icon: "thermal:machine_refinery"
 			id: "0324FC7EAE1601BA"
+			shape: "diamond"
 			tasks: [{
 				id: "7A41E04A88A84541"
 				item: "thermal:machine_refinery"
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.5d
+			x: 0.28809523809523796d
+			y: -0.7473639455782077d
 		}
 		{
 			dependencies: ["0AF793828ADDBE71"]
@@ -149,8 +157,8 @@
 				}
 			]
 			title: "Oil in the soil"
-			x: 2.5d
-			y: 3.0d
+			x: -0.6047619047619008d
+			y: -1.1759353741496312d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -160,26 +168,28 @@
 				"Its main use case can be getting oil from blocks."
 			]
 			id: "0AF793828ADDBE71"
+			shape: "diamond"
 			tasks: [{
 				id: "53B60082ECC3713D"
 				item: "thermal:machine_centrifuge"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 1.5d
+			x: 0.25238095238093905d
+			y: -1.6759353741496383d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
 			description: ["FE powered furnace and thats about it."]
 			id: "5B9B2FD0295FF131"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [{
 				id: "12026B543DBAE1EF"
 				item: "thermal:machine_furnace"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -4.0d
+			x: -0.9183673469387728d
+			y: -4.804846938775476d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -191,8 +201,8 @@
 				item: "thermal:machine_sawmill"
 				type: "item"
 			}]
-			x: 0.5d
-			y: -1.7999999999999998d
+			x: -0.9183673469387728d
+			y: -3.8048469387754764d
 		}
 		{
 			dependencies: [
@@ -212,8 +222,8 @@
 				item: "thermal:crude_oil_bucket"
 				type: "item"
 			}]
-			x: 3.15d
-			y: 4.2d
+			x: -2.469727891156438d
+			y: -1.1786564625850176d
 		}
 		{
 			dependencies: [
@@ -224,7 +234,7 @@
 			icon: "thermal:refined_fuel_bucket"
 			id: "46DF54F9A3A6645F"
 			shape: "hexagon"
-			size: 1.2d
+			size: 1.5d
 			tasks: [
 				{
 					id: "7DACF52D38C903C4"
@@ -242,9 +252,9 @@
 					type: "item"
 				}
 			]
-			title: "Refined Oil"
-			x: 3.988095238095241d
-			y: 3.049914965986396d
+			title: "Refined Fuel"
+			x: -1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -289,8 +299,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: -2.3d
+			x: 0.7551020408163325d
+			y: -3.784438775510182d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -308,8 +318,8 @@
 				type: "item"
 			}]
 			title: "Extracting juices"
-			x: 4.440136054421785d
-			y: -0.9269557823129162d
+			x: 3.9051020408163595d
+			y: -2.5735544217686908d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -339,8 +349,8 @@
 					type: "item"
 				}
 			]
-			x: 3.940136054421785d
-			y: -0.4269557823129162d
+			x: 0.7551020408163325d
+			y: -4.784438775510182d
 		}
 		{
 			dependencies: ["420669759AE11743"]
@@ -362,8 +372,8 @@
 				}
 			]
 			title: "Enriched Coke Coal"
-			x: 0.75d
-			y: 3.0d
+			x: -1.5d
+			y: -2.25d
 		}
 		{
 			dependencies: ["5B9B2FD0295FF131"]
@@ -385,11 +395,12 @@
 				}
 			]
 			title: "Another Leather Recipe"
-			x: 2.5d
-			y: -5.0d
+			x: -0.9183673469387728d
+			y: -5.804846938775476d
 		}
 		{
 			dependencies: ["3155C182FC72865E"]
+			description: ["Blast resistant and harder to break."]
 			id: "1553365BB32E7666"
 			shape: "hexagon"
 			size: 1.2d
@@ -398,11 +409,11 @@
 				item: "thermal:obsidian_glass"
 				type: "item"
 			}]
-			x: -1.7000000000000002d
-			y: 3.3000000000000007d
+			x: 4.2d
+			y: -6.0d
 		}
 		{
-			dependencies: ["2798CCE5B1DE21DA"]
+			dependencies: ["4F3810AFE024D92E"]
 			description: ["Can apply liquids to different items or just fill fluid containers."]
 			id: "2B05CC4B1B1A5914"
 			shape: "diamond"
@@ -411,14 +422,11 @@
 				item: "thermal:machine_bottler"
 				type: "item"
 			}]
-			x: 3.940136054421785d
-			y: -1.4269557823129162d
+			x: 3.896598639455796d
+			y: -3.5228741496598417d
 		}
 		{
-			dependencies: [
-				"52563AE115ACBF51"
-				"1553365BB32E7666"
-			]
+			dependencies: ["21F9764D362E05BD"]
 			description: ["Grow various gem dusts back into crystals."]
 			icon: "thermal:machine_crystallizer"
 			id: "3751A61EDD08EF41"
@@ -429,15 +437,15 @@
 				item: "thermal:machine_crystallizer"
 				type: "item"
 			}]
-			x: -4.7642857142857125d
-			y: 3.2761054421768847d
+			x: 1.244217687074837d
+			y: -8.714030612244876d
 		}
 		{
 			dependencies: ["3155C182FC72865E"]
 			description: ["Made in Induction Smeltery, this weird alloys give more possibilities."]
 			id: "52563AE115ACBF51"
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.2d
 			tasks: [
 				{
 					id: "1BF835186BF38E32"
@@ -459,37 +467,49 @@
 				}
 			]
 			title: "Charged Alloys"
-			x: -3.0d
-			y: 0.75d
+			x: 1.2d
+			y: -6.0d
 		}
 		{
 			dependencies: [
 				"1553365BB32E7666"
 				"52563AE115ACBF51"
 			]
+			description: [
+				"Special glass with various effects."
+				""
+				"- Signalum will emit redstone. "
+				""
+				"- Lumium glows in the dark."
+				""
+				"- Enderium prevents teleportation of entities that stand on it."
+			]
 			id: "21F9764D362E05BD"
 			shape: "hexagon"
-			size: 0.7d
+			size: 1.0d
 			tasks: [
 				{
 					id: "2940ACD23DC02DBE"
 					item: "thermal:signalum_glass"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "0F8A4C235DFC1FE1"
 					item: "thermal:lumium_glass"
+					optional_task: true
 					type: "item"
 				}
 				{
 					id: "6B9ED47752F5EDA2"
 					item: "thermal:enderium_glass"
+					optional_task: true
 					type: "item"
 				}
 			]
 			title: "Infused glass"
-			x: -2.357142857142861d
-			y: 2.046513605442186d
+			x: 2.7547619047619105d
+			y: -7.30586734693874d
 		}
 		{
 			dependencies: ["1553365BB32E7666"]
@@ -501,8 +521,8 @@
 				item: "systeams:boiler_pipe"
 				type: "item"
 			}]
-			x: -1.7059523809523824d
-			y: 4.704676870748308d
+			x: 4.203401360544227d
+			y: -4.820153061224467d
 		}
 		{
 			dependencies: [
@@ -518,83 +538,66 @@
 				item: "thermal:dynamo_numismatic"
 				type: "item"
 			}]
-			x: 1.282993197278934d
-			y: -3.0840986394557746d
-		}
-		{
-			dependencies: ["3751A61EDD08EF41"]
-			description: ["You can grow certus quarts and fluix crystals inside Crystalizer with full tank of water and charged crystals. It is more convinient and efficent way."]
-			id: "73593A2A2EF304AC"
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "2830AA48A04F1399"
-					item: "ae2:certus_quartz_crystal"
-					type: "item"
-				}
-				{
-					id: "135FB52F4A849E31"
-					item: "ae2:fluix_crystal"
-					type: "item"
-				}
-			]
-			title: "Crystalization"
-			x: -4.76428571428572d
-			y: 4.311819727891155d
+			x: 0.29455782312926715d
+			y: -4.303571428571381d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
 			description: ["Automatic crafting table."]
 			id: "1A6E6CC618DD8F57"
 			shape: "diamond"
-			size: 1.2d
+			size: 1.0d
 			tasks: [{
 				id: "56253D279396132E"
 				item: "thermal:machine_crafter"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -2.3d
+			x: 1.2551020408163325d
+			y: -4.284438775510182d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
 			description: ["Autimomatic potion crafter."]
 			id: "6C266F8B01ED6B4D"
+			shape: "diamond"
 			tasks: [{
 				id: "539A4920B4C741D2"
 				item: "thermal:machine_brewer"
 				type: "item"
 			}]
-			x: 3.0d
-			y: -4.0d
+			x: 5.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["1553365BB32E7666"]
+			dependencies: ["21F9764D362E05BD"]
 			id: "602A267ADD5E2093"
+			shape: "diamond"
 			size: 0.7d
 			tasks: [{
 				id: "5503F2682E501C40"
 				item: "thermal:dynamo_fuel_augment"
 				type: "item"
 			}]
-			x: -1.05d
-			y: 4.2d
+			x: 3.5d
+			y: -5.6d
 		}
 		{
-			dependencies: ["1553365BB32E7666"]
+			dependencies: ["21F9764D362E05BD"]
 			id: "43BC77D07FAEA8E0"
+			shape: "diamond"
 			size: 0.7d
 			tasks: [{
 				id: "4631EB67D242CA9F"
 				item: "thermal:dynamo_output_augment"
 				type: "item"
 			}]
-			x: -3.15d
-			y: 2.8d
+			x: 3.15d
+			y: -5.95d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
 			id: "4E8AD6D8D54A1799"
+			shape: "diamond"
 			tasks: [
 				{
 					id: "657257912C9A0FEE"
@@ -608,20 +611,21 @@
 				}
 			]
 			title: "Machines Filters"
-			x: -3.0d
-			y: -0.5d
+			x: -0.06802721088434538d
+			y: -7.734438775510178d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
 			id: "4F14661A1C327A5F"
+			shape: "diamond"
 			size: 0.7d
 			tasks: [{
 				id: "76C57A66CDA3D730"
 				item: "thermal:machine_efficiency_augment"
 				type: "item"
 			}]
-			x: -3.15d
-			y: 2.1d
+			x: 1.2319727891156518d
+			y: -7.191581632653033d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -634,44 +638,47 @@
 				type: "item"
 			}]
 			title: "Speed Up"
-			x: 0.7d
-			y: 0.6999999999999998d
+			x: 5.192857142857143d
+			y: 0.009863945578247213d
 		}
 		{
-			dependencies: ["1553365BB32E7666"]
+			dependencies: ["21F9764D362E05BD"]
 			id: "2E055CE4D5C28A6E"
+			shape: "diamond"
 			size: 0.7d
 			tasks: [{
 				id: "2409CF7381073E29"
 				item: "thermal:potion_amplifier_augment"
 				type: "item"
 			}]
-			x: -2.4499999999999997d
-			y: 4.2d
+			x: 2.4499999999999997d
+			y: -5.95d
 		}
 		{
-			dependencies: ["1553365BB32E7666"]
+			dependencies: ["21F9764D362E05BD"]
 			id: "445381E8DA0B4AED"
+			shape: "diamond"
 			size: 0.7d
 			tasks: [{
 				id: "6F32051F1C5294F1"
 				item: "thermal:potion_duration_augment"
 				type: "item"
 			}]
-			x: -1.05d
-			y: 2.4499999999999997d
+			x: 2.1d
+			y: -5.6d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
 			id: "50C949669F5EA14D"
-			size: 0.7d
+			shape: "diamond"
+			size: 1.0d
 			tasks: [{
 				id: "67D85DAAF4455A14"
 				item: "thermal:machine_cycle_augment"
 				type: "item"
 			}]
-			x: -3.85d
-			y: 0.0d
+			x: -0.06802721088434538d
+			y: -6.734438775510178d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -683,8 +690,8 @@
 				item: "thermal:machine_output_augment"
 				type: "item"
 			}]
-			x: 1.0499999999999996d
-			y: 0.35d
+			x: 5.542857142857143d
+			y: -0.34013605442175243d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -696,8 +703,8 @@
 				item: "thermal:machine_catalyst_augment"
 				type: "item"
 			}]
-			x: 1.0499999999999996d
-			y: 1.0499999999999998d
+			x: 5.542857142857143d
+			y: 0.3598639455782473d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -709,8 +716,8 @@
 				item: "thermal:machine_null_augment"
 				type: "item"
 			}]
-			x: 1.4000000000000001d
-			y: 0.6999999999999998d
+			x: 5.892857142857143d
+			y: 0.009863945578247213d
 		}
 		{
 			dependencies: ["5361A9865C6547F4"]
@@ -744,23 +751,10 @@
 			y: -0.9024659863945388d
 		}
 		{
-			dependencies: [
-				"2798CCE5B1DE21DA"
-				"69DB58E1CD20ED2B"
-			]
-			id: "0B9322FD2037AEB3"
-			tasks: [{
-				id: "4644B9612C1340C7"
-				item: "rftoolspower:coalgenerator"
-				type: "item"
-			}]
-			x: 4.0d
-			y: -3.0d
-		}
-		{
 			dependencies: ["2B05CC4B1B1A5914"]
 			description: ["Tiny ball shaped fluid containers that can be throwned!"]
 			id: "0989D5668ECC1464"
+			shape: "diamond"
 			size: 0.5d
 			tasks: [{
 				id: "7FC163915B13B8CE"
@@ -771,8 +765,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.94047619047619d
-			y: -2.0929421768707357d
+			x: 3.8761904761904873d
+			y: -4.155527210884337d
 		}
 		{
 			dependencies: [
@@ -800,8 +794,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 0.5d
+			x: 0.29523809523809774d
+			y: 0.2454931972789396d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -813,27 +807,27 @@
 				item: "thermal:redprint"
 				type: "item"
 			}]
-			x: 2.0518707482993293d
-			y: 0.7012755102040771d
+			x: 5.569387755102056d
+			y: -0.9140306122448578d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
 			id: "6ECAD2E2ADF458D5"
 			shape: "diamond"
-			size: 0.6d
+			size: 1.0d
 			tasks: [{
 				id: "05E350D08BDFC7B8"
 				item: "thermal:lock"
 				type: "item"
 			}]
-			x: -4.5d
-			y: 0.5d
+			x: 0.4319727891156546d
+			y: -7.234438775510178d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
 			id: "7D2A3F6A10253029"
 			shape: "diamond"
-			size: 0.6d
+			size: 1.0d
 			tasks: [{
 				id: "3F833A82F318C872"
 				item: {
@@ -843,8 +837,8 @@
 				}
 				type: "item"
 			}]
-			x: -4.78673469387757d
-			y: 0.7710034013605593d
+			x: -0.5680272108843454d
+			y: -7.234438775510178d
 		}
 		{
 			dependencies: [
@@ -869,8 +863,8 @@
 					type: "item"
 				}
 			]
-			x: -1.7304421768707314d
-			y: -2.523299319727929d
+			x: 8.269557823129269d
+			y: -2.023299319727929d
 		}
 		{
 			dependencies: ["6E68DB6406FB4D3F"]
@@ -886,8 +880,8 @@
 				}
 				type: "item"
 			}]
-			x: -1.1938775510204067d
-			y: -3.0066326530612493d
+			x: 8.806122448979593d
+			y: -2.5066326530612493d
 		}
 		{
 			dependencies: ["6E68DB6406FB4D3F"]
@@ -920,8 +914,8 @@
 					type: "item"
 				}
 			]
-			x: -2.2959183673469425d
-			y: -3.0066326530612493d
+			x: 7.7040816326530575d
+			y: -2.5066326530612493d
 		}
 		{
 			dependencies: ["6E68DB6406FB4D3F"]
@@ -950,11 +944,12 @@
 				}
 			]
 			title: "Powered by Flux"
-			x: -1.724489795918366d
-			y: -3.965816326530639d
+			x: 8.275510204081634d
+			y: -3.465816326530639d
 		}
 		{
-			dependencies: ["1BB3AB8685428FB7"]
+			dependencies: ["2798CCE5B1DE21DA"]
+			description: ["Upgrades tools and Thermal related machinery."]
 			id: "43943D53B8603D29"
 			shape: "diamond"
 			tasks: [{
@@ -962,8 +957,8 @@
 				item: "thermal:upgrade_augment_1"
 				type: "item"
 			}]
-			x: -0.908163265306122d
-			y: -4.782142857142883d
+			x: 6.765306122448997d
+			y: -2.496343537414944d
 		}
 		{
 			dependencies: ["1BB3AB8685428FB7"]
@@ -982,8 +977,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: -4.720918367346965d
+			x: 9.250000000000014d
+			y: -4.514030612244859d
 		}
 		{
 			dependencies: ["56D8B89369ABF606"]
@@ -995,8 +990,57 @@
 				item: "thermal:tinker_bench"
 				type: "item"
 			}]
-			x: -1.7204081632652972d
-			y: -5.0d
+			x: 8.279591836734703d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6C266F8B01ED6B4D"]
+			description: ["Spreads potion effects around."]
+			id: "4D54D4EE4DBF13E0"
+			shape: "diamond"
+			tasks: [{
+				id: "49A598650EF66838"
+				item: "thermal:device_potion_diffuser"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6C266F8B01ED6B4D"]
+			id: "5E8C6076F2C33137"
+			progression_mode: "flexible"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "4FD3CE150526A9D4"
+				item: {
+					Count: 1
+					id: "thermal:potion_quiver"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6C266F8B01ED6B4D"]
+			id: "423F84ADDE1CC9ED"
+			progression_mode: "flexible"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "5718A24DF83ECC71"
+				item: {
+					Count: 1
+					id: "thermal:potion_infuser"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.0d
 		}
 	]
 	title: "Redstone Machinery"

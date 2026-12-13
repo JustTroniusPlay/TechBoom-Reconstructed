@@ -42,8 +42,8 @@
 			id: "18DD51A49170635C"
 			linked_quest: "11CAA0BF384301E3"
 			shape: "octagon"
-			x: 4.200217152290605d
-			y: 3.112914540816327d
+			x: 4.161224489795934d
+			y: 2.208035714285721d
 		}
 		{
 			id: "183BD844B51E68E0"
@@ -268,8 +268,11 @@
 			y: -1.0391156462584776d
 		}
 		{
-			dependencies: ["7A0C939E0FE540EC"]
-			description: ["Revolver cpable of shooting special projectiles for fun of the game!"]
+			dependencies: [
+				"7A0C939E0FE540EC"
+				"11CAA0BF384301E3"
+			]
+			description: ["Revolver capable of shooting special projectiles for fun of the game!"]
 			icon: {
 				Count: 1
 				ForgeCaps: {
@@ -346,11 +349,8 @@
 			y: 2.25d
 		}
 		{
-			dependencies: [
-				"11CAA0BF384301E3"
-				"721BB33A3E1675DB"
-			]
-			description: ["Simple and straightforward bullets for simple revolver."]
+			dependencies: ["721BB33A3E1675DB"]
+			description: ["Simple and straight forward bullets for simple revolver."]
 			icon: "immersiveengineering:empty_casing"
 			id: "287ACA017CA51588"
 			shape: "diamond"
@@ -963,19 +963,6 @@
 			y: -10.07576530612245d
 		}
 		{
-			dependencies: ["5361A9865C6547F4"]
-			description: ["Spreads potion effects around."]
-			id: "4D54D4EE4DBF13E0"
-			shape: "diamond"
-			tasks: [{
-				id: "49A598650EF66838"
-				item: "thermal:device_potion_diffuser"
-				type: "item"
-			}]
-			x: 3.0150745625398514d
-			y: -4.05416666666666d
-		}
-		{
 			dependencies: [
 				"5361A9865C6547F4"
 				"63DAC2C8EA115E22"
@@ -987,8 +974,8 @@
 				item: "thermal:device_xp_condenser"
 				type: "item"
 			}]
-			x: 2.5150745625398514d
-			y: -3.55416666666666d
+			x: 2.6d
+			y: -4.3999999999999995d
 		}
 		{
 			icon: {
@@ -1016,8 +1003,8 @@
 					type: "item"
 				}
 			]
-			x: 2.501577696508278d
-			y: -2.8654761904761727d
+			x: 2.604081632653076d
+			y: -3.715773809523797d
 		}
 		{
 			dependencies: ["5361A9865C6547F4"]
@@ -1035,44 +1022,8 @@
 				type: "item"
 			}]
 			title: "Stone farming"
-			x: 2.5150745625398514d
-			y: -4.55416666666666d
-		}
-		{
-			dependencies: ["4D54D4EE4DBF13E0"]
-			id: "5E8C6076F2C33137"
-			progression_mode: "flexible"
-			shape: "diamond"
-			size: 0.85d
-			tasks: [{
-				id: "4FD3CE150526A9D4"
-				item: {
-					Count: 1
-					id: "thermal:potion_quiver"
-					tag: { }
-				}
-				type: "item"
-			}]
-			x: 3.444434839365421d
-			y: -4.522619047619038d
-		}
-		{
-			dependencies: ["4D54D4EE4DBF13E0"]
-			id: "423F84ADDE1CC9ED"
-			progression_mode: "flexible"
-			shape: "diamond"
-			size: 0.85d
-			tasks: [{
-				id: "5718A24DF83ECC71"
-				item: {
-					Count: 1
-					id: "thermal:potion_infuser"
-					tag: { }
-				}
-				type: "item"
-			}]
-			x: 3.415863410793989d
-			y: -3.551190476190463d
+			x: 2.6d
+			y: -5.3999999999999995d
 		}
 		{
 			dependencies: ["5361A9865C6547F4"]
@@ -1087,8 +1038,8 @@
 				type: "item"
 			}]
 			title: "Latex"
-			x: 2.0150745625398514d
-			y: -4.05416666666666d
+			x: 2.1d
+			y: -4.8999999999999995d
 		}
 		{
 			dependencies: [
@@ -1137,8 +1088,8 @@
 				item: "torchmaster:feral_flare_lantern"
 				type: "item"
 			}]
-			x: 3.0272651724263895d
-			y: -5.1431547619047535d
+			x: 3.1d
+			y: -4.8999999999999995d
 		}
 		{
 			dependencies: [

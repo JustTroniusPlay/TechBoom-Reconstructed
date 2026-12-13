@@ -733,3 +733,183 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: thermal:augments/upgrade_augment_3
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/augments/upgrade_augment_3',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"upgrade_augments"}],
+        "key": {
+          "G": {"item":"thermal:enderium_glass"},
+          "I": {"tag":"forge:plates/enderium"},
+          "R": {"tag":"forge:gears/lumium"},
+          "X": {"item":"thermal:upgrade_augment_2"}
+        },
+        "pattern": ["IGI","RXR","IGI"],
+        "result": {"item":"thermal:upgrade_augment_3"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:augments/upgrade_augment_2
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/augments/upgrade_augment_2',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"upgrade_augments"}],
+        "key": {
+          "G": {"item":"thermal:obsidian_glass"},
+          "I": {"tag":"forge:plates/electrum"},
+          "R": {"tag":"forge:gears/signalum"},
+          "X": {"item":"thermal:upgrade_augment_1"}
+        },
+        "pattern": ["IGI","RXR","IGI"],
+        "result": {"item":"thermal:upgrade_augment_2"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:augments/upgrade_augment_1
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/augments/upgrade_augment_1',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"upgrade_augments"}],
+        "key": {
+          "G": {"tag":"techboom:electron_tubes_upgrade"},
+          "I": {"tag":"forge:plates/invar"},
+          "R": {"tag":"forge:dusts/cinnabar"},
+          "X": {"tag":"forge:gears/gold"}
+        },
+        "pattern": ["IGI","RXR","IGI"],
+        "result": {"item":"thermal:upgrade_augment_1"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:machines/smelter/smelter_alloy_enderium
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/machines/smelter/smelter_alloy_enderium',
+      {
+        "type": "thermal:smelter",
+        "result": [{"item":"thermal:enderium_ingot","count":2}],
+        "energy": 16000,
+        "ingredients": [
+          {
+            "value": [{"tag":"forge:ingots/lead"},{"tag":"forge:dusts/lead"}],
+            "count": 3
+          },
+          {"tag":"forge:ingots/platinum"},
+          {
+            "value": [
+              //{"tag":"forge:ender_pearls"},
+              {"tag":"forge:dusts/ender_pearl"}
+            ],
+            "count": 2
+          }
+        ]
+      }
+    )
+})
+// kubejsstudio custom: thermal:augments/potion_duration_augment
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/augments/potion_duration_augment',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"potion_augments"}],
+        "key": {
+          "G": {"tag":"forge:gears/lumium"},
+          "I": {"tag":"forge:ingots/copper"},
+          "X": {"item":"thermal:signalum_glass"}
+        },
+        "pattern": [" G ","IXI"," G "],
+        "result": {"item":"thermal:potion_duration_augment"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:augments/potion_amplifier_augment
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/augments/potion_amplifier_augment',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"potion_augments"}],
+        "key": {
+          "G": {"tag":"forge:gears/signalum"},
+          "I": {"tag":"forge:ingots/copper"},
+          "X": {"item":"thermal:lumium_glass"}
+        },
+        "pattern": [" G ","IXI"," G "],
+        "result": {"item":"thermal:potion_amplifier_augment"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:augments/dynamo_fuel_augment
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/augments/dynamo_fuel_augment',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"dynamo_augments"}],
+        "key": {
+          "G": {"tag":"forge:gears/lead"},
+          "L": {"tag":"forge:plates/lumium"},
+          "X": {"item":"thermal:enderium_glass"}
+        },
+        "pattern": [" G ","LXL"," G "],
+        "result": {"item":"thermal:dynamo_fuel_augment"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:augments/dynamo_output_augment
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/augments/dynamo_output_augment',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"dynamo_augments"}],
+        "key": {
+          "G": {"tag":"forge:gears/silver"},
+          "S": {"tag":"forge:plates/signalum"},
+          "X": {"item":"thermal:lumium_glass"}
+        },
+        "pattern": [" G ","SXS"," G "],
+        "result": {"item":"thermal:dynamo_output_augment"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:machines/smelter/smelter_glass_obsidian
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/machines/smelter/smelter_glass_obsidian',
+      {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {"item":"railcraft:crushed_obsidian","count":1},
+          {
+            "value": [{"tag":"forge:dusts/quartz"}],
+            "count": 1
+          },
+          {"tag":"railcraft:strengthened_glass","count":1}
+        ],
+        "result": [{"item":"thermal:obsidian_glass","count":2}],
+        "energy": 4800
+      }
+    )
+})
