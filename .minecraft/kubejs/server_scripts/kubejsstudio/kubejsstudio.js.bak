@@ -894,3 +894,22 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: thermal:machines/smelter/smelter_glass_obsidian
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/machines/smelter/smelter_glass_obsidian',
+      {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {"item":"railcraft:crushed_obsidian","count":1},
+          {
+            "value": [{"tag":"forge:dusts/quartz"}],
+            "count": 1
+          },
+          {"tag":"railcraft:strengthened_glass","count":1}
+        ],
+        "result": [{"item":"thermal:obsidian_glass","count":2}],
+        "energy": 4800
+      }
+    )
+})

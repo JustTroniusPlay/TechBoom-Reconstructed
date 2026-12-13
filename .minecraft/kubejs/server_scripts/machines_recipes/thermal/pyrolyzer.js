@@ -2,7 +2,7 @@ ServerEvents.recipes(event => {
 
     event.replaceInput({id: "thermal:machine_pyrolyzer"},
         "minecraft:nether_bricks",
-        "immersiveengineering:blastbrick"
+        "immersivetechnology:reinforced_coke_brick"
     )
    
     event.replaceInput({id: "thermal:machine_pyrolyzer"},

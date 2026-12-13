@@ -24,32 +24,32 @@
 			linked_quest: "757887491266FA38"
 			shape: "octagon"
 			size: 0.7d
-			x: -3.490136054421747d
-			y: -1.158248299319709d
+			x: 7.486734693877587d
+			y: -9.603826530612224d
 		}
 		{
 			id: "164196E53947B6E2"
 			linked_quest: "382680D8EC3065F3"
 			shape: "hexagon"
 			size: 0.85d
-			x: -1.9503401360544075d
-			y: -4.9464285714285126d
+			x: -0.8741496598639245d
+			y: -4.64872448979591d
 		}
 		{
 			id: "62D4B7186FC8809D"
 			linked_quest: "4DE3A5EB02DCDC59"
 			shape: "octagon"
 			size: 0.7d
-			x: 0.28809523809523796d
-			y: 1.1144557823129517d
+			x: 3.9717687074829726d
+			y: -8.004251700680243d
 		}
 		{
 			id: "3699CE0C026189E1"
 			linked_quest: "5169668687940129"
 			shape: "gear"
 			size: 1.5d
-			x: 2.7544217687074877d
-			y: -11.195663265306091d
+			x: 2.724829931972778d
+			y: -11.29056122448976d
 		}
 	]
 	quests: [
@@ -67,13 +67,13 @@
 				item: "thermal:machine_pulverizer"
 				type: "item"
 			}]
-			x: -1.4183673469387728d
-			y: -4.304846938775476d
+			x: -0.8680272108843781d
+			y: -3.423554421768671d
 		}
 		{
 			dependencies: [
 				"43943D53B8603D29"
-				"1553365BB32E7666"
+				"21F9764D362E05BD"
 			]
 			id: "0D808399A2E281BC"
 			shape: "diamond"
@@ -82,14 +82,11 @@
 				item: "thermal:upgrade_augment_2"
 				type: "item"
 			}]
-			x: 6.746258503401371d
-			y: -6.020153061224455d
+			x: 2.7044217687074905d
+			y: -9.0864795918367d
 		}
 		{
-			dependencies: [
-				"0D808399A2E281BC"
-				"21F9764D362E05BD"
-			]
+			dependencies: ["0D808399A2E281BC"]
 			id: "4AD162D4214DFACB"
 			shape: "diamond"
 			size: 1.2d
@@ -98,8 +95,8 @@
 				item: "thermal:upgrade_augment_3"
 				type: "item"
 			}]
-			x: 2.7829931972789197d
-			y: -9.85280612244894d
+			x: 2.724829931972778d
+			y: -10.045663265306082d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -120,7 +117,7 @@
 			y: -3.468792517006783d
 		}
 		{
-			dependencies: ["2798CCE5B1DE21DA"]
+			dependencies: ["1553365BB32E7666"]
 			description: ["Machine to procces fluids into different things."]
 			icon: "thermal:machine_refinery"
 			id: "0324FC7EAE1601BA"
@@ -130,8 +127,8 @@
 				item: "thermal:machine_refinery"
 				type: "item"
 			}]
-			x: 0.28809523809523796d
-			y: -0.7473639455782077d
+			x: 6.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["0AF793828ADDBE71"]
@@ -157,8 +154,8 @@
 				}
 			]
 			title: "Oil in the soil"
-			x: -0.6047619047619008d
-			y: -1.1759353741496312d
+			x: 7.486734693877594d
+			y: -7.032397959183648d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -167,6 +164,7 @@
 				""
 				"Its main use case can be getting oil from blocks."
 			]
+			hide_dependent_lines: true
 			id: "0AF793828ADDBE71"
 			shape: "diamond"
 			tasks: [{
@@ -174,8 +172,8 @@
 				item: "thermal:machine_centrifuge"
 				type: "item"
 			}]
-			x: 0.25238095238093905d
-			y: -1.6759353741496383d
+			x: 0.13775510204079922d
+			y: -2.4130102040816084d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -188,8 +186,8 @@
 				item: "thermal:machine_furnace"
 				type: "item"
 			}]
-			x: -0.9183673469387728d
-			y: -4.804846938775476d
+			x: -0.36802721088437806d
+			y: -3.923554421768671d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -201,8 +199,8 @@
 				item: "thermal:machine_sawmill"
 				type: "item"
 			}]
-			x: -0.9183673469387728d
-			y: -3.8048469387754764d
+			x: -0.36802721088437806d
+			y: -2.923554421768671d
 		}
 		{
 			dependencies: [
@@ -222,8 +220,8 @@
 				item: "thermal:crude_oil_bucket"
 				type: "item"
 			}]
-			x: -2.469727891156438d
-			y: -1.1786564625850176d
+			x: 7.486734693877594d
+			y: -8.775255102040788d
 		}
 		{
 			dependencies: [
@@ -253,8 +251,8 @@
 				}
 			]
 			title: "Refined Fuel"
-			x: -1.5d
-			y: 0.0d
+			x: 6.0210884353741605d
+			y: -8.763010204081617d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -299,8 +297,8 @@
 					type: "item"
 				}
 			]
-			x: 0.7551020408163325d
-			y: -3.784438775510182d
+			x: 0.5707482993196891d
+			y: -2.935119047619011d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -318,8 +316,8 @@
 				type: "item"
 			}]
 			title: "Extracting juices"
-			x: 3.9051020408163595d
-			y: -2.5735544217686908d
+			x: 4.028911564625872d
+			y: -2.668027210884354d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -349,8 +347,8 @@
 					type: "item"
 				}
 			]
-			x: 0.7551020408163325d
-			y: -4.784438775510182d
+			x: 0.5707482993196891d
+			y: -3.935119047619011d
 		}
 		{
 			dependencies: ["420669759AE11743"]
@@ -372,8 +370,8 @@
 				}
 			]
 			title: "Enriched Coke Coal"
-			x: -1.5d
-			y: -2.25d
+			x: 9.129591836734726d
+			y: -7.042602040816298d
 		}
 		{
 			dependencies: ["5B9B2FD0295FF131"]
@@ -395,8 +393,8 @@
 				}
 			]
 			title: "Another Leather Recipe"
-			x: -0.9183673469387728d
-			y: -5.804846938775476d
+			x: 0.09727891156464352d
+			y: -4.677295918367335d
 		}
 		{
 			dependencies: ["3155C182FC72865E"]
@@ -409,7 +407,7 @@
 				item: "thermal:obsidian_glass"
 				type: "item"
 			}]
-			x: 4.2d
+			x: 4.8d
 			y: -6.0d
 		}
 		{
@@ -422,8 +420,8 @@
 				item: "thermal:machine_bottler"
 				type: "item"
 			}]
-			x: 3.896598639455796d
-			y: -3.5228741496598417d
+			x: 4.020408163265309d
+			y: -3.617346938775505d
 		}
 		{
 			dependencies: ["21F9764D362E05BD"]
@@ -437,8 +435,8 @@
 				item: "thermal:machine_crystallizer"
 				type: "item"
 			}]
-			x: 1.244217687074837d
-			y: -8.714030612244876d
+			x: 2.6921768707482627d
+			y: -5.861734693877483d
 		}
 		{
 			dependencies: ["3155C182FC72865E"]
@@ -467,7 +465,7 @@
 				}
 			]
 			title: "Charged Alloys"
-			x: 1.2d
+			x: 0.6d
 			y: -6.0d
 		}
 		{
@@ -508,8 +506,8 @@
 				}
 			]
 			title: "Infused glass"
-			x: 2.7547619047619105d
-			y: -7.30586734693874d
+			x: 2.708163265306146d
+			y: -7.848044217687054d
 		}
 		{
 			dependencies: ["1553365BB32E7666"]
@@ -521,8 +519,8 @@
 				item: "systeams:boiler_pipe"
 				type: "item"
 			}]
-			x: 4.203401360544227d
-			y: -4.820153061224467d
+			x: 4.794557823129246d
+			y: -7.311649659863917d
 		}
 		{
 			dependencies: [
@@ -538,8 +536,8 @@
 				item: "thermal:dynamo_numismatic"
 				type: "item"
 			}]
-			x: 0.29455782312926715d
-			y: -4.303571428571381d
+			x: 0.11020408163262374d
+			y: -3.45425170068021d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -552,8 +550,8 @@
 				item: "thermal:machine_crafter"
 				type: "item"
 			}]
-			x: 1.2551020408163325d
-			y: -4.284438775510182d
+			x: 1.070748299319689d
+			y: -3.435119047619011d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -565,8 +563,8 @@
 				item: "thermal:machine_brewer"
 				type: "item"
 			}]
-			x: 5.5d
-			y: -2.5d
+			x: 5.328231292517032d
+			y: -2.705867346938767d
 		}
 		{
 			dependencies: ["21F9764D362E05BD"]
@@ -578,8 +576,8 @@
 				item: "thermal:dynamo_fuel_augment"
 				type: "item"
 			}]
-			x: 3.5d
-			y: -5.6d
+			x: 3.328571428571446d
+			y: -6.163095238095192d
 		}
 		{
 			dependencies: ["21F9764D362E05BD"]
@@ -591,8 +589,8 @@
 				item: "thermal:dynamo_output_augment"
 				type: "item"
 			}]
-			x: 3.15d
-			y: -5.95d
+			x: 2.978571428571446d
+			y: -6.513095238095192d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
@@ -611,8 +609,8 @@
 				}
 			]
 			title: "Machines Filters"
-			x: -0.06802721088434538d
-			y: -7.734438775510178d
+			x: 0.6088435374149626d
+			y: -8.795323129251692d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
@@ -624,8 +622,8 @@
 				item: "thermal:machine_efficiency_augment"
 				type: "item"
 			}]
-			x: 1.2319727891156518d
-			y: -7.191581632653033d
+			x: 0.6102040816326735d
+			y: -7.050085034013634d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -638,8 +636,8 @@
 				type: "item"
 			}]
 			title: "Speed Up"
-			x: 5.192857142857143d
-			y: 0.009863945578247213d
+			x: -0.25034013605443306d
+			y: -1.1884353741496616d
 		}
 		{
 			dependencies: ["21F9764D362E05BD"]
@@ -651,8 +649,8 @@
 				item: "thermal:potion_amplifier_augment"
 				type: "item"
 			}]
-			x: 2.4499999999999997d
-			y: -5.95d
+			x: 2.3758503401360453d
+			y: -6.5136904761904475d
 		}
 		{
 			dependencies: ["21F9764D362E05BD"]
@@ -664,8 +662,8 @@
 				item: "thermal:potion_duration_augment"
 				type: "item"
 			}]
-			x: 2.1d
-			y: -5.6d
+			x: 2.0258503401360457d
+			y: -6.163690476190448d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
@@ -677,8 +675,8 @@
 				item: "thermal:machine_cycle_augment"
 				type: "item"
 			}]
-			x: -0.06802721088434538d
-			y: -6.734438775510178d
+			x: 0.6088435374149626d
+			y: -7.795323129251692d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -690,8 +688,8 @@
 				item: "thermal:machine_output_augment"
 				type: "item"
 			}]
-			x: 5.542857142857143d
-			y: -0.34013605442175243d
+			x: 0.09965986394556658d
+			y: -1.5384353741496612d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -703,8 +701,8 @@
 				item: "thermal:machine_catalyst_augment"
 				type: "item"
 			}]
-			x: 5.542857142857143d
-			y: 0.3598639455782473d
+			x: 0.09965986394556658d
+			y: -0.8384353741496611d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -716,8 +714,8 @@
 				item: "thermal:machine_null_augment"
 				type: "item"
 			}]
-			x: 5.892857142857143d
-			y: 0.009863945578247213d
+			x: 0.449659863945568d
+			y: -1.1884353741496616d
 		}
 		{
 			dependencies: ["5361A9865C6547F4"]
@@ -765,8 +763,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.8761904761904873d
-			y: -4.155527210884337d
+			x: 4.0d
+			y: -4.25d
 		}
 		{
 			dependencies: [
@@ -774,7 +772,7 @@
 				"0324FC7EAE1601BA"
 			]
 			description: [
-				"&oProcess Resin in the Fractionating Still&r to get &lRosin&r - a &oalternative to Sticky Resin&r that can be used in GregTech related recipes!"
+				"&oProcess Resin in the Fractionating Still&r to get &lRosin&r - a &oalternative to Sticky Resin&r that can be used in GregTech related recipes too!"
 				""
 				"As a bonus you will get some Tree Oil to use as fuel to Compression Dynamo and Blaze Burners."
 			]
@@ -794,8 +792,8 @@
 					type: "item"
 				}
 			]
-			x: 0.29523809523809774d
-			y: 0.2454931972789396d
+			x: 3.9789115646258324d
+			y: -8.873214285714255d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
@@ -807,8 +805,8 @@
 				item: "thermal:redprint"
 				type: "item"
 			}]
-			x: 5.569387755102056d
-			y: -0.9140306122448578d
+			x: 1.0136054421768392d
+			y: -1.1759353741496525d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
@@ -820,8 +818,8 @@
 				item: "thermal:lock"
 				type: "item"
 			}]
-			x: 0.4319727891156546d
-			y: -7.234438775510178d
+			x: 1.1088435374149626d
+			y: -8.295323129251692d
 		}
 		{
 			dependencies: ["52563AE115ACBF51"]
@@ -837,8 +835,8 @@
 				}
 				type: "item"
 			}]
-			x: -0.5680272108843454d
-			y: -7.234438775510178d
+			x: 0.10884353741496255d
+			y: -8.295323129251692d
 		}
 		{
 			dependencies: [
@@ -863,8 +861,8 @@
 					type: "item"
 				}
 			]
-			x: 8.269557823129269d
-			y: -2.023299319727929d
+			x: 7.2688775510204024d
+			y: -2.7364795918367264d
 		}
 		{
 			dependencies: ["6E68DB6406FB4D3F"]
@@ -880,8 +878,8 @@
 				}
 				type: "item"
 			}]
-			x: 8.806122448979593d
-			y: -2.5066326530612493d
+			x: 7.805442176870727d
+			y: -3.2198129251700465d
 		}
 		{
 			dependencies: ["6E68DB6406FB4D3F"]
@@ -914,8 +912,8 @@
 					type: "item"
 				}
 			]
-			x: 7.7040816326530575d
-			y: -2.5066326530612493d
+			x: 6.703401360544191d
+			y: -3.2198129251700465d
 		}
 		{
 			dependencies: ["6E68DB6406FB4D3F"]
@@ -944,21 +942,23 @@
 				}
 			]
 			title: "Powered by Flux"
-			x: 8.275510204081634d
-			y: -3.465816326530639d
+			x: 7.274829931972768d
+			y: -4.178996598639436d
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
 			description: ["Upgrades tools and Thermal related machinery."]
+			hide_dependent_lines: true
 			id: "43943D53B8603D29"
 			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				id: "414D6656567D8585"
 				item: "thermal:upgrade_augment_1"
 				type: "item"
 			}]
-			x: 6.765306122448997d
-			y: -2.496343537414944d
+			x: 7.297619047619051d
+			y: -0.876955782312919d
 		}
 		{
 			dependencies: ["1BB3AB8685428FB7"]
@@ -974,14 +974,18 @@
 				{
 					id: "75E3AAD0A151E534"
 					item: "thermal:rf_coil_augment"
+					optional_task: true
 					type: "item"
 				}
 			]
-			x: 9.250000000000014d
-			y: -4.514030612244859d
+			x: 8.189115646258486d
+			y: -5.121853741496572d
 		}
 		{
-			dependencies: ["56D8B89369ABF606"]
+			dependencies: [
+				"56D8B89369ABF606"
+				"1553365BB32E7666"
+			]
 			dependency_requirement: "one_completed"
 			id: "1BB3AB8685428FB7"
 			shape: "diamond"
@@ -990,8 +994,8 @@
 				item: "thermal:tinker_bench"
 				type: "item"
 			}]
-			x: 8.279591836734703d
-			y: -4.5d
+			x: 7.274829931972775d
+			y: -6.007568027210866d
 		}
 		{
 			dependencies: ["6C266F8B01ED6B4D"]
@@ -1003,8 +1007,8 @@
 				item: "thermal:device_potion_diffuser"
 				type: "item"
 			}]
-			x: 5.5d
-			y: -3.5d
+			x: 5.328231292517032d
+			y: -3.705867346938767d
 		}
 		{
 			dependencies: ["6C266F8B01ED6B4D"]
@@ -1021,8 +1025,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.0d
+			x: 5.828231292517032d
+			y: -3.205867346938767d
 		}
 		{
 			dependencies: ["6C266F8B01ED6B4D"]
@@ -1039,8 +1043,99 @@
 				}
 				type: "item"
 			}]
-			x: 5.0d
-			y: -3.0d
+			x: 4.828231292517032d
+			y: -3.205867346938767d
+		}
+		{
+			dependencies: ["3155C182FC72865E"]
+			description: [
+				"This items can be used as catalyst in the Induction Smelter for buffing it output or processing."
+				""
+				"Use JEI to see what multipliers they give."
+			]
+			id: "4637B31499E2C2A1"
+			shape: "square"
+			tasks: [
+				{
+					id: "074C014776808504"
+					item: "minecraft:calcite"
+					type: "item"
+				}
+				{
+					id: "25E1D2A5B4F6427B"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "4F1AA76BD6C52224"
+					item: "thermal:cinnabar"
+					type: "item"
+				}
+				{
+					id: "1CB4D9E5E7C6FEA5"
+					item: "thermal:cinnabar_dust"
+					type: "item"
+				}
+				{
+					id: "436D031503A5A878"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:sand"
+						}
+					}
+					title: "Sands"
+					type: "item"
+				}
+				{
+					id: "19B3DBE20ACFC15C"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+			]
+			title: "Induction Catalysts"
+			x: 2.6523809523809305d
+			y: -4.749744897959154d
+		}
+		{
+			dependencies: ["766AF1AE840A63FD"]
+			description: [
+				"This items can be used as catalyst in the Pulverizer for buffing it output or processing."
+				""
+				"Use JEI to see what multipliers they give."
+			]
+			id: "7162E0946B601715"
+			shape: "square"
+			size: 0.7d
+			tasks: [
+				{
+					id: "7179A35AB2F1C452"
+					item: "minecraft:flint"
+					type: "item"
+				}
+				{
+					id: "22AE20DA5E68F0AB"
+					item: "thermal:basalz_powder"
+					type: "item"
+				}
+			]
+			title: "Grinding Catalysts."
+			x: -1.804761904761925d
+			y: -3.3783163265305802d
+		}
+		{
+			dependencies: ["2798CCE5B1DE21DA"]
+			id: "51E4F5EDE7D014BB"
+			shape: "diamond"
+			size: 0.85d
+			tasks: [{
+				id: "3CA71A8993638856"
+				item: "thermal:slot_seal"
+				type: "item"
+			}]
+			x: 3.1197278911564297d
+			y: -2.336139455782302d
 		}
 	]
 	title: "Redstone Machinery"

@@ -4,9 +4,9 @@ ServerEvents.recipes(event => {
     event.shaped(
     Item.of('railcraft:white_steel_tank_gauge', 12),
     [
-        'ABA',
-        'BCB',
-        'ABA'
+        'BAB',
+        'ACA',
+        'BAB'
     ],
     {
         A: 'tconstruct:clear_glass',
@@ -32,12 +32,12 @@ ServerEvents.recipes(event => {
     event.shaped(
     Item.of('railcraft:white_steel_tank_wall', 4),
     [
-        ' B ',
+        'BBB',
         'BCB',
-        ' B '
+        'BBB'
     ],
     {
-        B: 'gtceu:double_steel_plate',
+        B: '#forge:plates/steel',
         C: 'create:fluid_tank'
     })
 

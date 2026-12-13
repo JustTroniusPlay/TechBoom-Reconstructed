@@ -4,9 +4,9 @@ ServerEvents.recipes(event => {
     event.shaped(
     Item.of('railcraft:white_iron_tank_gauge', 12),
     [
-        'ABA',
-        'BCB',
-        'ABA'
+        'BAB',
+        'ACA',
+        'BAB'
     ],
     {
         A: 'tconstruct:clear_glass',
@@ -24,7 +24,7 @@ ServerEvents.recipes(event => {
     ],
     {
         A: 'immersiveengineering:sheetmetal_iron',
-        B: 'gtceu:tin_alloy_normal_fluid_pipe',
+        B: 'immersiveengineering:fluid_pipe',
         C: 'create:portable_fluid_interface'
     })
 
@@ -32,12 +32,12 @@ ServerEvents.recipes(event => {
     event.shaped(
     Item.of('railcraft:white_iron_tank_wall', 4),
     [
-        ' B ',
+        'BBB',
         'BCB',
-        ' B '
+        'BBB'
     ],
     {
-        B: 'gtceu:double_iron_plate',
+        B: '#forge:plates/iron',
         C: 'create:fluid_tank'
     })
 })

@@ -11,7 +11,7 @@ ServerEvents.recipes(event => {
   {
     A: 'minecraft:piston',
     B: 'thermal:machine_frame', 
-    C: 'gtceu:steel_buzz_saw_blade',
+    C: ['gtceu:steel_buzz_saw_blade'."create:crushing_wheel"],
     D: 'thermal:copper_gear',
     E: 'thermal:rf_coil'
 })*/

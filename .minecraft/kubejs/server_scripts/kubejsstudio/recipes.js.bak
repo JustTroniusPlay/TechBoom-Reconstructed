@@ -219,4 +219,6 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'thermal:enderium_dust_2' })
     event.remove({ id: 'thermal:signalum_dust_4' })
     event.remove({ id: 'thermal:lumium_dust_4' })
+    event.shaped('thermal:machine_smelter', [' # ', 'ABA', 'CDC'], { '#': 'forestry:smelter', 'A': '#railcraft:strengthened_glass', 'B': 'thermal:machine_frame', 'C': '#forge:gears/invar', 'D': 'thermal:rf_coil' }).id('techboom:thermal_machine_smelter_forestry')
+    event.shaped('thermal:machine_smelter', ['#A#', 'BCB', 'DED'], { '#': '#thermal:glass/hardened', 'A': 'thermal:redstone_servo', 'B': 'thermal:cured_rubber', 'C': 'thermal:machine_frame', 'D': '#forge:gears/invar', 'E': 'thermal:rf_coil' }).id('techboom:thermal_machine_smelter_thermal')
 })

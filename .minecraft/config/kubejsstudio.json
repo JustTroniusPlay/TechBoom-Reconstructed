@@ -3,11 +3,11 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 5,
+  "tab": 0,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
-  "previewCollapsed": true,
+  "previewCollapsed": false,
   "filesFavoritesCollapsed": false,
   "pickerInventoryCollapsed": false,
   "pickerRecentCollapsed": false,
@@ -15,9 +15,9 @@
   "filesConsoleCollapsed": false,
   "filesFilterFolders": true,
   "filesExplorerW": 212,
-  "filesConsoleH": 104,
+  "filesConsoleH": 107,
   "recipesBrowserW": 280,
-  "previewH": 113,
+  "previewH": 110,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "thermal:machine_centrifuge",
-  "recipesSearch": "thermal:machine_centrifuge",
+  "recipesSelected": "mekanismgenerators:generator/wind",
+  "recipesSearch": "mekanismgenerators:generator/wind",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,10 +61,10 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\machines_recipes\\thermal\\induction_smelter.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\machines_recipes\\thermal\\pyrolyzer.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\forestry\\carpenter\\railcraft_glass.js"
   ],
   "recentPicks": [
+    "item thermal:obsidian_glass",
     "item thermal:machine_smelter",
     "item thermal:cured_rubber",
     "item thermal:redstone_servo",
@@ -75,8 +75,7 @@
     "item #forge:gears/invar",
     "item thermal:invar_gear",
     "item #railcraft:strengthened_glass",
-    "item forestry:smelter",
-    "item #forge:dusts/saltpeter"
+    "item forestry:smelter"
   ],
-  "filesActive": 1
+  "filesActive": 0
 }
