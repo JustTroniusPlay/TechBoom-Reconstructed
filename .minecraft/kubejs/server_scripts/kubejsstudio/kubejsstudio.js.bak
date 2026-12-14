@@ -913,3 +913,21 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: mekanismgenerators:generator/wind
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'mekanismgenerators:recipes/generator/wind',
+      {
+        "type": "mekanism:mek_data",
+        "key": {
+          "A": {"tag":"mekanism:alloys/infused"},
+          "C": {"tag":"forge:circuits/basic"},
+          "E": {"item":"mekanism:energy_tablet"},
+          "O": {"tag":"forge:ingots/osmium"},
+          "X": {"item":"immersiveengineering:windmill"}
+        },
+        "pattern": ["OXO","OAO","ECE"],
+        "result": {"item":"mekanismgenerators:wind_generator"}
+      }
+    )
+})

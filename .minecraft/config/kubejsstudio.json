@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 107,
   "recipesBrowserW": 280,
-  "previewH": 110,
+  "previewH": 113,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "mekanismgenerators:generator/wind",
-  "recipesSearch": "mekanismgenerators:generator/wind",
+  "recipesSelected": "immersivepetroleum:distillationtower/oil",
+  "recipesSearch": "immersivepetroleum:distillationtower/oil",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,7 +61,7 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\forestry\\carpenter\\railcraft_glass.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\thermal\\induction_furnace.js"
   ],
   "recentPicks": [
     "item thermal:obsidian_glass",

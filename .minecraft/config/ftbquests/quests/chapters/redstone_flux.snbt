@@ -321,7 +321,11 @@
 		}
 		{
 			dependencies: ["2798CCE5B1DE21DA"]
-			description: ["Shape your liquids into various things!"]
+			description: [
+				"(&oNote: unfortunately there some compaability with molten metals in current version, as you can see it use Tinke's, but melting things in Tinker give GregTech liquid metals. So only can be used for couple of recipes, still can used for electrum rods. The issue quite large and will be fixed at later date, sorry&r)"
+				""
+				"Shape your liquids into various things!"
+			]
 			icon: "thermal:machine_chiller"
 			id: "2ABA250ADE658FF3"
 			shape: "diamond"

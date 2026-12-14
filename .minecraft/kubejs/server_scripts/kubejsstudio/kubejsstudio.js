@@ -867,7 +867,7 @@ ServerEvents.highPriorityData(event => {
         "key": {
           "G": {"tag":"forge:gears/lead"},
           "L": {"tag":"forge:plates/lumium"},
-          "X": {"item":"thermal:enderium_glass"}
+          "X": {"item":"thermal:signalum_glass"}
         },
         "pattern": [" G ","LXL"," G "],
         "result": {"item":"thermal:dynamo_fuel_augment"},

@@ -1563,11 +1563,11 @@
 				"6D95B9D2E5EB331E"
 			]
 			description: [
-				"FE powered multiblock grinder made out of steel. Grind 9 items at the same time."
+				"FE powered multiblock grinder made out of steel."
 				""
 				"Can damage entities on top of it."
 				""
-				"(&lP.S.&r &oStill unfinished in terms of custom recipes. I planning to make this a upgrade for Steam one similar to Steam Oven.&r)"
+				"(&lP.S.&r &oStill unfinished in terms of custom recipes, &lvery limited usage currently&r. I planning to make this a upgrade for Steam one similar to Steam Oven.&r)"
 			]
 			id: "0521F2E55A33A975"
 			shape: "diamond"
@@ -1890,8 +1890,8 @@
 				type: "item"
 			}]
 			title: "Ultimate Blasting"
-			x: 7.873809523809513d
-			y: -11.192857142857154d
+			x: 7.964285714285715d
+			y: -11.161904761904768d
 		}
 		{
 			dependencies: ["0A1E7B5B3F0D9F74"]
