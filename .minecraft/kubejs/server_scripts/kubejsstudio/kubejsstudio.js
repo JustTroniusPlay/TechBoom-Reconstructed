@@ -310,13 +310,6 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
-// kubejsstudio custom: kubejsstudio:my_recipe
-ServerEvents.recipes(event => {
-    event.shapeless(
-      'minecraft:stone',
-      ['minecraft:cobblestone']
-    ).id('kubejsstudio:my_recipe')
-})
 // kubejsstudio custom: gtceu:shaped/anvil
 ServerEvents.highPriorityData(event => {
     event.addJson(
@@ -928,6 +921,62 @@ ServerEvents.highPriorityData(event => {
         },
         "pattern": ["OXO","OAO","ECE"],
         "result": {"item":"mekanismgenerators:wind_generator"}
+      }
+    )
+})
+// kubejsstudio custom: thermal:compat/tconstruct/chiller_tconstruct_gold_ingot
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/compat/tconstruct/chiller_tconstruct_gold_ingot',
+      {
+        "type": "thermal:chiller",
+        "ingredients": [
+          {"fluid":"gtceu:gold","amount":144},
+          {"item":"thermal:chiller_ingot_cast"}
+        ],
+        "result": [{"item":"minecraft:gold_ingot","count":1}],
+        "energy": 4800,
+        "conditions": [{"type":"thermal:flag","flag":"mod_tconstruct"}]
+      }
+    )
+})
+// kubejsstudio custom: forestry:centrifuge/honey_comb
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'forestry:recipes/centrifuge/honey_comb',
+      {
+        "type": "forestry:centrifuge",
+        "input": {"item":"forestry:bee_comb_honey"},
+        "products": [
+          {"chance":1,"item":"forestry:beeswax"},
+          {"chance":0.9,"item":"forestry:honey_drop"},
+          {"chance":0.8,"item":"gtceu:sticky_resin"},
+          {"chance":0.8,"item":"gtceu:small_copper_dust"},
+          {"chance":0.5,"item":"gtceu:small_copper_dust"},
+          {"chance":0.35,"item":"gtceu:tiny_tin_dust"},
+          {"chance":0.2,"item":"gtceu:tiny_tin_dust"},
+          {"chance":0.1,"item":"gtceu:tiny_redstone_dust"},
+          {"chance":0.05,"item":"crusty_chunks:aluminum_tiny_dust"}
+        ],
+        "time": 20
+      }
+    )
+})
+// kubejsstudio custom: gtceu:shaped/steam_extractor_bronze
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shaped/steam_extractor_bronze',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["XXX","PMG","XXX"],
+        "key": {
+          "M": {"item":"gtceu:bronze_machine_casing"},
+          "X": {"item":"gtceu:bronze_small_fluid_pipe"},
+          "P": {"tag":"forge:pistons"},
+          "G": {"tag":"forge:glass"}
+        },
+        "matchSize": false,
+        "result": {"item":"gtceu:lp_steam_extractor"}
       }
     )
 })

@@ -1220,7 +1220,6 @@
 				{
 					id: "6B647348EA08FD11"
 					item: "gtceu:lp_steam_extractor"
-					optional_task: true
 					type: "item"
 				}
 				{

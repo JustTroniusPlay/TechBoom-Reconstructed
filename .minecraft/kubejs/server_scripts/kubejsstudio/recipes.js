@@ -91,6 +91,9 @@ ServerEvents.highPriorityData(event => {
     event.addJson('railcraft:recipes/strengthened_glass_tin', {"type":"minecraft:crafting_shaped","category":"misc","pattern":["#A#","#B#","#C#"],"key":{"#":{"tag":"forge:glass"},"A":{"tag":"forge:ingots/tin"},"B":{"tag":"forge:dusts/saltpeter"},"C":{"item":"minecraft:water_bucket"}},"result":{"item":"railcraft:white_strengthened_glass","count":6}})
     event.addJson('railcraft:recipes/strengthened_glass_brass', {"type":"minecraft:crafting_shaped","category":"misc","pattern":["#A#","#B#","#C#"],"key":{"#":{"tag":"forge:glass"},"A":{"tag":"forge:ingots/brass"},"B":{"tag":"forge:dusts/saltpeter"},"C":{"item":"minecraft:water_bucket"}},"result":{"item":"railcraft:white_strengthened_glass","count":6}})
     event.addJson('thermal:recipes/machine_refinery', {"type":"minecraft:crafting_shaped","category":"building","pattern":[" # ","ABA","CDC"],"key":{"#":{"item":"thermal:obsidian_glass"},"A":{"tag":"forge:ingots/copper"},"B":{"item":"thermal:machine_frame"},"C":{"tag":"forge:gears/invar"},"D":{"item":"thermal:rf_coil"}},"result":{"item":"thermal:machine_refinery","count":1}})
+    event.addJson('regions_unexplored:recipes/raw_redstone_block', {"type":"minecraft:crafting_shaped","group":"redstone","category":"redstone","pattern":["###","# #","###"],"key":{"#":{"item":"minecraft:redstone"}},"result":{"item":"regions_unexplored:raw_redstone_block","count":1}})
+    event.addJson('thermal:recipes/fluid_duct_4', {"type":"minecraft:crafting_shaped","category":"building","pattern":[" # ","#A#"," # "],"key":{"#":{"tag":"forge:plates/bronze"},"A":{"tag":"forge:gears/lead"}},"result":{"item":"thermal:fluid_duct","count":4}})
+    event.addJson('create:recipes/crafting/kinetics/cart_assembler', {"type":"minecraft:crafting_shaped","category":"misc","pattern":["#A#","B B","C C"],"key":{"#":{"item":"create:electron_tube"},"A":{"item":"create:sticker"},"B":{"item":"create:linear_chassis"},"C":{"item":"create:andesite_alloy"}},"result":{"item":"create:cart_assembler","count":1}})
 })
 ServerEvents.recipes(event => {
     event.remove({ id: 'civilian_aviation:bell206_black' })
@@ -222,4 +225,6 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'thermal:lumium_dust_4' })
     event.shaped('thermal:machine_smelter', [' # ', 'ABA', 'CDC'], { '#': 'forestry:smelter', 'A': '#railcraft:strengthened_glass', 'B': 'thermal:machine_frame', 'C': '#forge:gears/invar', 'D': 'thermal:rf_coil' }).id('techboom:thermal_machine_smelter_forestry')
     event.shaped('thermal:machine_smelter', ['#A#', 'BCB', 'DED'], { '#': '#thermal:glass/hardened', 'A': 'thermal:redstone_servo', 'B': 'thermal:cured_rubber', 'C': 'thermal:machine_frame', 'D': '#forge:gears/invar', 'E': 'thermal:rf_coil' }).id('techboom:thermal_machine_smelter_thermal')
+    event.remove({ id: 'immersiveengineering:crafting/ingot_steel_to_storage_steel' })
+    event.shapeless(Item.of('create:copper_nugget', 9), ['#forge:ingots/copper', '#gtceu:tools/crafting_saws']).id('techboom:shapeless/nugget_disassembling_copper')
 })

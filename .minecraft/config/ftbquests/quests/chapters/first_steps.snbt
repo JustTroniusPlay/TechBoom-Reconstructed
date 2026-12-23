@@ -93,7 +93,7 @@
 			dependencies: ["4EBBAB4B8A99D4A7"]
 			dependency_requirement: "one_started"
 			description: [
-				"Most of machines while working generate pollution. Additionally explosions and torches can cause this too.  "
+				"Most of machines while working generate pollution. Additionally explosions and torches can cause this too. The exception is be campfires that only create simple smoke."
 				""
 				"There two types of pollution in the world: &lCarbon&r and &lSulfur&r."
 				""
@@ -3304,7 +3304,7 @@
 				"Their downside can be quite expensive bullet cost at this stage of your progression."
 				""
 				"{@pagebreak}"
-				"&l\"Union\" Pistol&r - simple gun that can be duel wielded into Win-Win variant! But on its not bad for some early shooting around."
+				"&l\"Union\" Pistol&r - simple gun that can be duel wielded into Win-Win variant! But on its own not bad for some early shooting around."
 				""
 				"{@pagebreak}"
 				"&l\"Pride\" Pistol&r - more sophisticated gun from this technology. Can be equiped with simple bayonet for good close range battles!"
@@ -3464,6 +3464,30 @@
 			}]
 			x: -3.5d
 			y: -12.0d
+		}
+		{
+			dependencies: ["0A47F74F64457575"]
+			description: ["Your smart mind find a interesting way to get some late resources. Just don't ask me why Creepers like to have so much glass inside them! No idea!"]
+			icon: "minecraft:creeper_head"
+			id: "7D07C7A654EC4E19"
+			invisible: true
+			shape: "none"
+			tasks: [
+				{
+					count: 4L
+					id: "5CFDFC7028640972"
+					item: "minecraft:creeper_head"
+					type: "item"
+				}
+				{
+					id: "199872119640BCDC"
+					item: "tconstruct:clear_glass"
+					type: "item"
+				}
+			]
+			title: "Sneaky Hisser"
+			x: -4.0d
+			y: -10.5d
 		}
 	]
 	title: "Age of Beginning"

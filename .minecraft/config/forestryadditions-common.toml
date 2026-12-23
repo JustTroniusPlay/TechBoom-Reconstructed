@@ -1,0 +1,216 @@
+
+[magic_frames]
+	#Vis restored per 1200 ticks, as a percentage of natural chunk aura. All apiaries share these limits.
+	#Range: 0.0 ~ 100.0
+	thaumVisPercentPerMinute = 15.0
+	#Range: 0.0 ~ 100.0
+	voidVisPercentPerMinute = 32.0
+	#Range: 0.0 ~ 100.0
+	greatwoodVisPercentPerMinute = 5.0
+	#Range: 0.0 ~ 100.0
+	silverwoodVisPercentPerMinute = 9.0
+	#Combined cap even when different frame types share a chunk.
+	#Range: 0.0 ~ 100.0
+	totalVisPercentPerMinute = 32.0
+	#Shared maximum flux removed by frames AND Purification bees per chunk per minute, in aura units.
+	#Range: 0.0 ~ 100.0
+	fluxRemovalPerMinute = 0.1
+	#Range: 0.0 ~ 10.0
+	purificationFluxPerMinute = 0.01
+	#Absolute residual flux floor as percent of natural aura; historical pollution also imposes a higher floor. Peak 20/50/100 percent leaves 5/25/60 percent.
+	#Range: 0.0 ~ 100.0
+	minimumResidualFluxPercent = 5.0
+
+[alveary_frame_housing]
+	#Maximum production multiplier applied by the Alveary Frame Housing block.
+	#Range: 1.0 ~ 64.0
+	maxProductionMultiplier = 9.0
+	#Maximum additional absolute mutation chance from Alveary Frame Housing frames, in percentage points.
+	#Range: 0.0 ~ 100.0
+	maxMutationBonus = 15.0
+
+[greenhouse]
+	#Minimum glass or glass panes required nearby for the greenhouse to be active.
+	#Range: 1 ~ 512
+	minGlass = 20
+	#Minimum glass or glass panes required in the upper roof scan area.
+	#Range: 1 ~ 256
+	minRoofGlass = 6
+	#Forced Forestry temperature inside an active greenhouse: ICY, COLD, NORMAL, WARM, HOT, HELLISH.
+	temperature = "WARM"
+	#Base Forestry humidity inside an active greenhouse: ARID, NORMAL, DAMP.
+	humidity = "NORMAL"
+	#RF consumed by an active Greenhouse Controller every tick.
+	#Range: 1 ~ 10000
+	energyPerTick = 20
+	#Maximum number of Greenhouse Power Blocks whose energy is combined by one greenhouse.
+	#Range: 1 ~ 64
+	powerBlockLimit = 6
+	#Energy capacity in RF of one Greenhouse Power Block. Applied when the world is loaded.
+	#Range: 1 ~ 10000000
+	powerBlockCapacity = 80000
+	#Base RF/t consumed by an active polycarbonate garden greenhouse before modules and hives.
+	#Range: 0 ~ 10000
+	gardenIdleEnergyPerTick = 2
+	#Additional RF/t consumed for each bee house, apiary, or assembled alveary inside a garden greenhouse.
+	#Range: 0 ~ 10000
+	gardenEnergyPerHive = 2
+	#Bee pollination speed bonus inside an active polycarbonate garden greenhouse, in percent. Set to 0 to disable it.
+	#Range: 0.0 ~ 1000.0
+	gardenPollinationBonusPercent = 25.0
+
+[post_storm_bloom]
+	#Enables the Post-Storm Bloom event after sufficiently long rain ends.
+	enabled = true
+	#Duration of the Post-Storm Bloom event in real-time seconds while the server is ticking.
+	#Range: 1 ~ 86400
+	durationSeconds = 300
+	#Minimum continuous rain duration in seconds required to trigger the event.
+	#Range: 0 ~ 86400
+	minimumRainSeconds = 60
+	#Cooldown in seconds after the event ends before another event may start.
+	#Range: 0 ~ 604800
+	cooldownSeconds = 1200
+	#Production speed multiplier for eligible bee housings during the event. 1.25 means +25%.
+	#Range: 1.0 ~ 64.0
+	productionMultiplier = 1.25
+	#Absolute mutation chance added during the event, in percentage points. 3.0 changes 7% to 10%.
+	#Range: 0.0 ~ 100.0
+	mutationBonus = 3.0
+	#Pollination multiplier during the event. 1.05 means +5%.
+	#Range: 1.0 ~ 64.0
+	pollinationMultiplier = 1.05
+	#Bee territory multiplier during the event. Values are rounded up because territory uses whole blocks.
+	#Range: 1.0 ~ 16.0
+	territoryMultiplier = 1.05
+	#Chance from 0.0 to 1.0 to spawn one additional bee particle during each normal bee FX cycle.
+	#Range: 0.0 ~ 1.0
+	extraBeeParticleChance = 0.35
+	#Volume of the additional ambient bee buzz. Set to 0.0 to disable the sound effect.
+	#Range: 0.0 ~ 4.0
+	buzzVolume = 0.15
+	#Delay between ambient buzz sounds at each active housing, in ticks. 20 ticks equal one second.
+	#Range: 10 ~ 12000
+	buzzIntervalTicks = 100
+	#When enabled, the rain must include thunder before it can trigger the event.
+	thunderstormOnly = false
+	#When enabled, only bee housings with Forestry sky access receive the production bonus.
+	requireSkyAccess = true
+	#Allows bee housings protected by an active Forestry Additions greenhouse to receive the bonus.
+	allowInsideGreenhouse = false
+	#Sends translated start and end messages to players in the affected dimension.
+	announceEvent = true
+
+[post_storm_breeding]
+	#Enables storm nectar, enhanced pollen, genetic stabilization, passports, and breeder markers.
+	enabled = true
+	#Chance per bee production cycle to obtain Storm Nectar from an eligible housing during Post-Storm Bloom.
+	#Range: 0.0 ~ 1.0
+	stormNectarDropChance = 0.005
+	#Chance per bee production cycle to obtain Enhanced Pollen from an eligible housing during Post-Storm Bloom.
+	#Range: 0.0 ~ 1.0
+	enhancedPollenDropChance = 0.001
+	#How long Enhanced Pollen charges a bee housing, in seconds.
+	#Range: 1 ~ 86400
+	enhancedPollenChargeSeconds = 600
+	#Absolute mutation chance added by a housing charged with Enhanced Pollen, in percentage points.
+	#Range: 0.0 ~ 100.0
+	enhancedPollenMutationBonus = 2.0
+	#Production multiplier for a housing charged with Enhanced Pollen. 1.10 means +10%.
+	#Range: 1.0 ~ 64.0
+	enhancedPollenProductionMultiplier = 1.1
+	#Block radius used to recognize a charged part of the same alveary.
+	#Range: 0 ~ 16
+	alvearySearchRadius = 5
+	#Allows the Genetic Stabilizer to make all active bee alleles homozygous.
+	geneticStabilizerEnabled = true
+	#Chance that a Genetic Stabilizer successfully fixes the active genome. The item is consumed only on success.
+	#Range: 0.0 ~ 1.0
+	geneticStabilizerSuccessChance = 1.0
+	#Minimum Forestry bee generation accepted by the Genetic Stabilizer. Generation 1 prevents stabilizing freshly spawned stock.
+	#Range: 0 ~ 10000
+	geneticStabilizerMinGeneration = 1
+	#Enables recording Forestry individuals into Cultivar Passports and copying passports to Breeder Markers.
+	cultivarPassportEnabled = true
+	#Maximum distance in blocks at which a filled Breeder Marker label is rendered.
+	#Range: 1.0 ~ 64.0
+	breederMarkerLabelRange = 12.0
+	#When enabled, a marker label is visible only while the player is looking at that marker.
+	breederMarkerRequireLook = true
+
+[mutation_omen]
+	#Enables visual, sound, and hover signs when a housing currently meets the conditions for a rare bee mutation.
+	enabled = true
+	#Mutations with an intrinsic chance at or below this percentage are considered rare enough to produce an omen.
+	#Range: 0.0 ~ 100.0
+	maximumBaseChancePercent = 10.0
+	#How often each housing checks its queen and current mutation conditions. 20 ticks equal one second.
+	#Range: 10 ~ 12000
+	checkIntervalTicks = 40
+	#Shows the currently calculated mutation chance in the hover message. The possible result remains hidden.
+	showCalculatedChance = false
+	#How close the looked-at block must be to the housing omen. A small radius lets every block of an alveary show the message.
+	#Range: 0.5 ~ 16.0
+	lookRadius = 4.0
+	#Chance per client tick to emit a colored omen particle. Set to 0.0 to disable particles.
+	#Range: 0.0 ~ 1.0
+	particleChancePerTick = 0.35
+	#RGB color of omen particles as a decimal value (default 12088831 = #B875FF).
+	#Range: 0 ~ 16777215
+	particleRgb = 12088831
+	#Volume of the deeper bee buzz. Set to 0.0 to disable this sound.
+	#Range: 0.0 ~ 4.0
+	buzzVolume = 0.18
+	#Delay between deeper buzz sounds at an affected housing.
+	#Range: 10 ~ 12000
+	buzzIntervalTicks = 80
+	#Pitch of the omen buzz. Values below 1.0 make it sound deeper.
+	#Range: 0.1 ~ 2.0
+	buzzPitch = 0.65
+
+[horticulture]
+	#Enables genetic flowers, flower beds, growth, and bee-driven cross-pollination.
+	enabled = true
+	#Base seconds required for one of the three flower growth stages.
+	#Range: 1 ~ 86400
+	growthStageSeconds = 90
+	#Ticks between automatic soil moisture updates from rain, sky exposure, or a greenhouse.
+	#Range: 20 ~ 72000
+	soilUpdateTicks = 1200
+	#Chance per Forestry bee flower cycle to cross two mature flowers into an empty nearby bed.
+	#Range: 0.0 ~ 1.0
+	beePollinationChance = 0.2
+	#Safety cap for the bee territory radius used to search loaded flower beds.
+	#Range: 2 ~ 64
+	maxPollinationRadius = 16
+	#Growth speed multiplier for flower beds inside an active greenhouse.
+	#Range: 1.0 ~ 16.0
+	greenhouseGrowthMultiplier = 1.25
+	#Flower growth multiplier on basic soil made with a trowel.
+	#Range: 0.05 ~ 16.0
+	basicSoilGrowthMultiplier = 0.8
+	#Flower growth multiplier on loam-quality soils.
+	#Range: 0.05 ~ 16.0
+	loamGrowthMultiplier = 1.0
+	#Flower growth multiplier on rich flowerbed soil.
+	#Range: 0.05 ~ 16.0
+	flowerbedGrowthMultiplier = 1.25
+	#Bee cross-pollination chance multiplier for flowers on basic soil.
+	#Range: 0.0 ~ 16.0
+	basicSoilPollinationMultiplier = 0.75
+	#Bee cross-pollination chance multiplier for flowers on loam-quality soil.
+	#Range: 0.0 ~ 16.0
+	loamPollinationMultiplier = 1.0
+	#Bee cross-pollination chance multiplier for flowers on rich flowerbed soil.
+	#Range: 0.0 ~ 16.0
+	flowerbedPollinationMultiplier = 1.35
+	#Radius around a manually pollinated flower used to find empty botanical soil for its offspring.
+	#Range: 1 ~ 16
+	manualPollinationRadius = 4
+	#Base seconds for one of the three berry ripening stages.
+	#Range: 1 ~ 86400
+	berryRipenStageSeconds = 120
+	#Chance that a pollinated berry tree produces one hybrid sapling on harvest.
+	#Range: 0.0 ~ 1.0
+	berryHybridSaplingChance = 1.0
+
