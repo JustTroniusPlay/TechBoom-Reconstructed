@@ -3,7 +3,7 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 5,
+  "tab": 0,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 107,
   "recipesBrowserW": 280,
-  "previewH": 112,
+  "previewH": 113,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "create:crafting/kinetics/cart_assembler",
-  "recipesSearch": "create:crafting/kinetics/cart_assembler",
+  "recipesSelected": "mekanism:transmitter/mechanical_pipe/basic",
+  "recipesSearch": "mekanism:transmitter/mechanical_pipe/basic",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -60,23 +60,20 @@
   "createRegistry": "item",
   "createSelected": "",
   "createSearch": "",
-  "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\changed_recipes\\general\\oils.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\tags\\creosote_bucket_tags.js"
-  ],
+  "filesOpen": [],
   "recentPicks": [
-    "item create:andesite_alloy",
-    "item create:linear_chassis",
-    "item create:sticker",
-    "item create:electron_tube",
-    "item #forge:plates/bronze",
-    "item #forge:gears/lead",
-    "item create:copper_nugget",
-    "item #gtceu:tools/crafting_saws",
-    "item #forge:ingots/copper",
-    "item minecraft:redstone",
-    "item gtceu:raw_redstone",
-    "item thermal:obsidian_glass"
+    "item thermal:steel_plate",
+    "item mekanism:structural_glass",
+    "item thermal:obsidian_glass",
+    "item #forge:rods/iron",
+    "item minecraft:hopper",
+    "item #forge:gears/iron",
+    "item #forge:plates/iron",
+    "item #forge:chests/wooden",
+    "item #forge:storage_blocks/iron",
+    "item thermal:signalum_glass",
+    "item thermal:rf_coil_storage_augment",
+    "item thermal:rf_coil"
   ],
-  "filesActive": 0
+  "filesActive": -1
 }

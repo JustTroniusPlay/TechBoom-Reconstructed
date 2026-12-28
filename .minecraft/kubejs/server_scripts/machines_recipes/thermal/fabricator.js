@@ -7,7 +7,7 @@ ServerEvents.recipes(event => {
     )
     event.replaceInput({id: "thermal:machine_crafter"},
         "thermal:copper_gear",
-        ["create:mechanical_crafter","ae2:crafting_unit"]
+        ["create:mechanical_crafter","ae2:crafting_unit","forestry:carpenter"]
     )
   
 })

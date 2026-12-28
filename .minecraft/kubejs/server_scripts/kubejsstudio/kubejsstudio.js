@@ -637,8 +637,8 @@ ServerEvents.highPriorityData(event => {
         "pattern": ["RRR","MCM","RRR"],
         "key": {
           "R": {"tag":"techboom:resins"},
-          "M": {"item":"ulvcovm:ulv_electric_motor"},
-          "C": {"item":"gtceu:lead_single_cable"}
+          "M": {"item":"gtceu:small_copper_gear"},
+          "C": {"item":"ulvcovm:ulv_electric_motor"}
         },
         "matchSize": false,
         "result": {"item":"ulvcovm:ulv_conveyor_module"}
@@ -977,6 +977,102 @@ ServerEvents.highPriorityData(event => {
         },
         "matchSize": false,
         "result": {"item":"gtceu:lp_steam_extractor"}
+      }
+    )
+})
+// kubejsstudio custom: techboom:immersive_planks_to_gtceu
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'techboom:recipes/immersive_planks_to_gtceu',
+      {
+        "type": "shaped",
+        "result": {"item":"gtceu:treated_wood_planks","count":4},
+        "pattern": ["##","##"],
+        "key": {
+          "#": {"item":"immersiveengineering:treated_wood_horizontal"}
+        }
+      }
+    )
+})
+// kubejsstudio custom: techboom:gtceu_planks_to_immersive
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'techboom:recipes/gtceu_planks_to_immersive',
+      {
+        "type": "shaped",
+        "result": {
+          "item": "immersiveengineering:treated_wood_horizontal",
+          "count": 4
+        },
+        "pattern": ["##","##"],
+        "key": {"#":{"item":"gtceu:treated_wood_planks"}}
+      }
+    )
+})
+// kubejsstudio custom: thermal:compat/tconstruct_ie/chiller_tconstruct_ie_iron_rod
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/compat/tconstruct_ie/chiller_tconstruct_ie_iron_rod',
+      {
+        "type": "thermal:chiller",
+        "ingredients": [
+          {"fluid":"gtceu:iron","amount":72},
+          {"item":"thermal:chiller_rod_cast"}
+        ],
+        "result": [{"item":"immersiveengineering:stick_iron"}],
+        "energy": 2400,
+        "conditions": [
+          {"type":"thermal:flag","flag":"mod_tconstruct"},
+          {"type":"thermal:flag","flag":"mod_immersiveengineering"}
+        ]
+      }
+    )
+})
+// kubejsstudio custom: gtceu:shaped/fluid_filter_lazurite
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shaped/fluid_filter_lazurite',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["XXX","XYX","XXX"],
+        "key": {
+          "X": {"tag":"forge:foils/zinc"},
+          "Y": {"tag":"forge:gems/lazurite"}
+        },
+        "matchSize": false,
+        "result": {"item":"gtceu:fluid_filter"}
+      }
+    )
+})
+// kubejsstudio custom: gtceu:shaped/fluid_filter_lapis
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shaped/fluid_filter_lapis',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["XXX","XYX","XXX"],
+        "key": {
+          "X": {"tag":"forge:foils/zinc"},
+          "Y": {"tag":"forge:gems/lapis"}
+        },
+        "matchSize": false,
+        "result": {"item":"gtceu:fluid_filter"}
+      }
+    )
+})
+// kubejsstudio custom: gtceu:shaped/fluid_filter_sodalite
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shaped/fluid_filter_sodalite',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["XXX","XYX","XXX"],
+        "key": {
+          "X": {"tag":"forge:foils/zinc"},
+          "Y": {"tag":"forge:gems/sodalite"}
+        },
+        "matchSize": false,
+        "result": {"item":"gtceu:fluid_filter"}
       }
     )
 })

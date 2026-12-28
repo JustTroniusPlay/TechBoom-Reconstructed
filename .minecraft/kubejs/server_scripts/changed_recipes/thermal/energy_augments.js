@@ -1,4 +1,4 @@
-ServerEvents.recipes(event => {
+/*ServerEvents.recipes(event => {
 
     
     event.remove({id: "thermal:augments/rf_coil_xfer_augment"}); 
@@ -45,4 +45,4 @@ ServerEvents.recipes(event => {
         C: 'immersiveengineering:coil_hv'
     })
   
-})
+})*/

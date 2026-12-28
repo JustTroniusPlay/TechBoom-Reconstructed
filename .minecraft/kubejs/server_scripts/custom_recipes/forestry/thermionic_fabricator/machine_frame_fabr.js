@@ -11,7 +11,7 @@ ServerEvents.recipes(event => {
       "key": {
         "#": {"tag":"forge:ingots/osmium"},
         "E": {"item":"railcraft:rebar"},
-        "G": {"item":"forestry:hardened_machine"},
+        "G": {"item":"forestry:flexible_casing"},
         "$": {"tag": "forge:ingots/steel"}
       },
       "pattern": ["#E#","EGE","$E$"],

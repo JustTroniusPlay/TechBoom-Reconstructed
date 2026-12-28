@@ -273,6 +273,7 @@
 				"51D2A2A99A671311"
 				"49EAA9A6F41A7551"
 			]
+			dependency_requirement: "one_completed"
 			description: ["Using charcoal and other resources you can craft gundpowder."]
 			id: "4565506C16FA5FC3"
 			shape: "hexagon"

@@ -1,4 +1,4 @@
-ServerEvents.recipes(event => {
+/*ServerEvents.recipes(event => {
 
     event.replaceInput({id: "mekanism:transmitter/mechanical_pipe/basic"},
         "#forge:ingots/steel",
@@ -8,4 +8,4 @@ ServerEvents.recipes(event => {
         "minecraft:bucket",
         'thermal:obsidian_glass'
     )
-})
+})*/

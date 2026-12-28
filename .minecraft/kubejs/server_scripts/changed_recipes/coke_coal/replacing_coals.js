@@ -13,10 +13,6 @@ ServerEvents.recipes(event => {
             coal,
             '#forge:coal_coke'
         )
-        event.replaceOutput({output: coal},
-            coal,
-            'immersiveengineering:coal_coke'
-        )
     })
 
     const coke_block = ['thermal:coal_coke_block', 'gtceu:coke_block']
@@ -24,12 +20,6 @@ ServerEvents.recipes(event => {
     coke_block.forEach(block =>{
     event.replaceInput(
       {input: block},
-      block,
-      //'immersiveengineering:coal_coke_block'
-      'thermal:coal_coke_block'
-    )
-    event.replaceOutput(
-      {output: block},
       block,
       //'immersiveengineering:coal_coke_block'
       'thermal:coal_coke_block'
