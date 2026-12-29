@@ -7,7 +7,7 @@
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
-  "previewCollapsed": true,
+  "previewCollapsed": false,
   "filesFavoritesCollapsed": false,
   "pickerInventoryCollapsed": false,
   "pickerRecentCollapsed": false,
@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 107,
   "recipesBrowserW": 280,
-  "previewH": 113,
+  "previewH": 111,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "mekanism:transmitter/mechanical_pipe/basic",
-  "recipesSearch": "mekanism:transmitter/mechanical_pipe/basic",
+  "recipesSelected": "techboom:shapeless/plate_cast",
+  "recipesSearch": "techboom:shapeless/plate_cast",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -60,20 +60,24 @@
   "createRegistry": "item",
   "createSelected": "",
   "createSearch": "",
-  "filesOpen": [],
-  "recentPicks": [
-    "item thermal:steel_plate",
-    "item mekanism:structural_glass",
-    "item thermal:obsidian_glass",
-    "item #forge:rods/iron",
-    "item minecraft:hopper",
-    "item #forge:gears/iron",
-    "item #forge:plates/iron",
-    "item #forge:chests/wooden",
-    "item #forge:storage_blocks/iron",
-    "item thermal:signalum_glass",
-    "item thermal:rf_coil_storage_augment",
-    "item thermal:rf_coil"
+  "filesOpen": [
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\thermal\\pulverizer_grind.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\imm_eng\\crusher\\certus_dust.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\imm_eng\\crusher\\flint_dust.js"
   ],
-  "filesActive": -1
+  "recentPicks": [
+    "item pamhc2crops:barrelcactusitem",
+    "item regions_unexplored:barrel_cactus",
+    "item tconstruct:wire_cast",
+    "item immersiveengineering:mold_wire",
+    "item tconstruct:rod_cast",
+    "item gtceu:rod_extruder_mold",
+    "item immersiveengineering:mold_rod",
+    "item tconstruct:gear_cast",
+    "item immersiveengineering:mold_gear",
+    "item gtceu:gear_casting_mold",
+    "item tconstruct:plate_cast",
+    "item immersiveengineering:mold_plate"
+  ],
+  "filesActive": 2
 }

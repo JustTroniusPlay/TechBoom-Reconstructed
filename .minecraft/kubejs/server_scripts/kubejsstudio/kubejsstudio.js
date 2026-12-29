@@ -1076,3 +1076,17 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: tconstruct:smeltery/casting/scorched/foundry_controller
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casting/scorched/foundry_controller',
+      {
+        "type": "tconstruct:retextured_casting_basin",
+        "cast": {"tag":"tconstruct:foundry_bricks"},
+        "cast_consumed": true,
+        "cooling_time": 221,
+        "fluid": {"amount":1152,"tag":"tconstruct:molten_hepatizon"},
+        "result": "tconstruct:foundry_controller"
+      }
+    )
+})

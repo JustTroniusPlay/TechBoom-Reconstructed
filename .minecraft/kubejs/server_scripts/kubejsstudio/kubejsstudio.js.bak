@@ -637,8 +637,8 @@ ServerEvents.highPriorityData(event => {
         "pattern": ["RRR","MCM","RRR"],
         "key": {
           "R": {"tag":"techboom:resins"},
-          "M": {"item":"ulvcovm:ulv_electric_motor"},
-          "C": {"item":"gtceu:lead_single_cable"}
+          "M": {"item":"gtceu:small_copper_gear"},
+          "C": {"item":"ulvcovm:ulv_electric_motor"}
         },
         "matchSize": false,
         "result": {"item":"ulvcovm:ulv_conveyor_module"}

@@ -1907,6 +1907,7 @@
 				{
 					id: "125D7C75163BF36F"
 					item: "railcraft:brass_gear"
+					optional_task: true
 					type: "item"
 				}
 			]
