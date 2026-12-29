@@ -1076,3 +1076,77 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: tconstruct:smeltery/casting/scorched/foundry_controller
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casting/scorched/foundry_controller',
+      {
+        "type": "tconstruct:retextured_casting_basin",
+        "cast": {"tag":"tconstruct:foundry_bricks"},
+        "cast_consumed": true,
+        "cooling_time": 221,
+        "fluid": {"amount":1152,"tag":"tconstruct:molten_hepatizon"},
+        "result": "tconstruct:foundry_controller"
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/wires
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/wires',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"item":"immersiveengineering:mold_wire"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:electrum"},
+        "result": "tconstruct:wire_cast",
+        "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/gears
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/gears',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"techboom:casts_gear"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:rose_gold"},
+        "result": "tconstruct:gear_cast",
+        "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/rods
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/rods',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"techboom:casts_rod"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:gold"},
+        "result": "tconstruct:rod_cast",
+        "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/plates
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/plates',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"techboom:casts_plate"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:brass"},
+        "result": "tconstruct:plate_cast",
+        "switch_slots": true
+      }
+    )
+})

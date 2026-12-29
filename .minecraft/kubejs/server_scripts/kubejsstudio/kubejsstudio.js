@@ -1090,3 +1090,84 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/wires
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/wires',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"item":"immersiveengineering:mold_wire"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:electrum"},
+        "result": "tconstruct:wire_cast",
+        "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/gears
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/gears',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"techboom:casts_gear"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:rose_gold"},
+        "result": "tconstruct:gear_cast",
+        "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/rods
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/rods',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"techboom:casts_rod"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:gold"},
+        "result": "tconstruct:rod_cast",
+        "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: tconstruct:smeltery/casts/gold/plates
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'tconstruct:recipes/smeltery/casts/gold/plates',
+      {
+        "type": "tconstruct:casting_table",
+        "cast": {"tag":"techboom:casts_plate"},
+        "cast_consumed": true,
+        "cooling_time": 85,
+        "fluid": {"amount":144,"fluid":"gtceu:brass"},
+        "result": "tconstruct:plate_cast",
+        "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:energy_cell_frame
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/energy_cell_frame',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"energy_cell_frame"}],
+        "key": {
+          "P": {"tag":"forge:plates/iron"},
+          "G": {"tag":"forge:glass"},
+          "I": {"tag":"forge:ingots/lead"},
+          "R": {"item":"thermal:cured_rubber"},
+          "C": {"item":"thermal:rf_coil"}
+        },
+        "pattern": ["IPI","RGR","ICI"],
+        "result": {"item":"thermal:energy_cell_frame"},
+        "show_notification": true
+      }
+    )
+})

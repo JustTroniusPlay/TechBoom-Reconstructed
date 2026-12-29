@@ -45,19 +45,16 @@ ServerEvents.highPriorityData(event => {
     
     //Bottling Machine
     event.addJson(
-      'techboom:recipes/immersive_glass',
+      'techboom:recipes/immersiveengineering/bottling_machine/immersive_glass',
       {
       "type": "immersiveengineering:bottling_machine",
       "fluid": {
-        "amount": 250,
-        "tag": "minecraft:lava"
+        "amount": 144,
+        "tag": "forge:glass"
       },
       "inputs": [
         {
           "item": "gtceu:block_casting_mold"
-        },
-        {
-          "tag": "forge:dusts/glass"
         }
       ],
       "results": [
@@ -68,8 +65,19 @@ ServerEvents.highPriorityData(event => {
           "item": "gtceu:block_casting_mold"
         }
       ]
+    })
+    event.addJson(
+  'techboom:recipes/immersiveengineering/squeezer/liquid_glass',
+  {
+    "type": "immersiveengineering:squeezer",
+    "energy": 4000,
+    "fluid": {"amount": 1152,"fluid":"gtceu:glass"},
+    "input": {
+      "base_ingredient": {"tag":"forge:dusts/glass"},
+      "count": 8
     }
-    )
+  }
+)
     
     //For Create
     event.addJson(

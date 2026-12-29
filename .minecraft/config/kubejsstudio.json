@@ -3,11 +3,11 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 0,
+  "tab": 5,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
-  "previewCollapsed": false,
+  "previewCollapsed": true,
   "filesFavoritesCollapsed": false,
   "pickerInventoryCollapsed": false,
   "pickerRecentCollapsed": false,
@@ -15,9 +15,9 @@
   "filesConsoleCollapsed": false,
   "filesFilterFolders": true,
   "filesExplorerW": 212,
-  "filesConsoleH": 107,
+  "filesConsoleH": 108,
   "recipesBrowserW": 280,
-  "previewH": 111,
+  "previewH": 112,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "techboom:shapeless/plate_cast",
-  "recipesSearch": "techboom:shapeless/plate_cast",
+  "recipesSelected": "thermal:energy_minecart",
+  "recipesSearch": "thermal:energy_minecart",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,11 +61,11 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\thermal\\pulverizer_grind.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\imm_eng\\crusher\\certus_dust.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\custom_recipes\\imm_eng\\crusher\\flint_dust.js"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\tags\\mods_tags\\tinkers_tags.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\data\\tconstruct\\tags\\block_entity_type\\side_inventories.json"
   ],
   "recentPicks": [
+    "item thermal:energy_cell",
     "item pamhc2crops:barrelcactusitem",
     "item regions_unexplored:barrel_cactus",
     "item tconstruct:wire_cast",
@@ -76,8 +76,7 @@
     "item tconstruct:gear_cast",
     "item immersiveengineering:mold_gear",
     "item gtceu:gear_casting_mold",
-    "item tconstruct:plate_cast",
-    "item immersiveengineering:mold_plate"
+    "item tconstruct:plate_cast"
   ],
-  "filesActive": 2
+  "filesActive": 0
 }
