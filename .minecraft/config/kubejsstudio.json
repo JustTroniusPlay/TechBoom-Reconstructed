@@ -3,7 +3,7 @@
   "browserCollapsed": false,
   "pendingCollapsed": false,
   "sideListCollapsed": false,
-  "tab": 5,
+  "tab": 0,
   "propsBlocks": false,
   "filesExplorerCollapsed": false,
   "apiBrowserCollapsed": false,
@@ -17,7 +17,7 @@
   "filesExplorerW": 212,
   "filesConsoleH": 108,
   "recipesBrowserW": 280,
-  "previewH": 112,
+  "previewH": 110,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -48,8 +48,8 @@
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts",
     "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\kubejsstudio"
   ],
-  "recipesSelected": "thermal:energy_minecart",
-  "recipesSearch": "thermal:energy_minecart",
+  "recipesSelected": "createoreexcavation:ore_vein_type/fluorite",
+  "recipesSearch": "createoreexcavation:ore_vein_type/fluorite",
   "tagsRegistry": "item",
   "tagsSelected": "ad_astra:aeronos_caps",
   "tagsSearch": "frame",
@@ -61,22 +61,22 @@
   "createSelected": "",
   "createSearch": "",
   "filesOpen": [
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\tags\\mods_tags\\tinkers_tags.js",
-    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\data\\tconstruct\\tags\\block_entity_type\\side_inventories.json"
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\tacz\\attachments\\ie_atms\\for_barrels\\brake_bayonete.js",
+    "C:\\Users\\user\\AppData\\Roaming\\PrismLauncher\\instances\\TechBoom-Reconstructed\\.minecraft\\kubejs\\server_scripts\\tacz\\weapons_recipes\\immersive_guns_prim\\brake_revolver.js"
   ],
   "recentPicks": [
-    "item thermal:energy_cell",
-    "item pamhc2crops:barrelcactusitem",
-    "item regions_unexplored:barrel_cactus",
-    "item tconstruct:wire_cast",
-    "item immersiveengineering:mold_wire",
-    "item tconstruct:rod_cast",
-    "item gtceu:rod_extruder_mold",
-    "item immersiveengineering:mold_rod",
-    "item tconstruct:gear_cast",
-    "item immersiveengineering:mold_gear",
-    "item gtceu:gear_casting_mold",
-    "item tconstruct:plate_cast"
+    "item crusty_chunks:propellent",
+    "item crusty_chunks:small_casing",
+    "item immersiveengineering:empty_casing",
+    "item tacz:ammo",
+    "item crusty_chunks:large_casing",
+    "item crusty_chunks:medium_casing",
+    "item create:iron_sheet",
+    "item crusty_chunks:shotgun_casing",
+    "item immersiveengineering:empty_shell",
+    "item thermal:iron_dust",
+    "item mekanismtools:steel_sword",
+    "item gtceu:steel_sword"
   ],
   "filesActive": 0
 }

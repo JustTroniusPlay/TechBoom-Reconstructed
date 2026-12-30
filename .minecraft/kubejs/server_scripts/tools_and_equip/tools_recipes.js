@@ -265,7 +265,7 @@ ServerEvents.recipes(event => {
     event.shapeless(Item.of('mekanismtools:steel_sword', 1),
     [
       'gtceu:steel_sword'
-    ])
+    ]).damageIngredient('gtceu:steel_sword', 1000)
     event.replaceInput({id: 'tfmg:crafting/kinetics/lithium_blade'},
       "tfmg:steel_sword",
       "mekanismtools:steel_sword"

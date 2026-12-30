@@ -878,7 +878,7 @@
 		}
 		{
 			dependencies: ["746BED2E65591E76"]
-			description: ["Brother of Drilling Machine that capable of extracting fluids: water, oil or lava."]
+			description: ["Brother of Drilling Machine that capable of extracting fluids: water or oil."]
 			id: "757887491266FA38"
 			size: 0.7d
 			tasks: [{

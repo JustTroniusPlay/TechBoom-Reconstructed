@@ -92,7 +92,7 @@
       "required": false
     },
     {
-      "id": "sophisticatedstorage:base_tier_wooden_storage",
+      "id": "sophisticatedstorage:chest",
       "required": false
     }
   ]
