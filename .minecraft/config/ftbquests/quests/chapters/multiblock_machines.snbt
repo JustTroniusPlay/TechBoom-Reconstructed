@@ -1548,6 +1548,51 @@
 			x: 2.269047619047626d
 			y: -8.719047619047636d
 		}
+		{
+			dependencies: ["44DC54BD41EB3A08"]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 0
+					GunFireMode: "SEMI"
+					GunId: "immersive_armorer:revolver"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "30A2608B05F7C392"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0C9B3C44DE5B28B3"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 0
+							GunFireMode: "SEMI"
+							GunId: "immersive_armorer:revolver"
+							HasBulletInBarrel: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0298472549FE9AD8"
+					item: {
+						Count: 1
+						id: "tacz:attachment"
+						tag: {
+							AttachmentId: "immersive_armorer:bayonet_revolver"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 0.721428571428568d
+			y: -10.37602040816327d
+		}
 	]
 	title: "Heavy Duty"
 }

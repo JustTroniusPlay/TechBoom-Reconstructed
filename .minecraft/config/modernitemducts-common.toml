@@ -1,0 +1,17 @@
+#Redstone mode given to newly placed servos and retrievers.
+#HIGH (default, same as the classic behaviour) = only work while powered,
+#LOW = only work while unpowered, IGNORE = always work.
+#Allowed Values: IGNORE, LOW, HIGH
+defaultRedstoneMode = "HIGH"
+#What happens to items that can find no destination and no servo backlog:
+#DROP = spill them as item entities at the duct, VOID = delete them.
+#Allowed Values: DROP, VOID
+homelessItems = "DROP"
+#Time budget (microseconds per server tick, across all networks) for background route
+#table computation. At least one table is always computed per tick.
+#Range: 0 ~ 50000
+routeBudgetMicros = 100
+#If true, a servo never sends items back into the inventory it is pulling from,
+#even if that inventory also touches the network through another face.
+preventSourceLoop = true
+

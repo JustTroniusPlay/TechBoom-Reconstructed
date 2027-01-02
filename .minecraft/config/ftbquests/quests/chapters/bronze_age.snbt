@@ -1877,7 +1877,7 @@
 		{
 			dependencies: ["159EE12828C91E38"]
 			description: [
-				"The fastest self-sufficient Blast Furnace out there made out of various sturdy bricks. &oAbyssal Bricks&r appear undeground in caves, so be reay for some cave exploration!"
+				"The fastest self-sufficient Blast Furnace out there made out of various sturdy bricks. &oAbyssal Bricks&r appear undeground in caves, so be ready for some cave exploration!"
 				""
 				"Use Flexible Casing as blueprint in mold slot to show Thermionic Fabricator how to make it right!"
 			]
@@ -2009,6 +2009,7 @@
 		{
 			dependencies: ["3F3FC863FA058BDF"]
 			description: ["Honeycombs from The End bees can give special Propolis that can be used to make actual Ender Pearls!"]
+			icon: "forestry:pulsating_mesh"
 			id: "5AE0A44502BB506B"
 			shape: "hexagon"
 			tasks: [
@@ -2106,6 +2107,22 @@
 			title: "You got mail!"
 			x: 9.5d
 			y: -9.0d
+		}
+		{
+			dependencies: ["373E3F62A749487E"]
+			description: [
+				"Creates some components like rods with power."
+				""
+				"(&lWIP&r, &oonly osmium rods and diamond plates&r. Will be expanded later.)"
+			]
+			id: "338693B3B85ABAF7"
+			tasks: [{
+				id: "784A07DA2C04778E"
+				item: "ad_astra:compressor"
+				type: "item"
+			}]
+			x: 8.709523809523809d
+			y: -4.895238095238106d
 		}
 	]
 	title: "Bronze Age"

@@ -8,6 +8,10 @@
           "n": 2
         }
       ]
+    },
+    "ad_astra:compressor": {
+      "key": "block.ad_astra.compressor",
+      "name": "Formating Press"
     }
   }
 }

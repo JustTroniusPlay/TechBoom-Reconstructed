@@ -1,4 +1,4 @@
-ServerEvents.recipes(event => {
+/*ServerEvents.recipes(event => {
 
     event.replaceInput(
     {id: "ad_astra:nasa_workbench"},
@@ -13,11 +13,11 @@ ServerEvents.recipes(event => {
     event.replaceInput(
     {id: "ad_astra:nasa_workbench"},
     "minecraft:crafting_table",
-    'create:mechanical_crafter'
+    ['thermal:machine_crafter','gtceu:lv_assembler']
     )
     event.replaceInput(
     {id: "ad_astra:nasa_workbench"},
     "thermal:steel_block",
     'gtceu:steel_gearbox'
     )
-})
+})*/

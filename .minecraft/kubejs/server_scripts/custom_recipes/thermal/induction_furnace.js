@@ -26,4 +26,12 @@ ServerEvents.recipes(event => {
   ],
   0,
   4800).id("techboom:rf_coil_signalum")
+  
+  event.recipes.thermal.smelter(Item.of("gtceu:tin_alloy_ingot", 2),
+  [
+    "#forge:ingots/iron",
+    "#forge:ingots/tin"
+  ],
+  0,
+  3200).id("techboom:thermal_tin_alloy")
 })

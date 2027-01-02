@@ -1028,54 +1028,6 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
-// kubejsstudio custom: gtceu:shaped/fluid_filter_lazurite
-ServerEvents.highPriorityData(event => {
-    event.addJson(
-      'gtceu:recipes/shaped/fluid_filter_lazurite',
-      {
-        "type": "minecraft:crafting_shaped",
-        "pattern": ["XXX","XYX","XXX"],
-        "key": {
-          "X": {"tag":"forge:foils/zinc"},
-          "Y": {"tag":"forge:gems/lazurite"}
-        },
-        "matchSize": false,
-        "result": {"item":"gtceu:fluid_filter"}
-      }
-    )
-})
-// kubejsstudio custom: gtceu:shaped/fluid_filter_lapis
-ServerEvents.highPriorityData(event => {
-    event.addJson(
-      'gtceu:recipes/shaped/fluid_filter_lapis',
-      {
-        "type": "minecraft:crafting_shaped",
-        "pattern": ["XXX","XYX","XXX"],
-        "key": {
-          "X": {"tag":"forge:foils/zinc"},
-          "Y": {"tag":"forge:gems/lapis"}
-        },
-        "matchSize": false,
-        "result": {"item":"gtceu:fluid_filter"}
-      }
-    )
-})
-// kubejsstudio custom: gtceu:shaped/fluid_filter_sodalite
-ServerEvents.highPriorityData(event => {
-    event.addJson(
-      'gtceu:recipes/shaped/fluid_filter_sodalite',
-      {
-        "type": "minecraft:crafting_shaped",
-        "pattern": ["XXX","XYX","XXX"],
-        "key": {
-          "X": {"tag":"forge:foils/zinc"},
-          "Y": {"tag":"forge:gems/sodalite"}
-        },
-        "matchSize": false,
-        "result": {"item":"gtceu:fluid_filter"}
-      }
-    )
-})
 // kubejsstudio custom: tconstruct:smeltery/casting/scorched/foundry_controller
 ServerEvents.highPriorityData(event => {
     event.addJson(
@@ -1168,6 +1120,42 @@ ServerEvents.highPriorityData(event => {
         "pattern": ["IPI","RGR","ICI"],
         "result": {"item":"thermal:energy_cell_frame"},
         "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: immersivetechnology:crafting/valve_fluid
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'immersivetechnology:recipes/crafting/valve_fluid',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"immersiveconvergence:ie_enabled"}],
+        "key": {
+          "C": {"item":"ae2:crank"},
+          "I": {"item":"immersiveengineering:component_iron"},
+          "L": {"tag":"forge:plates/iron"},
+          "P": {"item":"immersiveengineering:fluid_pipe"},
+          "R": {"item":"immersiveengineering:connector_redstone"}
+        },
+        "pattern": ["LRL","PIP","LCL"],
+        "result": {"count":2,"item":"immersivetechnology:valve_fluid"},
+        "show_notification": true
+      }
+    )
+})
+// kubejsstudio custom: gtceu:shaped/iron_bars
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'gtceu:recipes/shaped/iron_bars',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["XXX","XXX"],
+        "key": {
+          "X": {"tag":"forge:rods/iron"}
+        },
+        "matchSize": false,
+        "result": {"item":"minecraft:iron_bars","count":8}
       }
     )
 })

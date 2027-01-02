@@ -64,13 +64,29 @@
 			x: -0.5d
 			y: -4.5d
 		}
+		{
+			id: "5CCC16965104EA74"
+			linked_quest: "68F7ABDAEF230F14"
+			shape: "rsquare"
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			id: "7F5DBD8935FEF824"
+			linked_quest: "30A2608B05F7C392"
+			shape: "rsquare"
+			x: 4.5d
+			y: -4.5d
+		}
 	]
 	quests: [
 		{
 			dependencies: [
 				"7636E4BA9323624C"
 				"02D4261153179F6F"
+				"68F7ABDAEF230F14"
 			]
+			dependency_requirement: "one_completed"
 			description: ["Empty casings can be used as universal component for all bullet types, but you get less of them without proper equipment. Specialized brass casings can be better deal."]
 			id: "6F85EF28AF3FF4F9"
 			shape: "rsquare"
@@ -84,7 +100,11 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["02D4261153179F6F"]
+			dependencies: [
+				"02D4261153179F6F"
+				"30A2608B05F7C392"
+			]
+			dependency_requirement: "one_completed"
 			icon: {
 				Count: 1
 				id: "tacz:ammo"
@@ -355,7 +375,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["7636E4BA9323624C"]
+			dependencies: [
+				"7636E4BA9323624C"
+				"68F7ABDAEF230F14"
+			]
 			description: [
 				"Expand ammo capacity for your rustic Create themed guns. "
 				""
@@ -422,7 +445,11 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["7636E4BA9323624C"]
+			dependencies: [
+				"7636E4BA9323624C"
+				"68F7ABDAEF230F14"
+			]
+			dependency_requirement: "one_completed"
 			description: ["Grips mostly help with &lrecoil control&r.  "]
 			id: "7D105A54B5AEEEDA"
 			shape: "diamond"
@@ -476,6 +503,7 @@
 			dependencies: [
 				"02D4261153179F6F"
 				"0E2F959A48BA47EE"
+				"30A2608B05F7C392"
 			]
 			dependency_requirement: "one_completed"
 			id: "2BBCDD83973C8CD3"
@@ -548,7 +576,11 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["7636E4BA9323624C"]
+			dependencies: [
+				"7636E4BA9323624C"
+				"68F7ABDAEF230F14"
+			]
+			dependency_requirement: "one_completed"
 			id: "267DD7FFAC4BD8EF"
 			shape: "diamond"
 			size: 0.8d
@@ -640,6 +672,7 @@
 			dependencies: [
 				"0E2F959A48BA47EE"
 				"02D4261153179F6F"
+				"30A2608B05F7C392"
 			]
 			dependency_requirement: "one_completed"
 			description: ["Help keep more ammo in your guns, works for many ancient weapons and some of your rustic once."]
@@ -1040,7 +1073,11 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["0E2F959A48BA47EE"]
+			dependencies: [
+				"0E2F959A48BA47EE"
+				"30A2608B05F7C392"
+			]
+			dependency_requirement: "one_completed"
 			description: ["Treated wood grips that mostly help with &lrecoil control&r. "]
 			icon: {
 				Count: 1
@@ -1101,6 +1138,7 @@
 			dependencies: [
 				"02D4261153179F6F"
 				"0E2F959A48BA47EE"
+				"30A2608B05F7C392"
 			]
 			dependency_requirement: "one_completed"
 			description: ["Stocks can help with &lrecoil control&r. "]
@@ -1461,6 +1499,39 @@
 			}]
 			x: 1.0d
 			y: -3.5d
+		}
+		{
+			dependencies: ["68F7ABDAEF230F14"]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "create_armorer:gas_pistol_ammo"
+				}
+			}
+			id: "78560D825B61E0F9"
+			tasks: [
+				{
+					id: "795A6B9F21A6EFFD"
+					item: {
+						Count: 1
+						id: "tacz:ammo"
+						tag: {
+							AmmoId: "create_armorer:gas_pistol_ammo"
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+				{
+					id: "4190002B493B9F2A"
+					item: "crusty_chunks:small_casing"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -4.5d
 		}
 	]
 	title: "Gunpowder Applications"

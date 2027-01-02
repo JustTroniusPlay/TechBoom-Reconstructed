@@ -1021,6 +1021,109 @@
 			x: 5.5d
 			y: 6.5d
 		}
+		{
+			dependencies: ["07DD3A2F452B366A"]
+			description: [
+				"Moves items around. Using Fluid Encapsulator you can fill them to get different abilities."
+				""
+				"Connections can be controlled by any wrench."
+			]
+			id: "50B5EDFFE2B0C890"
+			size: 1.2d
+			tasks: [
+				{
+					id: "165EB8F72600D6D5"
+					item: "modernitemducts:item_duct"
+					type: "item"
+				}
+				{
+					id: "2D031A4A99279BE3"
+					item: {
+						Count: 1
+						id: "modernitemducts:item_duct"
+						tag: {
+							BlockStateTag: {
+								weight: "dense"
+							}
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "64487A28D4B18E1F"
+					item: {
+						Count: 1
+						id: "modernitemducts:item_duct"
+						tag: {
+							BlockStateTag: {
+								weight: "vacuum"
+							}
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 2.488775510204107d
+			y: 10.852380952380951d
+		}
+		{
+			dependencies: ["50B5EDFFE2B0C890"]
+			description: ["Filled with Electrum."]
+			id: "63F567448A6B5F96"
+			shape: "diamond"
+			tasks: [{
+				id: "6790286BBE624559"
+				item: "modernitemducts:fast_item_duct"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50B5EDFFE2B0C890"]
+			description: ["Without windows."]
+			id: "1D0DADE73C909916"
+			shape: "diamond"
+			tasks: [{
+				id: "3D46811E141FB36D"
+				item: "modernitemducts:item_duct_opaque"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50B5EDFFE2B0C890"]
+			description: [
+				"Put on the ducts to control where items go. Can be take off by any wrench."
+				""
+				"Can be made out of different materials, not only copper. Look others in JEI."
+			]
+			id: "7D59609557EE6634"
+			tasks: [
+				{
+					id: "4FC18DE365C8795D"
+					item: "modernitemducts:item_servo_copper"
+					type: "item"
+				}
+				{
+					id: "439317E79BA9CA73"
+					item: "modernitemducts:item_retriever_copper"
+					type: "item"
+				}
+				{
+					id: "4DB816EFC3299A7A"
+					item: "modernitemducts:item_filter_copper"
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 12.0d
+		}
 	]
 	title: "Storage Solutions"
 }

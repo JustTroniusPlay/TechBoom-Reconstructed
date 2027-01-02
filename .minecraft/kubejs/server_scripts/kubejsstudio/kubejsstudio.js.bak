@@ -1028,54 +1028,6 @@ ServerEvents.highPriorityData(event => {
       }
     )
 })
-// kubejsstudio custom: gtceu:shaped/fluid_filter_lazurite
-ServerEvents.highPriorityData(event => {
-    event.addJson(
-      'gtceu:recipes/shaped/fluid_filter_lazurite',
-      {
-        "type": "minecraft:crafting_shaped",
-        "pattern": ["XXX","XYX","XXX"],
-        "key": {
-          "X": {"tag":"forge:foils/zinc"},
-          "Y": {"tag":"forge:gems/lazurite"}
-        },
-        "matchSize": false,
-        "result": {"item":"gtceu:fluid_filter"}
-      }
-    )
-})
-// kubejsstudio custom: gtceu:shaped/fluid_filter_lapis
-ServerEvents.highPriorityData(event => {
-    event.addJson(
-      'gtceu:recipes/shaped/fluid_filter_lapis',
-      {
-        "type": "minecraft:crafting_shaped",
-        "pattern": ["XXX","XYX","XXX"],
-        "key": {
-          "X": {"tag":"forge:foils/zinc"},
-          "Y": {"tag":"forge:gems/lapis"}
-        },
-        "matchSize": false,
-        "result": {"item":"gtceu:fluid_filter"}
-      }
-    )
-})
-// kubejsstudio custom: gtceu:shaped/fluid_filter_sodalite
-ServerEvents.highPriorityData(event => {
-    event.addJson(
-      'gtceu:recipes/shaped/fluid_filter_sodalite',
-      {
-        "type": "minecraft:crafting_shaped",
-        "pattern": ["XXX","XYX","XXX"],
-        "key": {
-          "X": {"tag":"forge:foils/zinc"},
-          "Y": {"tag":"forge:gems/sodalite"}
-        },
-        "matchSize": false,
-        "result": {"item":"gtceu:fluid_filter"}
-      }
-    )
-})
 // kubejsstudio custom: tconstruct:smeltery/casting/scorched/foundry_controller
 ServerEvents.highPriorityData(event => {
     event.addJson(
@@ -1147,6 +1099,27 @@ ServerEvents.highPriorityData(event => {
         "fluid": {"amount":144,"fluid":"gtceu:brass"},
         "result": "tconstruct:plate_cast",
         "switch_slots": true
+      }
+    )
+})
+// kubejsstudio custom: thermal:energy_cell_frame
+ServerEvents.highPriorityData(event => {
+    event.addJson(
+      'thermal:recipes/energy_cell_frame',
+      {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "conditions": [{"type":"thermal:flag","flag":"energy_cell_frame"}],
+        "key": {
+          "P": {"tag":"forge:plates/iron"},
+          "G": {"tag":"forge:glass"},
+          "I": {"tag":"forge:ingots/lead"},
+          "R": {"item":"thermal:cured_rubber"},
+          "C": {"item":"thermal:rf_coil"}
+        },
+        "pattern": ["IPI","RGR","ICI"],
+        "result": {"item":"thermal:energy_cell_frame"},
+        "show_notification": true
       }
     )
 })

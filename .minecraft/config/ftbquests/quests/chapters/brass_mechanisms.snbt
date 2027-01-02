@@ -1072,6 +1072,48 @@
 			x: 5.576190476190476d
 			y: 5.666666666666664d
 		}
+		{
+			dependencies: ["7B289C03327D9227"]
+			id: "68F7ABDAEF230F14"
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "74444434E608F968"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 0
+							GunFireMode: "SEMI"
+							GunId: "create_armorer:pistol_auto_stress"
+							HasBulletInBarrel: 0b
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0D573E97A91A31B8"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunCurrentAmmoCount: 0
+							GunFireMode: "AUTO"
+							GunId: "create_armorer:smg_auto_crank"
+							HasBulletInBarrel: 0b
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Stress Auto-Guns"
+			x: 3.0d
+			y: -2.5d
+		}
 	]
 	title: "Brass Machinations"
 }

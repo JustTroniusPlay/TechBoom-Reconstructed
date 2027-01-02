@@ -2,7 +2,7 @@ ServerEvents.recipes(event => {
 
     event.custom({
             type: "forestry:carpenter",
-            box: [{"item":"railcraft:zinc_gear"}],
+            box: [{"item":"railcraft:bushing_gear"}],
             liquid: {
                 Amount: 500,
                 FluidName: 'forestry:seed_oil'

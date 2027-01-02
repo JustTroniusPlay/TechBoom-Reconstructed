@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
         {
         A: 'minecraft:redstone',
         B: 'thermal:lead_plate',  //arg 3: the mapping object
-        C: 'immersiveengineering:wire_electrum'
+        C: '#forge:rods/electrum'
         }
     )
 })

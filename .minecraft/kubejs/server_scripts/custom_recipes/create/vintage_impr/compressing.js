@@ -6,6 +6,12 @@ ServerEvents.recipes(event => {
     ["create:brass_block",'ingots/brass'],
     ['minecraft:redstone_block','dusts/redstone'],
     ["thermal:steel_block",'ingots/steel'],
+    ["minecraft:coal_block",'gems/coal'],
+    ["minecraft:diamond_block",'gems/diamond'],
+    ["thermal:constantan_block",'ingots/constantan'],
+    ["thermal:ruby_block",'gems/ruby'],
+    ["minecraft:emerald_block",'gems/emerald'],
+    
     
     ['minecraft:iron_ingot','nuggets/iron'],
     ['minecraft:copper_ingot','nuggets/copper'],

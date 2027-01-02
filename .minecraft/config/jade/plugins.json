@@ -51,6 +51,14 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "buildcraftlib": {
+    "jade_block_details": true,
+    "jade_block": true,
+    "jade_pipe_details": true,
+    "jade_robot_details": true,
+    "jade_robot": true,
+    "jade_owner": false
+  },
   "jadeaddons.create": {
     "filter": true,
     "backtank_capacity": true,

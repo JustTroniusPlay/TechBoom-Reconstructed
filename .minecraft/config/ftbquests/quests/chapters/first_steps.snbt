@@ -2740,6 +2740,7 @@
 			y: -7.5d
 		}
 		{
+			dependencies: ["1C1AF1DA2760DB59"]
 			description: ["Makes Thermal Dynamos not loose stored energy!"]
 			id: "0073EAB8E0A299DC"
 			size: 0.7d
@@ -3488,6 +3489,49 @@
 			title: "Sneaky Hisser"
 			x: -4.0d
 			y: -10.5d
+		}
+		{
+			dependencies: ["4EBBAB4B8A99D4A7"]
+			dependency_requirement: "all_started"
+			description: [
+				"You can open your personal notes by pressing \"N\" key. Notes can even be pinned on your screen to always remind you about important stuff. "
+				""
+				"Also there sticky notes you can put on blocks up to 9! Use them to leave useful info for your friends or yourself!"
+			]
+			icon: {
+				Count: 1
+				id: "noted:sticky_note"
+				tag: {
+					noted: {
+						color: "white"
+					}
+				}
+			}
+			id: "4B0146BEC9343528"
+			shape: "square"
+			tasks: [
+				{
+					id: "41320EF2A860BF31"
+					title: "Notepad"
+					type: "checkmark"
+				}
+				{
+					id: "0C9CA7E906BB8461"
+					item: {
+						Count: 1
+						id: "noted:sticky_note"
+						tag: {
+							noted: {
+								color: "white"
+							}
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 5.0d
 		}
 	]
 	title: "Age of Beginning"
